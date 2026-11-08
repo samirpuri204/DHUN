@@ -168,7 +168,7 @@ struct AccountPrompt: View {
                 }
                 Spacer(minLength: 8)
                 Button { login = true } label: {
-                    Text(L("Đăng nhập")).font(.system(size: 13, weight: .bold)).foregroundStyle(.black)
+                    Text(L("Đăng nhập")).font(.system(size: 13, weight: .bold)).foregroundStyle(.white)
                         .padding(.horizontal, 14).padding(.vertical, 7).background(Brand.accent, in: Capsule())
                 }
                 .buttonStyle(PressScaleStyle())

@@ -2,9 +2,8 @@ import SwiftUI
 
 // MARK: - Thành phần chung của trang playlist / nghệ sĩ
 
-/// Đầu trang: ảnh bìa lớn + loại + tên rất to + thông tin, nền màu theo ảnh bìa.
+/// Đầu trang: ảnh bìa lớn + loại + tên + thông tin.
 struct PageHeader<Cover: View, Meta: View>: View {
-    let tint: Color
     let kind: String
     let title: String
     let compact: Bool
@@ -13,46 +12,90 @@ struct PageHeader<Cover: View, Meta: View>: View {
 
     var body: some View {
         HStack(alignment: .bottom, spacing: 24) {
-            cover.shadow(color: .black.opacity(0.5), radius: 30, y: 12)
-            VStack(alignment: .leading, spacing: 8) {
-                Text(kind).font(.system(size: 13, weight: .semibold))
+            cover.shadow(color: .black.opacity(0.25), radius: 16, y: 8)
+            VStack(alignment: .leading, spacing: 6) {
+                Text(kind).font(.system(size: 12, weight: .semibold)).foregroundStyle(Brand.accent)
                 Text(title)
-                    .font(.system(size: title.count > 24 || compact ? 44 : 72, weight: .heavy))
-                    .tracking(-1.2)
+                    .font(.system(size: compact ? 26 : 32, weight: .bold))
                     .lineLimit(2)
                     .minimumScaleFactor(0.6)
                     .fixedSize(horizontal: false, vertical: true)
                 HStack(spacing: 5) { meta }
-                    .font(.system(size: 14))
+                    .font(.system(size: 13))
+                    .foregroundStyle(MZ.subtext)
             }
-            .foregroundStyle(.white)
+            .foregroundStyle(MZ.text)
             Spacer(minLength: 0)
         }
-        .padding(.horizontal, 24)
-        .padding(.top, 72)
-        .padding(.bottom, 24)
+        .padding(.horizontal, 40)
+        .padding(.top, 28)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(LinearGradient(colors: [tint, tint.opacity(0.75)], startPoint: .top, endPoint: .bottom))
+    }
+}
+
+/// Nút Phát hình viên thuốc của đầu trang.
+struct PlayPill: View {
+    let isPlaying: Bool
+    var loading = false
+    let action: () -> Void
+    @State private var hovering = false
+
+    var body: some View {
+        Button(action: action) {
+            HStack(spacing: 6) {
+                if loading { Spinner(color: .white, size: 12) }
+                else { Image(systemName: isPlaying ? "pause.fill" : "play.fill").font(.system(size: 12)) }
+                Text(isPlaying ? L("Tạm dừng") : L("Phát")).font(.system(size: 13, weight: .semibold))
+            }
+            .foregroundStyle(.white)
+            .padding(.horizontal, 22)
+            .frame(height: 32)
+            .background(hovering ? Brand.accentHover : Brand.accent, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+        }
+        .buttonStyle(PressScaleStyle(scale: 0.97))
+        .onHover { hovering = $0 }
+    }
+}
+
+/// Nút Phát ngẫu nhiên đi cùng nút Phát.
+struct ShufflePill: View {
+    @ObservedObject private var player = MusicPlayer.shared
+    @State private var hovering = false
+
+    var body: some View {
+        Button { player.shuffle.toggle() } label: {
+            HStack(spacing: 6) {
+                Image(systemName: "shuffle").font(.system(size: 12, weight: .semibold))
+                Text(L("Phát ngẫu nhiên")).font(.system(size: 13, weight: .semibold))
+            }
+            .foregroundStyle(player.shuffle ? .white : Brand.accent)
+            .padding(.horizontal, 22)
+            .frame(height: 32)
+            .background(player.shuffle ? Brand.accent : hovering ? MZ.elevatedHover : MZ.elevated,
+                        in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+        }
+        .buttonStyle(PressScaleStyle(scale: 0.97))
+        .onHover { hovering = $0 }
+        .help(L("Phát ngẫu nhiên"))
     }
 }
 
 /// Thanh tiêu đề dính trên cùng, hiện khi đã cuộn qua đầu trang.
 struct StickyHeader: View {
     let visible: Bool
-    let tint: Color
     let title: String
     let isPlaying: Bool
     let onPlay: () -> Void
 
     var body: some View {
         HStack(spacing: 12) {
-            PlayButton(isPlaying: isPlaying, size: 44, action: onPlay)
-            Text(title).font(.system(size: 22, weight: .bold)).lineLimit(1)
+            PlayButton(isPlaying: isPlaying, size: 32, action: onPlay)
+            Text(title).font(.system(size: 15, weight: .semibold)).lineLimit(1)
             Spacer()
         }
-        .padding(.horizontal, 24)
-        .frame(height: 64)
-        .background(tint.overlay(Color.black.opacity(0.45)))
+        .padding(.horizontal, 40)
+        .frame(height: 52)
+        .background(.regularMaterial)
         .opacity(visible ? 1 : 0)
         .allowsHitTesting(visible)
         .animation(.easeOut(duration: 0.2), value: visible)
@@ -61,7 +104,6 @@ struct StickyHeader: View {
 
 /// Màn trang có cuộn + thanh dính.
 private struct PageScroll<Content: View>: View {
-    let tint: Color
     let title: String
     let isPlaying: Bool
     let onPlay: () -> Void
@@ -78,7 +120,7 @@ private struct PageScroll<Content: View>: View {
         .coordinateSpace(name: "page")
         .onPreferenceChange(ScrollOffsetKey.self) { offset = $0 }
         .overlay(alignment: .top) {
-            StickyHeader(visible: offset < -260, tint: tint, title: title, isPlaying: isPlaying, onPlay: onPlay)
+            StickyHeader(visible: offset < -220, title: title, isPlaying: isPlaying, onPlay: onPlay)
         }
         .background(MZ.panel)
     }
@@ -126,11 +168,6 @@ struct CollectionView: View {
         }
     }
 
-    private var tint: Color {
-        guard let p = playlist else { return Brand.liked }
-        return ArtColor.color(for: lib.tracks(in: p).first) ?? MZ.hex(0x535353)
-    }
-
     private var isPlayingHere: Bool { player.contextKey == context.key && player.current != nil }
 
     private func playAll() {
@@ -139,7 +176,7 @@ struct CollectionView: View {
 
     var body: some View {
         let list = shown
-        PageScroll(tint: tint, title: playlist?.name ?? L("Bài hát đã thích"),
+        PageScroll(title: playlist?.name ?? L("Bài hát đã thích"),
                    isPlaying: isPlayingHere && player.isPlaying, onPlay: playAll) {
             header(list)
             actionBar(list)
@@ -149,14 +186,14 @@ struct CollectionView: View {
                     TrackTableHeader(showSource: width > 860, showDate: width > 680)
                 }
             }
-            .padding(.horizontal, 24)
+            .padding(.horizontal, 40)
 
             LazyVStack(spacing: 0) {
                 ForEach(Array(list.enumerated()), id: \.element.id) { i, t in
                     row(i, t, list)
                 }
             }
-            .padding(.horizontal, 24)
+            .padding(.horizontal, 40)
 
             if list.isEmpty && lib.jobs.isEmpty { emptyState }
             Color.clear.frame(height: 32)
@@ -197,29 +234,28 @@ struct CollectionView: View {
     private func header(_ list: [Track]) -> some View {
         let total = list.reduce(0) { $0 + $1.duration }
         let compact = width < 760
-        return PageHeader(tint: tint, kind: playlist == nil ? "Playlist" : "Playlist", title: playlist?.name ?? L("Bài hát đã thích"),
+        return PageHeader(kind: playlist == nil ? "Playlist" : "Playlist", title: playlist?.name ?? L("Bài hát đã thích"),
                           compact: compact) {
             Group {
-                if let p = playlist { PlaylistCover(playlist: p, size: compact ? 160 : 232) }
-                else { LikedCover(size: compact ? 160 : 232) }
+                if let p = playlist { PlaylistCover(playlist: p, size: compact ? 150 : 200) }
+                else { LikedCover(size: compact ? 150 : 200) }
             }
             .onTapGesture { if let p = playlist { UIState.shared.renaming = p } }
         } meta: {
-            Text(L("Bạn")).fontWeight(.bold)
+            Text(L("Bạn")).fontWeight(.semibold)
             Text(L("• \(list.count) bài hát\(total > 0 ? ", \(formatLength(total))" : "")"))
-                .foregroundStyle(.white.opacity(0.75))
         }
     }
 
     private func actionBar(_ list: [Track]) -> some View {
         let allDownloaded = !list.isEmpty && list.allSatisfy { lib.isDownloaded($0) }
-        return HStack(spacing: 24) {
-            PlayButton(isPlaying: isPlayingHere && player.isPlaying, loading: isPlayingHere && player.isResolving, action: playAll)
+        return HStack(spacing: 12) {
+            PlayPill(isPlaying: isPlayingHere && player.isPlaying, loading: isPlayingHere && player.isResolving, action: playAll)
                 .disabled(list.isEmpty)
                 .opacity(list.isEmpty ? 0.5 : 1)
-            IconButton(symbol: "shuffle", active: player.shuffle, size: 26, help: L("Phát ngẫu nhiên")) { player.shuffle.toggle() }
+            ShufflePill()
             IconButton(symbol: allDownloaded ? "arrow.down.circle.fill" : "arrow.down.circle", active: allDownloaded,
-                       size: 26, help: allDownloaded ? L("Đã tải xuống") : L("Tải xuống"), dot: false) {
+                       size: 20, help: allDownloaded ? L("Đã tải xuống") : L("Tải xuống"), dot: false) {
                 if !allDownloaded {
                     lib.downloadAll(list)
                     UIState.shared.show(toast: L("Đang tải xuống \(list.filter { !lib.isDownloaded($0) }.count) bài hát"))
@@ -237,7 +273,7 @@ struct CollectionView: View {
                     Button(L("Thêm vào danh sách chờ"), systemImage: "text.badge.plus") { UIState.shared.addToQueue(list) }
                 }
             } label: {
-                Image(systemName: "ellipsis").font(.system(size: 24, weight: .bold)).foregroundStyle(MZ.subtext)
+                Image(systemName: "ellipsis").font(.system(size: 18, weight: .bold)).foregroundStyle(MZ.subtext)
             }
             .menuStyle(.button)
             .buttonStyle(.plain)
@@ -285,9 +321,8 @@ struct CollectionView: View {
             .menuIndicator(.hidden)
             .fixedSize()
         }
-        .padding(.horizontal, 24)
+        .padding(.horizontal, 40)
         .padding(.vertical, 22)
-        .background(LinearGradient(colors: [tint.opacity(0.4), .clear], startPoint: .top, endPoint: .bottom))
     }
 
     private var sortTitle: String {
@@ -302,7 +337,7 @@ struct CollectionView: View {
 
     private var emptyState: some View {
         VStack(spacing: 12) {
-            Image(systemName: playlist == nil ? "heart" : "music.note.list").font(.system(size: 44)).foregroundStyle(MZ.subtext)
+            Image(systemName: playlist == nil ? "star" : "music.note.list").font(.system(size: 44)).foregroundStyle(MZ.subtext)
             Text(playlist == nil ? L("Bài hát bạn thích sẽ xuất hiện ở đây") : L("Hãy tìm nội dung cho playlist của bạn"))
                 .font(.system(size: 22, weight: .bold))
             Text(playlist == nil
@@ -313,8 +348,8 @@ struct CollectionView: View {
                 .multilineTextAlignment(.center)
                 .frame(maxWidth: 460)
             Button { Router.shared.go(.search); NotificationCenter.default.post(name: .focusSearch, object: nil) } label: {
-                Text(L("Tìm bài hát")).font(.system(size: 14, weight: .bold)).foregroundStyle(.black)
-                    .padding(.horizontal, 22).padding(.vertical, 10).background(.white, in: Capsule())
+                Text(L("Tìm bài hát")).font(.system(size: 14, weight: .bold)).foregroundStyle(.white)
+                    .padding(.horizontal, 22).padding(.vertical, 10).background(Brand.accent, in: Capsule())
             }
             .buttonStyle(PressScaleStyle())
             .padding(.top, 8)
@@ -382,17 +417,12 @@ struct RemotePageView: View {
         return page?.art ?? tracks.first?.artworkURL
     }
 
-    private var tint: Color {
-        if case .mix(let t) = target, let c = ArtColor.color(for: t) { return c }
-        return ArtColor.color(url: art) ?? MZ.hex(0x535353)
-    }
-
     private func playAll() {
         if isPlayingHere { player.toggle() } else { player.play(tracks, context: context) }
     }
 
     var body: some View {
-        PageScroll(tint: tint, title: page?.title ?? target.title, isPlaying: isPlayingHere && player.isPlaying, onPlay: playAll) {
+        PageScroll(title: page?.title ?? target.title, isPlaying: isPlayingHere && player.isPlaying, onPlay: playAll) {
             header
             actions
             VStack(alignment: .leading, spacing: 0) {
@@ -420,7 +450,7 @@ struct RemotePageView: View {
                     }
                 }
             }
-            .padding(.horizontal, 24)
+            .padding(.horizontal, 40)
             .padding(.bottom, 32)
         }
         .background(WidthReader(width: $width))
@@ -440,38 +470,37 @@ struct RemotePageView: View {
 
     private var header: some View {
         let compact = width < 760
-        let size: CGFloat = compact ? 160 : 232
-        return PageHeader(tint: tint, kind: kindLabel, title: page?.title ?? target.title, compact: compact) {
+        let size: CGFloat = compact ? 150 : 200
+        return PageHeader(kind: kindLabel, title: page?.title ?? target.title, compact: compact) {
             Group {
                 if case .mix(let t) = target {
-                    ArtworkView(track: t, size: size, radius: 6)
+                    ArtworkView(track: t, size: size, radius: 8)
                 } else {
                     RemoteImage(url: art, placeholder: target.isArtist ? "person.fill" : "music.note.list")
                         .frame(width: size, height: size)
-                        .clipShape(target.isArtist ? AnyShape(Circle()) : AnyShape(RoundedRectangle(cornerRadius: 6)))
+                        .clipShape(target.isArtist ? AnyShape(Circle()) : AnyShape(RoundedRectangle(cornerRadius: 8)))
                 }
             }
         } meta: {
             if let page, target.isArtist {
-                // Như YouTube Music / Spotify: số người nghe hằng tháng ngay dưới tên.
-                Text(page.subtitle).foregroundStyle(.white.opacity(0.85)).lineLimit(1)
+                // Như YouTube Music: số người nghe hằng tháng ngay dưới tên.
+                Text(page.subtitle).lineLimit(1)
             } else if let page {
-                Text("Muzify").fontWeight(.bold)
+                Text("Muzify").fontWeight(.semibold)
                 Text(L("•\(page.subtitle.isEmpty ? "" : " \(page.subtitle) •") \(page.tracks.count) bài hát"))
-                    .foregroundStyle(.white.opacity(0.8))
                     .lineLimit(1)
             } else {
-                Text(L("Đang tải…")).foregroundStyle(.white.opacity(0.8))
+                Text(L("Đang tải…"))
             }
         }
     }
 
     private var actions: some View {
-        HStack(spacing: 24) {
-            PlayButton(isPlaying: isPlayingHere && player.isPlaying, loading: isPlayingHere && player.isResolving, action: playAll)
+        HStack(spacing: 12) {
+            PlayPill(isPlaying: isPlayingHere && player.isPlaying, loading: isPlayingHere && player.isResolving, action: playAll)
                 .disabled(tracks.isEmpty)
                 .opacity(tracks.isEmpty ? 0.5 : 1)
-            IconButton(symbol: "shuffle", active: player.shuffle, size: 26, help: L("Phát ngẫu nhiên")) { player.shuffle.toggle() }
+            ShufflePill()
             if case .artist(let name) = target {
                 OutlineButton(title: lib.isFollowing(name) ? L("Đang theo dõi") : L("Theo dõi")) {
                     let was = lib.isFollowing(name)
@@ -479,7 +508,7 @@ struct RemotePageView: View {
                     UIState.shared.show(toast: was ? L("Đã xoá khỏi Thư viện") : L("Đã thêm vào Thư viện"))
                 }
             } else {
-                IconButton(symbol: "plus.circle", size: 26, help: L("Lưu vào Thư viện"), dot: false) {
+                IconButton(symbol: "plus.circle", size: 20, help: L("Lưu vào Thư viện"), dot: false) {
                     let id = lib.savePlaylist(name: page?.title ?? target.title, tracks: tracks)
                     UIState.shared.show(toast: L("Đã lưu vào Thư viện"))
                     Router.shared.go(.playlist(id))
@@ -488,7 +517,7 @@ struct RemotePageView: View {
             }
             Menu {
                 Button(L("Thêm vào danh sách chờ"), systemImage: "text.badge.plus") { UIState.shared.addToQueue(tracks) }
-                Button(L("Thích tất cả"), systemImage: "heart") {
+                Button(L("Thích tất cả"), systemImage: "star") {
                     tracks.forEach { lib.setLiked($0, true) }
                     UIState.shared.show(toast: L("Đã thêm \(tracks.count) bài vào Bài hát đã thích"))
                 }
@@ -496,7 +525,7 @@ struct RemotePageView: View {
                     Button(L("Mix tương tự"), systemImage: "dot.radiowaves.left.and.right") { Router.shared.go(.remote(.mix(first))) }
                 }
             } label: {
-                Image(systemName: "ellipsis").font(.system(size: 24, weight: .bold)).foregroundStyle(MZ.subtext)
+                Image(systemName: "ellipsis").font(.system(size: 18, weight: .bold)).foregroundStyle(MZ.subtext)
             }
             .menuStyle(.button)
             .buttonStyle(.plain)
@@ -505,15 +534,14 @@ struct RemotePageView: View {
             .disabled(tracks.isEmpty)
             Spacer()
         }
-        .padding(.horizontal, 24)
+        .padding(.horizontal, 40)
         .padding(.vertical, 22)
-        .background(LinearGradient(colors: [tint.opacity(0.4), .clear], startPoint: .top, endPoint: .bottom))
     }
 
     /// "Giới thiệu": ảnh bìa, người nghe, người đăng ký, mô tả — đúng như trang nghệ sĩ trên YouTube Music.
     private func about(_ info: ArtistInfo) -> some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text(L("Giới thiệu")).font(.system(size: 24, weight: .bold))
+            Text(L("Giới thiệu")).font(.system(size: 20, weight: .bold))
             ZStack(alignment: .bottomLeading) {
                 RemoteImage(url: info.banner ?? info.picture, placeholder: "person.fill")
                     .frame(maxWidth: 760, minHeight: 300, maxHeight: 300)

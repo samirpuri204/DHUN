@@ -38,7 +38,8 @@ struct NowPlayingScreen: View {
             }
         }
         .foregroundStyle(.white)
-        .background(LinearGradient(colors: [tint, tint.opacity(0.55), MZ.base], startPoint: .top, endPoint: .bottom).ignoresSafeArea())
+        .environment(\.colorScheme, .dark)
+        .background(LinearGradient(colors: [tint, tint.opacity(0.75), .black], startPoint: .top, endPoint: .bottom).ignoresSafeArea())
         .offset(y: dragY)
         .gesture(DragGesture().onChanged { g in dragY = max(g.translation.height, 0) }
             .onEnded { g in
@@ -158,7 +159,7 @@ struct NowPlayingScreen: View {
                     ForEach(Array(lines[cur..<min(cur + 4, lines.count)])) { line in
                         Text(line.text.isEmpty ? "♪" : line.text)
                             .font(.system(size: 20, weight: .bold))
-                            .foregroundStyle(line.id == lines[cur].id ? Color.white : Color.black.opacity(0.65))
+                            .foregroundStyle(line.id == lines[cur].id ? Color.white : Color.white.opacity(0.42))
                             .frame(maxWidth: .infinity, alignment: .leading)
                             .lineLimit(2)
                     }
@@ -223,13 +224,13 @@ struct MobileLyrics: View {
                         let sung = synced && current.map { line.id < $0 } ?? false
                         Text(line.text.isEmpty ? "♪" : line.text)
                             .font(.system(size: 24, weight: .bold))
-                            .foregroundStyle(isCur ? Color.white : sung ? Color.white.opacity(0.6) : synced ? Color.black.opacity(0.75) : .white)
+                            .foregroundStyle(isCur ? Color.white : sung ? Color.white.opacity(0.6) : synced ? Color.white.opacity(0.42) : .white)
                             .frame(maxWidth: .infinity, alignment: .leading)
                             .id(line.id)
                             .onTapGesture { if let t = store.seekTime(for: line) { player.seek(to: t) } }
                             .animation(.easeInOut(duration: 0.3), value: isCur)
                     }
-                    Text(match).font(.system(size: 12, weight: .semibold)).foregroundStyle(.black.opacity(0.6)).padding(.top, 30)
+                    Text(match).font(.system(size: 12, weight: .semibold)).foregroundStyle(.white.opacity(0.6)).padding(.top, 30)
                 }
                 .padding(.horizontal, 24)
                 .padding(.vertical, 40)

@@ -27,18 +27,18 @@ private struct BrowseView: View {
             VStack(alignment: .leading, spacing: 32) {
                 if !search.recent.isEmpty {
                     VStack(alignment: .leading, spacing: 12) {
-                        Text(L("Tìm kiếm gần đây")).font(.system(size: 24, weight: .bold))
+                        Text(L("Tìm kiếm gần đây")).font(.system(size: 20, weight: .bold))
                         FlowChips(items: search.recent)
                     }
                 }
                 VStack(alignment: .leading, spacing: 16) {
-                    Text(L("Duyệt tìm tất cả")).font(.system(size: 24, weight: .bold))
+                    Text(L("Duyệt tìm tất cả")).font(.system(size: 20, weight: .bold))
                     LazyVGrid(columns: [GridItem(.adaptive(minimum: 190), spacing: 20)], spacing: 20) {
                         ForEach(Genre.all) { GenreCard(genre: $0) }
                     }
                 }
             }
-            .padding(24)
+            .padding(.horizontal, 40).padding(.vertical, 24)
         }
     }
 }
@@ -163,7 +163,7 @@ private struct SearchResultsView: View {
                     }
                 }
             }
-            .padding(24)
+            .padding(.horizontal, 40).padding(.vertical, 24)
             .animation(Brand.quick, value: search.results.map(\.id))
         }
     }
@@ -173,7 +173,7 @@ private struct SearchResultsView: View {
         if let top = search.results.first {
             HStack(alignment: .top, spacing: 24) {
                 VStack(alignment: .leading, spacing: 12) {
-                    Text(L("Kết quả hàng đầu")).font(.system(size: 24, weight: .bold))
+                    Text(L("Kết quả hàng đầu")).font(.system(size: 20, weight: .bold))
                     TopResultCard(track: top) {
                         search.remember(search.lastQuery)
                         player.play(search.results, startAt: top.id, context: context)
@@ -182,7 +182,7 @@ private struct SearchResultsView: View {
                 .frame(minWidth: 300, maxWidth: 440)
 
                 VStack(alignment: .leading, spacing: 12) {
-                    Text(L("Bài hát")).font(.system(size: 24, weight: .bold))
+                    Text(L("Bài hát")).font(.system(size: 20, weight: .bold))
                     VStack(spacing: 0) {
                         ForEach(search.results.prefix(4)) { t in
                             TrackRow(number: nil, track: t, queue: search.results, context: context,
@@ -194,7 +194,7 @@ private struct SearchResultsView: View {
         }
         if !artists.isEmpty {
             VStack(alignment: .leading, spacing: 12) {
-                Text(L("Nghệ sĩ")).font(.system(size: 24, weight: .bold))
+                Text(L("Nghệ sĩ")).font(.system(size: 20, weight: .bold))
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 0) {
                         ForEach(artists.prefix(8)) { a in artistCard(a) }
@@ -205,7 +205,7 @@ private struct SearchResultsView: View {
         }
         if !local.isEmpty && settings.provider != .all {
             VStack(alignment: .leading, spacing: 12) {
-                Text(L("Trong Bài hát đã thích")).font(.system(size: 24, weight: .bold))
+                Text(L("Trong Bài hát đã thích")).font(.system(size: 20, weight: .bold))
                 VStack(spacing: 0) {
                     ForEach(local.prefix(5)) { t in
                         TrackRow(number: nil, track: t, queue: local, context: ("liked", L("Bài hát đã thích")))
@@ -215,7 +215,7 @@ private struct SearchResultsView: View {
         }
         if search.results.count > 4 {
             VStack(alignment: .leading, spacing: 12) {
-                Text(L("Thêm bài hát")).font(.system(size: 24, weight: .bold))
+                Text(L("Thêm bài hát")).font(.system(size: 20, weight: .bold))
                 VStack(spacing: 0) {
                     ForEach(search.results.dropFirst(4)) { t in
                         TrackRow(number: nil, track: t, queue: search.results, context: context,

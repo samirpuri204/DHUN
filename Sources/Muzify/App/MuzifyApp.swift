@@ -10,7 +10,7 @@ struct MuzifyApp: App {
         Window("Muzify", id: "main") {
             RootView()
                 .frame(minWidth: 1000, minHeight: 640)
-                .preferredColorScheme(.dark)
+                .tint(Brand.accent)
         }
         .windowStyle(.hiddenTitleBar)
         .defaultSize(width: 1360, height: 880)
@@ -18,21 +18,21 @@ struct MuzifyApp: App {
 
         // Cửa sổ nổi (mini player) — mở từ thanh phát hoặc thanh menu.
         Window("Muzify Mini", id: "mini") {
-            MiniPlayerView(style: .window).preferredColorScheme(.dark)
+            MiniPlayerView(style: .window).tint(Brand.accent)
         }
         .windowStyle(.hiddenTitleBar)
         .windowResizability(.contentSize)
         .defaultPosition(.topTrailing)
 
         MenuBarExtra(isInserted: $menuBarPlayer) {
-            MiniPlayerView(style: .menuBar).preferredColorScheme(.dark)
+            MiniPlayerView(style: .menuBar).tint(Brand.accent)
         } label: {
             MenuBarLabel()
         }
         .menuBarExtraStyle(.window)
 
         Settings {
-            SettingsView().preferredColorScheme(.dark)
+            SettingsView().tint(Brand.accent)
         }
     }
 }
@@ -48,7 +48,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             Presence.shared.start()
             _ = AccountState.shared // đã đăng nhập YouTube → bắt đầu đồng bộ
         }
-        // Phím cách = phát/tạm dừng (khi không gõ chữ), giống Spotify.
+        // Phím cách = phát/tạm dừng (khi không gõ chữ), như các app nhạc khác.
         keyMonitor = NSEvent.addLocalMonitorForEvents(matching: .keyDown) { e in
             let mods = e.modifierFlags.intersection(.deviceIndependentFlagsMask).subtracting([.capsLock, .numericPad, .function])
             guard e.keyCode == 49, mods.isEmpty, !(NSApp.keyWindow?.firstResponder is NSText),

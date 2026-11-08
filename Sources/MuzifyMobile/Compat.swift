@@ -59,8 +59,8 @@ extension View {
 struct AirPlayRouteButton: UIViewRepresentable {
     func makeUIView(context: Context) -> AVRoutePickerView {
         let v = AVRoutePickerView()
-        v.tintColor = UIColor(white: 0.75, alpha: 1)
-        v.activeTintColor = UIColor(red: 0x1E / 255, green: 0xD7 / 255, blue: 0x60 / 255, alpha: 1)
+        v.tintColor = .secondaryLabel
+        v.activeTintColor = UIColor(red: 0xFA / 255, green: 0x2D / 255, blue: 0x48 / 255, alpha: 1)
         v.prioritizesVideoDevices = false
         return v
     }

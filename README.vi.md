@@ -5,7 +5,7 @@
 <h1 align="center">Muzify</h1>
 
 <p align="center">
-  Trình phát nhạc miễn phí cho <b>macOS</b>, <b>iPhone</b> và <b>iPad</b>, giao diện kiểu Spotify.<br>
+  Trình phát nhạc miễn phí cho <b>macOS</b>, <b>iPhone</b> và <b>iPad</b>, giao diện kiểu Apple Music.<br>
   Swift &amp; SwiftUI thuần · không cần tài khoản · thư viện nằm trên máy bạn.
 </p>
 
@@ -17,9 +17,9 @@
 
 | Nền tảng | Trạng thái | Bố cục |
 |---|---|---|
-| **macOS 14+** (Apple Silicon & Intel) | Hỗ trợ | Bố cục Spotify desktop: Thư viện bên trái · nội dung · khung Đang phát · thanh phát, mini player trên thanh menu, cửa sổ nổi |
+| **macOS 14+** (Apple Silicon & Intel) | Hỗ trợ | Bố cục kiểu Apple Music: cột trái nền mờ · thanh phát trên cùng · nội dung · khung lời bài hát / danh sách chờ, chế độ sáng & tối, mini player trên thanh menu, cửa sổ nổi |
 | **iPhone (iOS 17+)** | Hỗ trợ | Thanh tab (Trang chủ · Tìm kiếm · Thư viện), mini player trên thanh tab, màn Đang phát toàn màn hình |
-| **iPad (iPadOS 17+)** | Hỗ trợ | Cột bên trái kiểu Spotify + nội dung, mini player, màn Đang phát toàn màn hình |
+| **iPad (iPadOS 17+)** | Hỗ trợ | Cột bên trái + nội dung, mini player, màn Đang phát toàn màn hình |
 
 Bản iOS chạy độc lập, không cần app trên Mac.
 
@@ -41,7 +41,7 @@ Mỗi lần push lên `main`, GitHub Actions tự build (app macOS, app iOS, và
 ## Tính năng
 
 - **Tìm một lần, đủ mọi nguồn** — nhạc trên máy + YouTube Music trong một danh sách, bỏ bài trùng. Có thêm SoundCloud và API riêng.
-- **Thích ≠ Tải xuống** (giống Spotify): ⊕ lưu bài vào thư viện và vẫn phát online; tải về để nghe offline là việc riêng, từng bài hoặc cả playlist.
+- **Thích ≠ Tải xuống**: ☆ lưu bài vào thư viện và vẫn phát online; tải về để nghe offline là việc riêng, từng bài hoặc cả playlist.
 - **Trang chủ**: mix theo nhạc bạn nghe, gợi ý, kệ nhạc YouTube Music, **bảng xếp hạng** (Apple Music Việt Nam, Deezer toàn cầu — dự phòng Apple Music Mỹ). Nguồn nào tải xong thì hiện trước.
 - **Lời bài hát chạy theo nhạc** — ưu tiên YouTube Music (khớp đúng video đang phát), dự phòng LRCLIB, sáng từng dòng như karaoke, bấm vào dòng để tua. Tự canh lại khi intro bị bỏ qua.
 - **Bỏ qua đoạn không phải nhạc** trong MV (intro, outro, đoạn nói) nhờ SponsorBlock.
@@ -50,7 +50,7 @@ Mỗi lần push lên `main`, GitHub Actions tự build (app macOS, app iOS, và
 - **Thư viện**: playlist (kéo để sắp xếp trên Mac), nghệ sĩ theo dõi, nhập tệp nhạc, dán link YouTube / YouTube Music / bài Spotify để tải.
 - **Tài khoản YouTube (tuỳ chọn)**: đăng nhập để trang chủ giống YouTube Music của bạn (Chọn nhanh, mix dành riêng, bài đã thích, playlist). Đồng bộ bài đã thích, nghệ sĩ theo dõi, playlist với tài khoản **chỉ khi bấm “Đồng bộ ngay”** — dữ liệu trên máy là chính. Có thể thay dữ liệu trên máy bằng dữ liệu YouTube, hoặc ghi bài đã nghe vào lịch sử YouTube (tắt mặc định).
 - **Trang nghệ sĩ** lấy đúng từ YouTube Music: ảnh, người nghe hằng tháng, người đăng ký, mô tả, bài hát hàng đầu.
-- **Riêng Mac**: mini player trên thanh menu, cửa sổ nổi luôn ở trên, chế độ toàn màn hình, phím media, phím tắt kiểu Spotify (Space, ⌘← / ⌘→, ⌘↑ / ⌘↓, ⌘K…), trạng thái “Đang nghe…” trên Discord.
+- **Riêng Mac**: mini player trên thanh menu, cửa sổ nổi luôn ở trên, chế độ toàn màn hình, phím media, phím tắt quen thuộc (Space, ⌘← / ⌘→, ⌘↑ / ⌘↓, ⌘K…), trạng thái “Đang nghe…” trên Discord.
 - **Tiếng Việt & English** — theo ngôn ngữ hệ thống hoặc chọn trong Cài đặt.
 
 ![Trang nghệ sĩ](docs/images/macos-artist.png)

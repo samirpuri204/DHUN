@@ -5,7 +5,7 @@
 <h1 align="center">Muzify</h1>
 
 <p align="center">
-  A free music player for <b>macOS</b>, <b>iPhone</b> and <b>iPad</b> with a Spotify-style interface.<br>
+  A free music player for <b>macOS</b>, <b>iPhone</b> and <b>iPad</b> with an Apple Music–style interface.<br>
   Native Swift &amp; SwiftUI · no account · your library stays on your device.
 </p>
 
@@ -25,9 +25,9 @@
 
 | Platform | Status | Layout |
 |---|---|---|
-| **macOS 14+** (Apple Silicon & Intel) | Supported | Spotify desktop layout: library sidebar · main view · Now Playing panel · player bar, menu-bar mini player, floating mini player |
+| **macOS 14+** (Apple Silicon & Intel) | Supported | Apple Music–style layout: translucent sidebar · player bar on top · main view · lyrics / queue panel, light & dark mode, menu-bar mini player, floating mini player |
 | **iPhone (iOS 17+)** | Supported | Tab bar (Home · Search · Library), mini player above the tab bar, full-screen Now Playing |
-| **iPad (iPadOS 17+)** | Supported | Spotify-style sidebar + detail view, mini player, full-screen Now Playing |
+| **iPad (iPadOS 17+)** | Supported | Sidebar + detail view, mini player, full-screen Now Playing |
 
 The iOS app is fully standalone — it does not need the Mac app.
 
@@ -49,7 +49,7 @@ Every push to `main` is built by GitHub Actions (macOS app, iOS app, and a smoke
 ## Features
 
 - **Search everything at once** — your local music + YouTube Music in one list, duplicates removed. SoundCloud and a custom API are also available.
-- **Like ≠ Download** (like Spotify): ⊕ saves a song to your library and streams it; downloading for offline listening is separate, per song or per playlist.
+- **Like ≠ Download**: ☆ saves a song to your library and streams it; downloading for offline listening is separate, per song or per playlist.
 - **Home**: daily mixes from what you play, recommendations, YouTube Music shelves, **charts** (Apple Music Vietnam, Deezer global with an Apple Music US fallback). Sections appear as soon as each source loads.
 - **Synced lyrics** — YouTube Music first (exact match for the playing video), LRCLIB as fallback, karaoke-style highlighting, tap a line to seek. Lyrics are shifted automatically when an intro is skipped.
 - **Skip non-music sections** of music videos (intros, outros, talking) with SponsorBlock.
@@ -58,7 +58,7 @@ Every push to `main` is built by GitHub Actions (macOS app, iOS app, and a smoke
 - **Library**: playlists (drag to reorder on Mac), followed artists, import audio files, paste YouTube / YouTube Music / Spotify track links to download.
 - **YouTube account (optional)**: sign in to get your own YouTube Music home (Quick picks, personal mixes, your liked songs and playlists). Sync liked songs, followed artists and playlists with your account **only when you press “Sync now”** — data on your device comes first. You can also replace local data with your YouTube data, or send songs you play to your YouTube history (off by default).
 - **Artist pages** straight from YouTube Music: photo, monthly listeners, subscribers, description and top songs.
-- **Mac extras**: menu-bar mini player, always-on-top floating player, full-screen player, media keys, Spotify-style shortcuts (Space, ⌘← / ⌘→, ⌘↑ / ⌘↓, ⌘K…), Discord “Listening to…” status.
+- **Mac extras**: menu-bar mini player, always-on-top floating player, full-screen player, media keys, familiar shortcuts (Space, ⌘← / ⌘→, ⌘↑ / ⌘↓, ⌘K…), Discord “Listening to…” status.
 - **English & Tiếng Việt** — follows the system language or pick one in Settings.
 
 ![Artist page](docs/images/macos-artist.png)

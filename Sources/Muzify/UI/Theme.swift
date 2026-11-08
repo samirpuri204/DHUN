@@ -4,39 +4,64 @@ import SwiftUI
 import AppKit
 #endif
 
-// MARK: - Bảng màu (giao diện tối kiểu Spotify desktop)
+// MARK: - Bảng màu (theo chế độ sáng / tối của hệ thống)
 
 enum MZ {
     static func hex(_ v: UInt32, _ a: Double = 1) -> Color {
         Color(.sRGB, red: Double((v >> 16) & 0xFF) / 255, green: Double((v >> 8) & 0xFF) / 255,
               blue: Double(v & 0xFF) / 255, opacity: a)
     }
-    /// Nền ngoài cùng (giữa các khung).
-    static let base = hex(0x000000)
+    /// Màu đổi theo chế độ sáng / tối.
+    static func dynamic(_ light: UInt32, _ dark: UInt32, lightAlpha: Double = 1, darkAlpha: Double = 1) -> Color {
+        func parts(_ v: UInt32) -> (CGFloat, CGFloat, CGFloat) {
+            (CGFloat((v >> 16) & 0xFF) / 255, CGFloat((v >> 8) & 0xFF) / 255, CGFloat(v & 0xFF) / 255)
+        }
+        let l = parts(light), d = parts(dark)
+        #if os(macOS)
+        return Color(nsColor: NSColor(name: nil) { a in
+            a.bestMatch(from: [.darkAqua, .aqua]) == .darkAqua
+                ? NSColor(srgbRed: d.0, green: d.1, blue: d.2, alpha: darkAlpha)
+                : NSColor(srgbRed: l.0, green: l.1, blue: l.2, alpha: lightAlpha)
+        })
+        #else
+        return Color(uiColor: UIColor { t in
+            t.userInterfaceStyle == .dark
+                ? UIColor(red: d.0, green: d.1, blue: d.2, alpha: darkAlpha)
+                : UIColor(red: l.0, green: l.1, blue: l.2, alpha: lightAlpha)
+        })
+        #endif
+    }
+    /// Nền cửa sổ.
+    static let base = dynamic(0xFFFFFF, 0x1E1E1E)
     /// Khung nội dung.
-    static let panel = hex(0x121212)
-    /// Thẻ, ô tìm kiếm, nút tròn.
-    static let elevated = hex(0x1F1F1F)
-    static let elevatedHover = hex(0x2A2A2A)
-    static let card = hex(0x181818)
-    static let text = Color.white
-    static let subtext = hex(0xB3B3B3)
-    static let divider = Color.white.opacity(0.1)
+    static let panel = dynamic(0xFFFFFF, 0x1E1E1E)
+    /// Thẻ, ô nhập, ô đang phát.
+    static let elevated = dynamic(0xF2F2F4, 0x2C2C2E)
+    static let elevatedHover = dynamic(0xE8E8EB, 0x3A3A3C)
+    static let card = dynamic(0xF5F5F7, 0x2C2C2E)
+    /// Ô đang phát trên thanh trên cùng.
+    static let lcd = dynamic(0xF0F0F2, 0x3A3A3C)
+    static let text = dynamic(0x1D1D1F, 0xFFFFFF)
+    static let subtext = dynamic(0x6E6E73, 0xA1A1A6)
+    static let divider = dynamic(0x000000, 0xFFFFFF, lightAlpha: 0.1, darkAlpha: 0.1)
     /// Nền khi rê chuột / đang chọn.
-    static let hover = Color.white.opacity(0.1)
-    static let selected = Color.white.opacity(0.16)
-    static let barTrack = hex(0x4D4D4D)
+    static let hover = dynamic(0x000000, 0xFFFFFF, lightAlpha: 0.05, darkAlpha: 0.08)
+    static let selected = dynamic(0x000000, 0xFFFFFF, lightAlpha: 0.1, darkAlpha: 0.14)
+    /// Dòng xen kẽ trong danh sách bài hát.
+    static let stripe = dynamic(0x000000, 0xFFFFFF, lightAlpha: 0.025, darkAlpha: 0.035)
+    static let barTrack = dynamic(0x000000, 0xFFFFFF, lightAlpha: 0.14, darkAlpha: 0.2)
+    static let barFill = dynamic(0x000000, 0xFFFFFF, lightAlpha: 0.55, darkAlpha: 0.75)
 }
 
 /// Màu thương hiệu Muzify — đổi ở đây là đổi toàn app.
 enum Brand {
-    static let accent = MZ.hex(0x1ED760)
-    static let accentHover = MZ.hex(0x3BE477)
+    static let accent = MZ.hex(0xFA2D48)
+    static let accentHover = MZ.hex(0xFB5068)
     /// Ảnh bìa "Bài hát đã thích".
-    static let likedTop = MZ.hex(0x450AF5)
-    static let likedBottom = MZ.hex(0xC4EFD9)
-    /// Nền đầu trang "Bài hát đã thích".
-    static let liked = MZ.hex(0x5038A0)
+    static let likedTop = MZ.hex(0xFF6B85)
+    static let likedBottom = MZ.hex(0xFA233B)
+    /// Màu đại diện cho "Bài hát đã thích".
+    static let liked = MZ.hex(0xFA2D48)
 
     static let quick = Animation.easeOut(duration: 0.15)
     static let spring = Animation.spring(response: 0.35, dampingFraction: 0.8)
@@ -66,7 +91,7 @@ struct PlayButton: View {
         Button(action: action) {
             Group {
                 if loading {
-                    Spinner(color: .black)
+                    Spinner(color: .white)
                 } else {
                     Image(systemName: isPlaying ? "pause.fill" : "play.fill")
                         .font(.system(size: size * 0.4, weight: .bold))
@@ -74,10 +99,9 @@ struct PlayButton: View {
                         .contentTransition(.symbolEffect(.replace))
                 }
             }
-            .foregroundStyle(.black)
+            .foregroundStyle(.white)
             .frame(width: size, height: size)
             .background(hovering ? Brand.accentHover : Brand.accent, in: Circle())
-            .shadow(color: .black.opacity(0.3), radius: 8, y: 8)
             .scaleEffect(hovering ? 1.04 : 1)
         }
         .buttonStyle(PressScaleStyle())
@@ -86,13 +110,13 @@ struct PlayButton: View {
     }
 }
 
-/// Nút điều khiển nhỏ: xám → trắng khi rê chuột; đang bật thì màu nhấn + chấm nhỏ bên dưới.
+/// Nút điều khiển nhỏ: xám → đậm khi rê chuột; đang bật thì màu nhấn.
 struct IconButton: View {
     let symbol: String
     var active = false
     var size: CGFloat = 15
     var help = ""
-    var dot = true
+    var dot = false
     let action: () -> Void
     @State private var hovering = false
 
@@ -151,10 +175,10 @@ struct Chip: View {
         Button(action: action) {
             Text(title)
                 .font(.system(size: 13, weight: .medium))
-                .foregroundStyle(selected ? .black : MZ.text)
+                .foregroundStyle(selected ? .white : MZ.text)
                 .padding(.horizontal, 12)
                 .padding(.vertical, 6)
-                .background(selected ? MZ.text : hovering ? MZ.elevatedHover : MZ.elevated, in: Capsule())
+                .background(selected ? Brand.accent : hovering ? MZ.elevatedHover : MZ.elevated, in: Capsule())
         }
         .buttonStyle(PressScaleStyle())
         .onHover { hovering = $0 }
@@ -184,13 +208,15 @@ struct OutlineButton: View {
 
 // MARK: - Thanh tiến độ / âm lượng
 
-/// Cao 4pt bo tròn, rãnh #4D4D4D, phần đã chạy trắng; rê chuột (hoặc kéo) thì phần đã chạy đổi màu nhấn
-/// và hiện núm tròn trắng 12pt. Vùng bắt chuột cao hơn thanh để dễ trúng.
+/// Thanh bo tròn, rãnh và phần đã chạy cùng tông xám; rê chuột (hoặc kéo) thì hiện núm tròn.
+/// Vùng bắt chuột cao hơn thanh để dễ trúng.
 struct ScrubBar: View {
     let value: Double
     var onChanged: (Double) -> Void = { _ in }
     var onCommit: (Double) -> Void
-    var fill: Color = .white
+    var barHeight: CGFloat = 4
+    /// Luôn hiện núm (thanh âm lượng).
+    var showsKnob = false
     @State private var hovering = false
     @State private var drag: Double?
 
@@ -198,20 +224,19 @@ struct ScrubBar: View {
         GeometryReader { geo in
             let w = max(geo.size.width, 1)
             let v = min(max(drag ?? value, 0), 1)
-            let on = hovering || drag != nil
+            let on = showsKnob || hovering || drag != nil
             ZStack(alignment: .leading) {
-                Capsule().fill(MZ.barTrack)
+                Capsule().fill(MZ.barTrack).frame(height: barHeight)
                 Capsule()
-                    .fill(on ? Brand.accent : fill)
-                    .frame(width: max(w * v, v > 0 ? 4 : 0))
+                    .fill(MZ.barFill)
+                    .frame(width: max(w * v, v > 0 ? barHeight : 0), height: barHeight)
                 Circle()
                     .fill(.white)
-                    .frame(width: 12, height: 12)
-                    .shadow(color: .black.opacity(0.5), radius: 4, y: 2)
-                    .offset(x: min(max(w * v - 6, -6), w - 6))
+                    .frame(width: 10, height: 10)
+                    .shadow(color: .black.opacity(0.35), radius: 2, y: 1)
+                    .offset(x: min(max(w * v - 5, -5), w - 5))
                     .opacity(on ? 1 : 0)
             }
-            .frame(height: 4)
             .frame(maxHeight: .infinity)
             .contentShape(Rectangle())
             .gesture(
@@ -298,9 +323,9 @@ struct RemoteImage: View {
 struct LikedCover: View {
     var size: CGFloat
     var body: some View {
-        RoundedRectangle(cornerRadius: size > 60 ? 6 : 4, style: .continuous)
+        RoundedRectangle(cornerRadius: size > 60 ? 8 : 4, style: .continuous)
             .fill(LinearGradient(colors: [Brand.likedTop, Brand.likedBottom], startPoint: .topLeading, endPoint: .bottomTrailing))
-            .overlay(Image(systemName: "heart.fill").font(.system(size: size * 0.36)).foregroundStyle(.white))
+            .overlay(Image(systemName: "star.fill").font(.system(size: size * 0.42)).foregroundStyle(.white))
             .frame(width: size, height: size)
     }
 }
@@ -327,7 +352,7 @@ struct PlaylistCover: View {
             }
         }
         .frame(width: size, height: size)
-        .clipShape(RoundedRectangle(cornerRadius: size > 60 ? 6 : 4, style: .continuous))
+        .clipShape(RoundedRectangle(cornerRadius: size > 60 ? 8 : 4, style: .continuous))
     }
 }
 
@@ -348,7 +373,7 @@ enum ArtColor {
     private static let context = CIContext(options: [.workingColorSpace: NSNull()])
     @MainActor private static var cache: [String: Color] = [:]
 
-    /// Màu trung bình của ảnh, chỉnh cho đủ đậm để chữ trắng đọc được (giống nền đầu trang Spotify).
+    /// Màu trung bình của ảnh, chỉnh cho đủ đậm để chữ trắng đọc được.
     @MainActor static func color(for track: Track?) -> Color? {
         guard let t = track, let key = t.artwork ?? t.artworkURL else { return nil }
         if let c = cache[key] { return c }
@@ -419,10 +444,10 @@ struct PlainTextField: NSViewRepresentable {
         f.drawsBackground = false
         f.backgroundColor = .clear
         f.focusRingType = .none
-        f.textColor = .white
+        f.textColor = .labelColor
         f.font = .systemFont(ofSize: fontSize)
         f.placeholderAttributedString = NSAttributedString(string: placeholder, attributes: [
-            .foregroundColor: NSColor(white: 0.62, alpha: 1), .font: NSFont.systemFont(ofSize: fontSize),
+            .foregroundColor: NSColor.placeholderTextColor, .font: NSFont.systemFont(ofSize: fontSize),
         ])
         f.lineBreakMode = .byTruncatingTail
         f.cell?.usesSingleLineMode = true
@@ -461,7 +486,7 @@ struct PlainTextField: NSViewRepresentable {
             if let editor = n.userInfo?["NSFieldEditor"] as? NSTextView {
                 editor.drawsBackground = false
                 editor.backgroundColor = .clear
-                editor.insertionPointColor = .white
+                editor.insertionPointColor = .labelColor
             }
             parent.onBegin()
         }
@@ -485,6 +510,18 @@ struct PlainTextField: NSViewRepresentable {
             return false
         }
     }
+}
+
+/// Nền mờ xuyên cửa sổ của cột bên trái.
+struct SidebarMaterial: NSViewRepresentable {
+    func makeNSView(context: Context) -> NSVisualEffectView {
+        let v = NSVisualEffectView()
+        v.material = .sidebar
+        v.blendingMode = .behindWindow
+        v.state = .followsWindowActiveState
+        return v
+    }
+    func updateNSView(_ v: NSVisualEffectView, context: Context) {}
 }
 
 // MARK: - Kéo cửa sổ (thanh trên cùng khi ẩn thanh tiêu đề)
@@ -530,7 +567,7 @@ struct WidthReader: View {
     }
 }
 
-/// Vòng xoay chờ tự vẽ (ProgressView của macOS không đổi màu được nên bị chìm trên nút trắng / xanh).
+/// Vòng xoay chờ tự vẽ (ProgressView của macOS không đổi màu được nên bị chìm trên nút màu).
 struct Spinner: View {
     var color: Color = .white
     var size: CGFloat = 14

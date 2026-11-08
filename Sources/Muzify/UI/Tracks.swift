@@ -1,6 +1,6 @@
 import SwiftUI
 
-// MARK: - Nút thích (⊕ → ✓ xanh, như Spotify hiện tại)
+// MARK: - Nút thích (ngôi sao)
 
 struct LikeButton: View {
     @ObservedObject private var lib = MusicLibrary.shared
@@ -12,11 +12,9 @@ struct LikeButton: View {
         let liked = lib.isLiked(track)
         let locked = lib.libraryIndex(of: track).map { lib.tracks[$0].isLocalFile } ?? false
         Button { UIState.shared.toggleLike(track) } label: {
-            Image(systemName: liked ? "checkmark.circle.fill" : "plus.circle")
-                .font(.system(size: size, weight: liked ? .regular : .medium))
-                .symbolRenderingMode(liked ? .palette : .monochrome)
-                .foregroundStyle(liked ? AnyShapeStyle(.black) : AnyShapeStyle(hovering ? MZ.text : MZ.subtext),
-                                 liked ? AnyShapeStyle(hovering ? Brand.accentHover : Brand.accent) : AnyShapeStyle(.clear))
+            Image(systemName: liked ? "star.fill" : "star")
+                .font(.system(size: size, weight: .medium))
+                .foregroundStyle(liked ? (hovering ? Brand.accentHover : Brand.accent) : hovering ? MZ.text : MZ.subtext)
                 .scaleEffect(hovering ? 1.06 : 1)
                 .contentTransition(.symbolEffect(.replace))
         }
@@ -181,7 +179,7 @@ struct TrackRow: View {
 
                 VStack(alignment: .leading, spacing: 3) {
                     Text(track.title)
-                        .font(.system(size: 15))
+                        .font(.system(size: 13, weight: .medium))
                         .lineLimit(1)
                         .foregroundStyle(isCurrent ? Brand.accent : MZ.text)
                     HStack(spacing: 5) {
@@ -227,8 +225,8 @@ struct TrackRow: View {
         .foregroundStyle(MZ.subtext)
         .lineLimit(1)
         .padding(.horizontal, 16)
-        .frame(height: 56)
-        .background(hovering ? MZ.hover : .clear, in: RoundedRectangle(cornerRadius: 4, style: .continuous))
+        .frame(height: 48)
+        .background(hovering ? MZ.selected : (number ?? 0) % 2 == 1 ? MZ.stripe : .clear, in: RoundedRectangle(cornerRadius: 6, style: .continuous))
         .contentShape(Rectangle())
         .onHover { hovering = $0 }
         .onTapGesture(count: 2, perform: play)
@@ -283,9 +281,9 @@ struct TrackTableHeader: View {
     }
 }
 
-// MARK: - Thẻ (bài hát / playlist / nghệ sĩ) kiểu Spotify
+// MARK: - Thẻ (bài hát / playlist / nghệ sĩ)
 
-/// Rê chuột nền sáng lên + nút Play trượt lên.
+/// Rê chuột hiện nút Phát trên ảnh bìa.
 struct MediaCard<Cover: View>: View {
     let title: String
     let subtitle: String
@@ -300,31 +298,37 @@ struct MediaCard<Cover: View>: View {
     var body: some View {
         let side = width - 20
         VStack(alignment: .leading, spacing: 8) {
-            ZStack(alignment: .bottomTrailing) {
+            ZStack(alignment: .bottomLeading) {
                 cover
                     .frame(width: side, height: side)
-                    .clipShape(round ? AnyShape(Circle()) : AnyShape(RoundedRectangle(cornerRadius: 6, style: .continuous)))
-                    .shadow(color: .black.opacity(0.35), radius: 10, y: 6)
+                    .clipShape(round ? AnyShape(Circle()) : AnyShape(RoundedRectangle(cornerRadius: 10, style: .continuous)))
+                    .brightness(hovering ? -0.06 : 0)
                 if let onPlay {
-                    PlayButton(isPlaying: playing, size: 46, action: onPlay)
-                        .padding(8)
-                        .opacity(hovering || playing ? 1 : 0)
-                        .offset(y: hovering || playing ? 0 : 8)
+                    Button(action: onPlay) {
+                        Image(systemName: playing ? "pause.fill" : "play.fill")
+                            .font(.system(size: 14))
+                            .foregroundStyle(.white)
+                            .frame(width: 34, height: 34)
+                            .background(.black.opacity(0.55), in: Circle())
+                    }
+                    .buttonStyle(PressScaleStyle())
+                    .help(playing ? L("Tạm dừng") : L("Phát"))
+                    .padding(8)
+                    .opacity(hovering || playing ? 1 : 0)
                 }
             }
             Text(title)
-                .font(.system(size: 15, weight: .semibold))
+                .font(.system(size: 13, weight: .medium))
                 .lineLimit(1)
                 .frame(maxWidth: side, alignment: .leading)
             Text(subtitle)
-                .font(.system(size: 13))
+                .font(.system(size: 12))
                 .foregroundStyle(MZ.subtext)
                 .lineLimit(2)
                 .frame(maxWidth: side, alignment: .leading)
         }
         .padding(10)
         .frame(width: width, alignment: .topLeading)
-        .background(hovering ? MZ.elevated : .clear, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
         .contentShape(Rectangle())
         .onHover { h in withAnimation(.easeOut(duration: 0.2)) { hovering = h } }
         .onTapGesture(perform: onOpen)
@@ -351,7 +355,7 @@ struct SongTile: View {
             }
             .frame(width: 48, height: 48)
             VStack(alignment: .leading, spacing: 3) {
-                Text(track.title).font(.system(size: 14)).lineLimit(1)
+                Text(track.title).font(.system(size: 13, weight: .medium)).lineLimit(1)
                     .foregroundStyle(isCurrent ? Brand.accent : MZ.text)
                 ArtistLink(name: track.artist, hovering: hovering, size: 12)
             }

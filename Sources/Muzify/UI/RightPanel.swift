@@ -13,11 +13,11 @@ struct RightPanelView: View {
             }
         }
         .frame(maxHeight: .infinity, alignment: .top)
-        .background(MZ.panel, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+        .background(MZ.panel)
     }
 }
 
-/// Tiêu đề khung: [ẩn khung] Tên · … · ⤢ (giống Spotify).
+/// Tiêu đề khung: [ẩn khung] Tên · … · ⤢.
 private struct PanelHeader: View {
     let title: String
     var onTitle: (() -> Void)?
@@ -115,7 +115,7 @@ private struct NowPlayingPanel: View {
                         ForEach(preview) { line in
                             Text(line.text.isEmpty ? "♪" : line.text)
                                 .font(.system(size: 22, weight: .bold))
-                                .foregroundStyle(line.id == lines[cur].id ? Color.white : Color.black.opacity(0.7))
+                                .foregroundStyle(line.id == lines[cur].id ? Color.white : Color.white.opacity(0.45))
                                 .lineLimit(2)
                                 .frame(maxWidth: .infinity, alignment: .leading)
                         }
@@ -139,13 +139,14 @@ private struct NowPlayingPanel: View {
         let info = artists.info(name)
         return VStack(alignment: .leading, spacing: 0) {
             ZStack(alignment: .topLeading) {
-                Group {
-                    if let pic = info?.banner ?? info?.picture { RemoteImage(url: pic, placeholder: "person.fill") }
-                    else { ArtworkView(track: t, size: 288, radius: 0) }
-                }
-                .frame(maxWidth: .infinity, maxHeight: 200)
-                .clipped()
-                .overlay(LinearGradient(colors: [.black.opacity(0.55), .clear], startPoint: .top, endPoint: .center))
+                // Ảnh fill không được nới rộng khung (đã từng làm cả khung phải tràn sang nội dung).
+                Color.clear
+                    .overlay {
+                        if let pic = info?.banner ?? info?.picture { RemoteImage(url: pic, placeholder: "person.fill") }
+                        else { ArtworkView(track: t, size: 288, radius: 0) }
+                    }
+                    .clipped()
+                    .overlay(LinearGradient(colors: [.black.opacity(0.55), .clear], startPoint: .top, endPoint: .center))
                 Text(L("Giới thiệu về nghệ sĩ")).font(.system(size: 16, weight: .bold)).padding(16)
             }
             .frame(height: 200)

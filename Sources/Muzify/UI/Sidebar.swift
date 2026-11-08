@@ -1,16 +1,14 @@
 import SwiftUI
 
-// MARK: - Thư viện bên trái
+// MARK: - Cột bên trái: tìm kiếm · Trang chủ, Duyệt tìm · Thư viện · Cài đặt
 
 struct LibrarySidebar: View {
-    enum Filter: String { case playlists, artists }
     enum Sort: String, CaseIterable { case recent, alpha }
 
     @ObservedObject private var lib = MusicLibrary.shared
     @ObservedObject private var player = MusicPlayer.shared
     @ObservedObject private var router = Router.shared
     @ObservedObject private var ui = UIState.shared
-    @State private var filter: Filter?
     @State private var searching = false
     @State private var text = ""
     @AppStorage("librarySort") private var sort: Sort = .recent
@@ -33,101 +31,155 @@ struct LibrarySidebar: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            header
+            ZStack {
+                WindowDragArea()
+                if wide { HStack { Spacer(); arrows }.padding(.trailing, 10) }
+            }
+            .frame(height: 44)
             if wide {
-                chips
-                tools
+                SidebarSearchField().padding(.horizontal, 12).padding(.bottom, 10)
+            } else {
+                arrows.frame(maxWidth: .infinity).padding(.bottom, 8)
             }
             ScrollView(showsIndicators: false) {
-                LazyVStack(spacing: 2) {
-                    if filter != .artists && (text.isEmpty || L("Bài hát đã thích").lowercased().contains(text.lowercased())) {
+                LazyVStack(alignment: .leading, spacing: 2) {
+                    if wide { sectionTitle("Muzify") }
+                    navigation
+                    libraryHeader
+                    if wide && searching { librarySearch }
+                    if text.isEmpty || L("Bài hát đã thích").lowercased().contains(text.lowercased()) {
                         SidebarItem(selected: router.current == .liked, wide: wide, title: L("Bài hát đã thích"),
-                                    subtitle: L("Playlist • \(lib.liked.count) bài hát"), pinned: true,
                                     playing: player.isPlaying && player.contextKey == "liked") {
-                            LikedCover(size: 48)
+                            navIcon("star")
                         } action: { router.go(.liked) }
                         .dropDestination(for: String.self) { ids, _ in
                             for t in ids.compactMap(UUID.init(uuidString:)).compactMap(lib.track) { lib.setLiked(t, true) }
                             return true
                         }
                     }
-                    if filter != .artists {
-                        ForEach(playlists) { p in
-                            SidebarItem(selected: router.current == .playlist(p.id), wide: wide, title: p.name,
-                                        subtitle: L("Playlist • \(p.trackIDs.count) bài hát"),
-                                        playing: player.isPlaying && player.contextKey == "playlist:\(p.id)") {
-                                PlaylistCover(playlist: p, size: 48)
-                            } action: { router.go(.playlist(p.id)) }
-                            .contextMenu {
-                                Button(L("Phát"), systemImage: "play.fill") {
-                                    player.play(lib.tracks(in: p), context: ("playlist:\(p.id)", p.name))
-                                }
-                                Button(L("Thêm vào danh sách chờ"), systemImage: "text.badge.plus") { ui.addToQueue(lib.tracks(in: p)) }
-                                Button(L("Tải xuống"), systemImage: "arrow.down.circle") { lib.downloadAll(lib.tracks(in: p)) }
-                                Divider()
-                                Button(L("Đổi tên…"), systemImage: "pencil") { ui.renaming = p }
-                                Button(L("Xoá playlist"), systemImage: "trash", role: .destructive) { ui.deletePlaylist(p.id) }
-                            }
-                            .dropDestination(for: String.self) { ids, _ in
-                                lib.add(ids: ids.compactMap(UUID.init(uuidString:)), to: p.id)
-                                ui.show(toast: L("Đã thêm vào \(p.name)"))
-                                return true
-                            }
-                        }
-                    }
-                    if filter != .playlists {
+                    if !artists.isEmpty {
+                        if wide { sectionTitle(L("Nghệ sĩ")) }
                         ForEach(artists) { a in
                             SidebarItem(selected: router.current == .remote(.artist(a.name)), wide: wide, title: a.name,
-                                        subtitle: L("Nghệ sĩ##một người"), round: true,
                                         playing: player.isPlaying && player.contextKey == HomeTarget.artist(a.name).key) {
-                                ArtistAvatar(artist: a, size: 48)
+                                ArtistAvatar(artist: a, size: 20).frame(width: 20)
                             } action: { router.go(.remote(.artist(a.name))) }
                             .contextMenu {
                                 Button(L("Bỏ theo dõi"), systemImage: "person.badge.minus") { lib.toggleFollow(a.name, art: a.art) }
                             }
                         }
                     }
+                    playlistHeader
+                    ForEach(playlists) { p in
+                        SidebarItem(selected: router.current == .playlist(p.id), wide: wide, title: p.name,
+                                    playing: player.isPlaying && player.contextKey == "playlist:\(p.id)") {
+                            navIcon("music.note.list")
+                        } action: { router.go(.playlist(p.id)) }
+                        .contextMenu {
+                            Button(L("Phát"), systemImage: "play.fill") {
+                                player.play(lib.tracks(in: p), context: ("playlist:\(p.id)", p.name))
+                            }
+                            Button(L("Thêm vào danh sách chờ"), systemImage: "text.badge.plus") { ui.addToQueue(lib.tracks(in: p)) }
+                            Button(L("Tải xuống"), systemImage: "arrow.down.circle") { lib.downloadAll(lib.tracks(in: p)) }
+                            Divider()
+                            Button(L("Đổi tên…"), systemImage: "pencil") { ui.renaming = p }
+                            Button(L("Xoá playlist"), systemImage: "trash", role: .destructive) { ui.deletePlaylist(p.id) }
+                        }
+                        .dropDestination(for: String.self) { ids, _ in
+                            lib.add(ids: ids.compactMap(UUID.init(uuidString:)), to: p.id)
+                            ui.show(toast: L("Đã thêm vào \(p.name)"))
+                            return true
+                        }
+                    }
                     if wide && lib.playlists.isEmpty && lib.artists.isEmpty && text.isEmpty {
                         emptyHint
                     }
                 }
-                .padding(.horizontal, 8)
+                .padding(.horizontal, 10)
                 .padding(.bottom, 8)
             }
+            footer
         }
-        .background(MZ.panel, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+        .background(SidebarMaterial())
     }
 
-    // MARK: Đầu khung
+    // MARK: Điều hướng
+
+    private var arrows: some View {
+        HStack(spacing: 2) {
+            NavArrow(symbol: "chevron.left", enabled: router.canGoBack, action: router.back).help(L("Quay lại"))
+            NavArrow(symbol: "chevron.right", enabled: router.canGoForward, action: router.forward).help(L("Tiến tới"))
+        }
+    }
+
+    private var navigation: some View {
+        Group {
+            SidebarItem(selected: router.current == .home, wide: wide, title: L("Trang chủ"), playing: false) {
+                navIcon("house")
+            } action: { router.go(.home) }
+            SidebarItem(selected: router.current == .search, wide: wide, title: L("Duyệt tìm"), playing: false) {
+                navIcon("square.grid.2x2")
+            } action: {
+                SearchModel.shared.query = ""
+                router.go(.search)
+            }
+        }
+    }
+
+    private func navIcon(_ symbol: String) -> some View {
+        Image(systemName: symbol).font(.system(size: 13)).foregroundStyle(Brand.accent).frame(width: 20, height: 20)
+    }
+
+    private func sectionTitle(_ title: String) -> some View {
+        Text(title).font(.system(size: 11, weight: .semibold)).foregroundStyle(MZ.subtext)
+            .padding(.horizontal, 8).padding(.top, 14).padding(.bottom, 4)
+    }
 
     @ViewBuilder
-    private var header: some View {
-        let toggle = Button { withAnimation(Brand.spring) { ui.libraryWide.toggle() } } label: {
-            HStack(spacing: 10) {
-                Image(systemName: "books.vertical.fill").font(.system(size: 20))
-                if wide { Text(L("Thư viện")).font(.system(size: 16, weight: .bold)) }
-            }
-            .foregroundStyle(MZ.subtext)
-            .contentShape(Rectangle())
-        }
-        .buttonStyle(.plain)
-        .help(wide ? L("Thu gọn Thư viện") : L("Mở rộng Thư viện"))
-
+    private var libraryHeader: some View {
         if wide {
-            HStack(spacing: 8) {
-                toggle
+            HStack(spacing: 6) {
+                Button { withAnimation(Brand.spring) { ui.libraryWide.toggle() } } label: {
+                    Text(L("Thư viện")).font(.system(size: 11, weight: .semibold)).foregroundStyle(MZ.subtext).contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .help(L("Thu gọn Thư viện"))
                 Spacer()
-                createMenu
+                Button { withAnimation(Brand.quick) { searching.toggle(); if !searching { text = "" } } } label: {
+                    Image(systemName: "magnifyingglass").font(.system(size: 11, weight: .semibold)).foregroundStyle(MZ.subtext)
+                }
+                .buttonStyle(.plain)
+                .help(L("Tìm trong Thư viện"))
             }
-            .padding(.horizontal, 16)
-            .frame(height: 56)
+            .padding(.horizontal, 8)
+            .padding(.top, 14)
+            .padding(.bottom, 4)
         } else {
-            VStack(spacing: 14) {
-                toggle
+            VStack(spacing: 8) {
+                Button { withAnimation(Brand.spring) { ui.libraryWide.toggle() } } label: {
+                    Image(systemName: "books.vertical.fill").font(.system(size: 14)).foregroundStyle(MZ.subtext)
+                }
+                .buttonStyle(.plain)
+                .help(L("Mở rộng Thư viện"))
                 createMenu
             }
             .frame(maxWidth: .infinity)
-            .padding(.vertical, 16)
+            .padding(.vertical, 10)
+        }
+    }
+
+    @ViewBuilder
+    private var playlistHeader: some View {
+        if wide {
+            HStack(spacing: 6) {
+                Text("Playlist").font(.system(size: 11, weight: .semibold)).foregroundStyle(MZ.subtext)
+                Spacer()
+                sortMenu
+                createMenu
+            }
+            .padding(.horizontal, 8)
+            .padding(.top, 14)
+            .padding(.bottom, 4)
         }
     }
 
@@ -140,14 +192,7 @@ struct LibrarySidebar: View {
                 NotificationCenter.default.post(name: .focusSearch, object: nil)
             }
         } label: {
-            HStack(spacing: 6) {
-                Image(systemName: "plus").font(.system(size: 14, weight: .bold))
-                if wide { Text(L("Tạo")).font(.system(size: 14, weight: .bold)) }
-            }
-            .foregroundStyle(MZ.text)
-            .padding(.horizontal, wide ? 14 : 0)
-            .frame(width: wide ? nil : 32, height: 32)
-            .background(MZ.elevated, in: Capsule())
+            Image(systemName: "plus").font(.system(size: 11, weight: .semibold)).foregroundStyle(MZ.subtext)
         }
         .menuStyle(.button)
         .buttonStyle(.plain)
@@ -156,87 +201,66 @@ struct LibrarySidebar: View {
         .help(L("Tạo playlist hoặc thêm nhạc"))
     }
 
-    private var chips: some View {
-        HStack(spacing: 8) {
-            if filter != nil {
-                Button { withAnimation(Brand.quick) { filter = nil } } label: {
-                    Image(systemName: "xmark").font(.system(size: 11, weight: .bold)).foregroundStyle(MZ.text)
-                        .frame(width: 28, height: 28).background(MZ.elevated, in: Circle())
-                }
-                .buttonStyle(PressScaleStyle())
+    private var sortMenu: some View {
+        Menu {
+            Picker(L("Sắp xếp theo"), selection: $sort) {
+                Text(L("Gần đây")).tag(Sort.recent)
+                Text(L("Thứ tự chữ cái")).tag(Sort.alpha)
             }
-            if filter != .artists {
-                Chip(title: "Playlist", selected: filter == .playlists) {
-                    withAnimation(Brand.quick) { filter = filter == .playlists ? nil : .playlists }
-                }
-            }
-            if filter != .playlists && !lib.artists.isEmpty {
-                Chip(title: L("Nghệ sĩ"), selected: filter == .artists) {
-                    withAnimation(Brand.quick) { filter = filter == .artists ? nil : .artists }
-                }
-            }
-            Spacer()
+            .pickerStyle(.inline)
+        } label: {
+            Image(systemName: "arrow.up.arrow.down").font(.system(size: 10, weight: .semibold)).foregroundStyle(MZ.subtext)
         }
-        .padding(.horizontal, 16)
-        .padding(.bottom, 8)
+        .menuStyle(.button)
+        .buttonStyle(.plain)
+        .menuIndicator(.hidden)
+        .fixedSize()
+        .help(L("Sắp xếp theo"))
     }
 
-    private var tools: some View {
+    private var librarySearch: some View {
         HStack(spacing: 6) {
-            if searching {
-                HStack(spacing: 6) {
-                    Image(systemName: "magnifyingglass").font(.system(size: 13)).foregroundStyle(MZ.subtext)
-                    PlainTextField(placeholder: L("Tìm trong Thư viện"), text: $text,
-                                   onEscape: { text = ""; searching = false })
-                }
-                .padding(.horizontal, 8)
-                .frame(height: 32)
-                .background(MZ.elevated, in: RoundedRectangle(cornerRadius: 4))
-            } else {
-                Button { withAnimation(Brand.quick) { searching = true } } label: {
-                    Image(systemName: "magnifyingglass").font(.system(size: 15)).foregroundStyle(MZ.subtext)
-                        .frame(width: 32, height: 32).contentShape(Circle())
-                }
-                .buttonStyle(.plain)
-                .help(L("Tìm trong Thư viện"))
-            }
-            Spacer()
-            Menu {
-                Picker(L("Sắp xếp theo"), selection: $sort) {
-                    Text(L("Gần đây")).tag(Sort.recent)
-                    Text(L("Thứ tự chữ cái")).tag(Sort.alpha)
-                }
-                .pickerStyle(.inline)
-            } label: {
-                HStack(spacing: 6) {
-                    Text(sort == .recent ? L("Gần đây") : L("Chữ cái"))
-                    Image(systemName: "list.bullet")
-                }
-                .font(.system(size: 13))
-                .foregroundStyle(MZ.subtext)
-            }
-            .menuStyle(.button)
-            .buttonStyle(.plain)
-            .menuIndicator(.hidden)
-            .fixedSize()
+            Image(systemName: "magnifyingglass").font(.system(size: 11)).foregroundStyle(MZ.subtext)
+            PlainTextField(placeholder: L("Tìm trong Thư viện"), text: $text, fontSize: 12,
+                           onEscape: { text = ""; searching = false })
         }
-        .padding(.horizontal, 12)
-        .padding(.bottom, 6)
+        .padding(.horizontal, 8)
+        .frame(height: 26)
+        .background(MZ.hover, in: RoundedRectangle(cornerRadius: 6, style: .continuous))
+        .padding(.bottom, 4)
+    }
+
+    private var footer: some View {
+        SettingsLink {
+            HStack(spacing: 10) {
+                Image(systemName: "gearshape").font(.system(size: 14)).frame(width: 24, height: 24)
+                if wide { Text(L("Cài đặt")).font(.system(size: 13)) }
+                if wide { Spacer(minLength: 0) }
+            }
+            .foregroundStyle(MZ.subtext)
+            .padding(.horizontal, 8)
+            .frame(maxWidth: .infinity, alignment: wide ? .leading : .center)
+            .frame(height: 40)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .padding(.horizontal, 10)
+        .help(L("Cài đặt"))
     }
 
     private var emptyHint: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            Text(L("Tạo playlist đầu tiên của bạn")).font(.system(size: 15, weight: .bold))
-            Text(L("Rất dễ! Chúng tôi sẽ giúp bạn.")).font(.system(size: 13)).foregroundStyle(MZ.text)
+        VStack(alignment: .leading, spacing: 10) {
+            Text(L("Tạo playlist đầu tiên của bạn")).font(.system(size: 13, weight: .semibold))
+            Text(L("Rất dễ! Chúng tôi sẽ giúp bạn.")).font(.system(size: 12)).foregroundStyle(MZ.subtext)
             Button { ui.newPlaylist() } label: {
-                Text(L("Tạo playlist")).font(.system(size: 13, weight: .bold)).foregroundStyle(.black)
-                    .padding(.horizontal, 14).padding(.vertical, 7).background(.white, in: Capsule())
+                Text(L("Tạo playlist")).font(.system(size: 12, weight: .semibold)).foregroundStyle(.white)
+                    .padding(.horizontal, 12).padding(.vertical, 6).background(Brand.accent, in: Capsule())
             }
             .buttonStyle(PressScaleStyle())
         }
-        .padding(18)
+        .padding(12)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(MZ.card, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+        .background(MZ.hover, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
         .padding(.top, 8)
     }
 }
@@ -245,9 +269,6 @@ private struct SidebarItem<Cover: View>: View {
     let selected: Bool
     let wide: Bool
     let title: String
-    let subtitle: String
-    var pinned = false
-    var round = false
     let playing: Bool
     @ViewBuilder let cover: Cover
     let action: () -> Void
@@ -255,31 +276,82 @@ private struct SidebarItem<Cover: View>: View {
 
     var body: some View {
         Button(action: action) {
-            HStack(spacing: 12) {
+            HStack(spacing: 8) {
                 cover
                 if wide {
-                    VStack(alignment: .leading, spacing: 3) {
-                        Text(title)
-                            .font(.system(size: 15))
-                            .foregroundStyle(playing ? Brand.accent : MZ.text)
-                            .lineLimit(1)
-                        HStack(spacing: 4) {
-                            if pinned { Image(systemName: "pin.fill").font(.system(size: 10)).foregroundStyle(Brand.accent).rotationEffect(.degrees(45)) }
-                            Text(subtitle).font(.system(size: 13)).foregroundStyle(MZ.subtext).lineLimit(1)
-                        }
-                    }
+                    Text(title)
+                        .font(.system(size: 13))
+                        .foregroundStyle(MZ.text)
+                        .lineLimit(1)
                     Spacer(minLength: 0)
-                    if playing { Image(systemName: "speaker.wave.2.fill").font(.system(size: 12)).foregroundStyle(Brand.accent) }
+                    if playing { Image(systemName: "speaker.wave.2.fill").font(.system(size: 10)).foregroundStyle(Brand.accent) }
                 }
             }
-            .padding(6)
+            .padding(.horizontal, 8)
+            .frame(height: 28)
             .frame(maxWidth: .infinity, alignment: wide ? .leading : .center)
             .background(selected ? MZ.selected : hovering ? MZ.hover : .clear,
-                        in: RoundedRectangle(cornerRadius: 6, style: .continuous))
+                        in: RoundedRectangle(cornerRadius: 7, style: .continuous))
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         .onHover { hovering = $0 }
         .help(wide ? "" : title)
+    }
+}
+
+private struct NavArrow: View {
+    let symbol: String
+    let enabled: Bool
+    let action: () -> Void
+    @State private var hovering = false
+
+    var body: some View {
+        Button(action: action) {
+            Image(systemName: symbol)
+                .font(.system(size: 12, weight: .semibold))
+                .foregroundStyle(enabled ? MZ.text : MZ.subtext.opacity(0.5))
+                .frame(width: 26, height: 26)
+                .background(hovering && enabled ? MZ.hover : .clear, in: RoundedRectangle(cornerRadius: 6, style: .continuous))
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(PressScaleStyle())
+        .disabled(!enabled)
+        .onHover { hovering = $0 }
+    }
+}
+
+/// Ô tìm kiếm đầu cột trái — gõ để tìm, dán link để tải.
+private struct SidebarSearchField: View {
+    @ObservedObject private var search = SearchModel.shared
+    @ObservedObject private var router = Router.shared
+
+    var body: some View {
+        HStack(spacing: 6) {
+            Image(systemName: "magnifyingglass").font(.system(size: 12)).foregroundStyle(MZ.subtext)
+            PlainTextField(placeholder: L("Tìm kiếm"), text: $search.query, fontSize: 13,
+                           focusOn: .focusSearch,
+                           onBegin: { if router.current != .search { router.go(.search) } },
+                           onSubmit: search.submit,
+                           onEscape: { search.query = "" })
+            if !search.query.isEmpty {
+                if Catalog.looksLikeLink(search.query) {
+                    Button(action: search.submit) {
+                        Image(systemName: "arrow.down.circle.fill").font(.system(size: 14)).foregroundStyle(Brand.accent)
+                    }
+                    .buttonStyle(PressScaleStyle())
+                    .help(L("Tải bài hát từ link này"))
+                }
+                Button { search.query = "" } label: {
+                    Image(systemName: "xmark.circle.fill").font(.system(size: 12)).foregroundStyle(MZ.subtext)
+                }
+                .buttonStyle(PressScaleStyle())
+                .help(L("Xoá"))
+            }
+        }
+        .padding(.horizontal, 8)
+        .frame(height: 28)
+        .background(MZ.hover, in: RoundedRectangle(cornerRadius: 6, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 6, style: .continuous).strokeBorder(MZ.divider))
     }
 }

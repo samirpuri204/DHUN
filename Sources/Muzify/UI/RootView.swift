@@ -1,6 +1,6 @@
 import SwiftUI
 
-// MARK: - Bố cục chính: thanh trên · Thư viện | Nội dung | Đang phát · thanh phát
+// MARK: - Bố cục chính: cột trái | thanh phát trên cùng + nội dung + khung phải
 
 struct RootView: View {
     @ObservedObject private var router = Router.shared
@@ -9,40 +9,41 @@ struct RootView: View {
     @ObservedObject private var lib = MusicLibrary.shared
 
     var body: some View {
-        VStack(spacing: 0) {
-            TopBar()
-            HStack(alignment: .top, spacing: 8) {
-                LibrarySidebar()
-                    .frame(width: ui.libraryWide ? 320 : 72)
+        HStack(spacing: 0) {
+            LibrarySidebar()
+                .frame(width: ui.libraryWide ? 210 : 84)
+            Rectangle().fill(MZ.divider).frame(width: 1)
 
-                main
-                    .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
-                    .frame(minWidth: 420)
+            VStack(spacing: 0) {
+                PlayerBar()
+                Rectangle().fill(MZ.divider).frame(height: 1)
+                HStack(spacing: 0) {
+                    main.frame(minWidth: 420)
 
-                if ui.rightPanel != .none, player.current != nil {
-                    RightPanelView()
-                        .frame(width: 320)
-                        .transition(.move(edge: .trailing).combined(with: .opacity))
+                    if ui.rightPanel != .none, player.current != nil {
+                        Rectangle().fill(MZ.divider).frame(width: 1)
+                        RightPanelView()
+                            .frame(width: 320)
+                            .transition(.move(edge: .trailing).combined(with: .opacity))
+                    }
                 }
             }
-            .padding(.horizontal, 8)
-            .animation(Brand.spring, value: ui.rightPanel)
-            .animation(Brand.spring, value: ui.libraryWide)
-            .animation(Brand.spring, value: player.current == nil)
-
-            PlayerBar()
+            .background(MZ.panel)
         }
-        .background(MZ.base)
+        .ignoresSafeArea(.container, edges: .top)
+        .animation(Brand.spring, value: ui.rightPanel)
+        .animation(Brand.spring, value: ui.libraryWide)
+        .animation(Brand.spring, value: player.current == nil)
         .overlay(alignment: .bottom) {
             if let text = ui.toast {
                 Text(text)
                     .font(.system(size: 14, weight: .semibold))
-                    .foregroundStyle(.white)
+                    .foregroundStyle(MZ.text)
                     .padding(.horizontal, 16)
                     .padding(.vertical, 10)
-                    .background(MZ.hex(0x2E77D0), in: RoundedRectangle(cornerRadius: 6))
-                    .shadow(color: .black.opacity(0.4), radius: 10, y: 4)
-                    .padding(.bottom, 96)
+                    .background(.regularMaterial, in: Capsule())
+                    .shadow(color: .black.opacity(0.2), radius: 10, y: 4)
+                    .padding(.bottom, 28)
                     .transition(.move(edge: .bottom).combined(with: .opacity))
             }
         }
@@ -118,8 +119,8 @@ struct RenamePlaylistSheet: View {
                 Spacer()
                 Button(L("Huỷ")) { dismiss() }.keyboardShortcut(.cancelAction).buttonStyle(.plain).foregroundStyle(MZ.subtext)
                 Button(action: save) {
-                    Text(L("Lưu")).font(.system(size: 14, weight: .bold)).foregroundStyle(.black)
-                        .padding(.horizontal, 28).padding(.vertical, 10).background(.white, in: Capsule())
+                    Text(L("Lưu")).font(.system(size: 14, weight: .bold)).foregroundStyle(.white)
+                        .padding(.horizontal, 28).padding(.vertical, 10).background(Brand.accent, in: Capsule())
                 }
                 .buttonStyle(PressScaleStyle())
                 .keyboardShortcut(.defaultAction)

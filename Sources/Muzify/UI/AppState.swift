@@ -59,7 +59,7 @@ final class UIState: ObservableObject {
     static let shared = UIState()
     private let d = UserDefaults.standard
 
-    @Published var rightPanel: RightPanel { didSet { d.set(rightPanel.rawValue, forKey: "rightPanel") } }
+    @Published var rightPanel: RightPanel
     @Published var libraryWide: Bool { didSet { d.set(libraryWide, forKey: "libraryWide") } }
     @Published var showLyrics = false
     /// iPhone/iPad: màn Đang phát toàn màn hình.
@@ -71,7 +71,7 @@ final class UIState: ObservableObject {
     private var toastTask: Task<Void, Never>?
 
     private init() {
-        rightPanel = RightPanel(rawValue: d.string(forKey: "rightPanel") ?? "") ?? .nowPlaying
+        rightPanel = .none
         libraryWide = d.object(forKey: "libraryWide") as? Bool ?? true
     }
 

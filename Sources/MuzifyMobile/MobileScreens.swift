@@ -135,7 +135,7 @@ private struct QuickTile: View {
                 Spacer(minLength: 0)
             }
             .frame(height: 56)
-            .background(Color.white.opacity(0.08), in: RoundedRectangle(cornerRadius: 4, style: .continuous))
+            .background(MZ.hover, in: RoundedRectangle(cornerRadius: 4, style: .continuous))
             .clipShape(RoundedRectangle(cornerRadius: 4, style: .continuous))
         }
         .buttonStyle(PressScaleStyle(scale: 0.97))
@@ -229,7 +229,7 @@ struct SearchScreen: View {
                     .frame(maxWidth: .infinity)
                     .padding(14)
                     .background(Brand.accent, in: Capsule())
-                    .foregroundStyle(.black)
+                    .foregroundStyle(.white)
             }
             .buttonStyle(PressScaleStyle())
         }
@@ -412,7 +412,6 @@ struct CollectionScreen: View {
     private var tracks: [Track] { playlist.map(lib.tracks(in:)) ?? lib.liked }
     private var title: String { playlist?.name ?? L("Bài hát đã thích") }
     private var context: (key: String, title: String) { playlist.map { ("playlist:\($0.id)", $0.name) } ?? ("liked", L("Bài hát đã thích")) }
-    private var tint: Color { playlist == nil ? Brand.liked : ArtColor.color(for: tracks.first) ?? MZ.hex(0x535353) }
 
     var body: some View {
         let list = tracks
@@ -421,7 +420,7 @@ struct CollectionScreen: View {
                 Group {
                     if let p = playlist { PlaylistCover(playlist: p, size: 220) } else { LikedCover(size: 220) }
                 }
-                .shadow(color: .black.opacity(0.5), radius: 20, y: 10)
+                .shadow(color: .black.opacity(0.25), radius: 16, y: 8)
                 .frame(maxWidth: .infinity)
                 .padding(.top, 8)
                 Text(title).font(.system(size: 26, weight: .bold))
@@ -445,9 +444,6 @@ struct CollectionScreen: View {
             }
             .padding(.horizontal, 16)
             .padding(.bottom, 24)
-        }
-        .background(alignment: .top) {
-            LinearGradient(colors: [tint, MZ.base], startPoint: .top, endPoint: .bottom).frame(height: 420).ignoresSafeArea()
         }
         .background(MZ.base)
         .navigationTitle(title)
@@ -511,7 +507,6 @@ struct RemoteScreen: View {
         if case .artist(let n) = target, let pic = artists.info(n)?.picture { return pic }
         return page?.art ?? tracks.first?.artworkURL
     }
-    private var tint: Color { ArtColor.color(url: art) ?? MZ.hex(0x535353) }
 
     var body: some View {
         ScrollView {
@@ -519,7 +514,7 @@ struct RemoteScreen: View {
                 RemoteImage(url: art, placeholder: target.isArtist ? "person.fill" : "music.note.list")
                     .frame(width: 220, height: 220)
                     .clipShape(target.isArtist ? AnyShape(Circle()) : AnyShape(RoundedRectangle(cornerRadius: 6)))
-                    .shadow(color: .black.opacity(0.5), radius: 20, y: 10)
+                    .shadow(color: .black.opacity(0.25), radius: 16, y: 8)
                     .frame(maxWidth: .infinity)
                     .padding(.top, 8)
                 Text(page?.title ?? target.title).font(.system(size: 26, weight: .bold))
@@ -559,9 +554,6 @@ struct RemoteScreen: View {
             }
             .padding(.horizontal, 16)
             .padding(.bottom, 24)
-        }
-        .background(alignment: .top) {
-            LinearGradient(colors: [tint, MZ.base], startPoint: .top, endPoint: .bottom).frame(height: 420).ignoresSafeArea()
         }
         .background(MZ.base)
         .navigationTitle(page?.title ?? target.title)

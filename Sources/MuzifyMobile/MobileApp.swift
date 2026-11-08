@@ -7,7 +7,6 @@ struct MuzifyMobileApp: App {
     var body: some Scene {
         WindowGroup {
             MobileRoot()
-                .preferredColorScheme(.dark)
                 .tint(Brand.accent)
         }
     }
@@ -70,10 +69,10 @@ struct MobileRoot: View {
             if let text = ui.toast {
                 Text(text)
                     .font(.system(size: 14, weight: .semibold))
-                    .foregroundStyle(.white)
+                    .foregroundStyle(MZ.text)
                     .padding(.horizontal, 16)
                     .padding(.vertical, 10)
-                    .background(MZ.hex(0x2E77D0), in: RoundedRectangle(cornerRadius: 8))
+                    .background(.regularMaterial, in: Capsule())
                     .padding(.bottom, 130)
                     .transition(.move(edge: .bottom).combined(with: .opacity))
             }
@@ -129,7 +128,7 @@ private struct PhoneLayout: View {
     }
 }
 
-// MARK: - iPad: cột bên trái kiểu Spotify + mini player dưới cùng
+// MARK: - iPad: cột bên trái + mini player dưới cùng
 
 private struct PadLayout: View {
     @ObservedObject private var nav = MobileNav.shared
@@ -209,13 +208,12 @@ struct MiniPlayerBar: View {
 
     var body: some View {
         if let t = player.current {
-            let tint = ArtColor.color(for: t) ?? MZ.hex(0x404040)
             VStack(spacing: 0) {
                 HStack(spacing: 10) {
                     ArtworkView(track: t, size: 40, radius: 4)
                     VStack(alignment: .leading, spacing: 2) {
                         Text(t.title).font(.system(size: 14, weight: .semibold)).lineLimit(1)
-                        Text(t.artist).font(.system(size: 12)).foregroundStyle(.white.opacity(0.7)).lineLimit(1)
+                        Text(t.artist).font(.system(size: 12)).foregroundStyle(MZ.subtext).lineLimit(1)
                     }
                     Spacer(minLength: 4)
                     LikeButton(track: t, size: 22)
@@ -224,7 +222,7 @@ struct MiniPlayerBar: View {
                         player.toggle()
                     } label: {
                         Group {
-                            if player.isResolving || (player.isBuffering && player.isPlaying) { Spinner(color: .white, size: 18) }
+                            if player.isResolving || (player.isBuffering && player.isPlaying) { Spinner(color: MZ.text, size: 18) }
                             else { Image(systemName: player.isPlaying ? "pause.fill" : "play.fill").font(.system(size: 22)) }
                         }
                         .frame(width: 40, height: 40)
@@ -235,15 +233,15 @@ struct MiniPlayerBar: View {
                 .padding(.horizontal, 8)
                 .padding(.vertical, 7)
                 GeometryReader { g in
-                    Capsule().fill(.white.opacity(0.2))
+                    Capsule().fill(MZ.barTrack)
                         .overlay(alignment: .leading) {
-                            Capsule().fill(.white).frame(width: g.size.width * (player.duration > 0 ? min(player.time / player.duration, 1) : 0))
+                            Capsule().fill(Brand.accent).frame(width: g.size.width * (player.duration > 0 ? min(player.time / player.duration, 1) : 0))
                         }
                 }
                 .frame(height: 2)
                 .padding(.horizontal, 8)
             }
-            .background(tint.opacity(0.9), in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+            .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
             .padding(.horizontal, 8)
             .padding(.bottom, 4)
             .contentShape(Rectangle())

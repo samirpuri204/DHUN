@@ -8,9 +8,9 @@ struct AirPlayButton: NSViewRepresentable {
         let v = AVRoutePickerView()
         v.player = MusicPlayer.shared.avPlayer
         v.isRoutePickerButtonBordered = false
-        v.setRoutePickerButtonColor(NSColor(white: 0.7, alpha: 1), for: .normal)
-        v.setRoutePickerButtonColor(.white, for: .normalHighlighted)
-        v.setRoutePickerButtonColor(NSColor(srgbRed: 0x1E / 255, green: 0xD7 / 255, blue: 0x60 / 255, alpha: 1), for: .active)
+        v.setRoutePickerButtonColor(.secondaryLabelColor, for: .normal)
+        v.setRoutePickerButtonColor(.labelColor, for: .normalHighlighted)
+        v.setRoutePickerButtonColor(NSColor(srgbRed: 0xFA / 255, green: 0x2D / 255, blue: 0x48 / 255, alpha: 1), for: .active)
         v.toolTip = L("Kết nối với thiết bị")
         return v
     }
@@ -36,7 +36,7 @@ struct MiniPlayerView: View {
                     ArtworkView(track: t, size: 300, radius: 0)
                     if hovering {
                         LinearGradient(colors: [.clear, .black.opacity(0.75)], startPoint: .center, endPoint: .bottom)
-                        controls(big: true).padding(.bottom, 14)
+                        controls(big: true).padding(.bottom, 14).environment(\.colorScheme, .dark)
                     }
                 }
                 .frame(width: 300, height: 300)
@@ -78,7 +78,6 @@ struct MiniPlayerView: View {
         }
         .frame(width: 300)
         .background(MZ.elevated)
-        .environment(\.colorScheme, .dark)
         .onHover { h in withAnimation(Brand.quick) { hovering = h } }
         .background(style == .window ? FloatingWindow() : nil)
     }
@@ -102,12 +101,12 @@ struct MiniPlayerView: View {
             IconButton(symbol: "backward.end.fill", size: 15, help: L("Bài trước")) { player.previous() }
             Button(action: player.toggle) {
                 Group {
-                    if player.isResolving || (player.isBuffering && player.isPlaying) { Spinner(color: .black) }
-                    else { Image(systemName: player.isPlaying ? "pause.fill" : "play.fill").font(.system(size: 14, weight: .bold)) }
+                    if player.isResolving || (player.isBuffering && player.isPlaying) { Spinner(color: MZ.text) }
+                    else { Image(systemName: player.isPlaying ? "pause.fill" : "play.fill").font(.system(size: 20)) }
                 }
-                .foregroundStyle(.black)
+                .foregroundStyle(MZ.text)
                 .frame(width: 32, height: 32)
-                .background(.white, in: Circle())
+                .contentShape(Rectangle())
             }
             .buttonStyle(PressScaleStyle())
             IconButton(symbol: "forward.end.fill", size: 15, help: L("Bài tiếp")) { player.next() }

@@ -10,9 +10,9 @@ struct LyricsView: View {
     @State private var query = ""
     @State private var hoverLine: Int?
 
-    /// Màu chữ cố định trên nền màu (giống Spotify).
+    /// Màu chữ cố định trên nền màu.
     private let sung = Color.white
-    private let upcoming = Color.black.opacity(0.82)
+    private let upcoming = Color.white.opacity(0.42)
 
     var body: some View {
         let track = player.current
@@ -184,7 +184,7 @@ struct LyricsView: View {
     }
 }
 
-// MARK: - Toàn màn hình (bố cục giống Spotify)
+// MARK: - Toàn màn hình: ảnh bìa và điều khiển bên trái, lời bài hát bên phải
 
 struct FullScreenPlayer: View {
     @ObservedObject private var player = MusicPlayer.shared
@@ -200,41 +200,42 @@ struct FullScreenPlayer: View {
     var body: some View {
         let t = player.current
         GeometryReader { geo in
-            let art = min(geo.size.height * 0.36, geo.size.width * 0.28, 360)
+            let art = min(geo.size.height * 0.52, geo.size.width * (showLyrics ? 0.34 : 0.42), 620)
             ZStack(alignment: .topLeading) {
                 backdrop(t, size: geo.size)
 
-                VStack(alignment: .leading, spacing: 0) {
-                    header.opacity(idle ? 0 : 1).allowsHitTesting(!idle)
-                    if showLyrics { lyricLines.frame(maxWidth: .infinity, maxHeight: .infinity) } else { Spacer(minLength: 0) }
-                    HStack(alignment: .bottom, spacing: 32) {
-                        ArtworkView(track: t, size: art, radius: 8)
-                            .shadow(color: .black.opacity(0.5), radius: 30, y: 14)
-                        VStack(alignment: .leading, spacing: 8) {
-                            Text(t?.title ?? "")
-                                .font(.system(size: min(art * 0.24, 72), weight: .heavy))
-                                .tracking(-1)
-                                .lineLimit(2)
-                                .minimumScaleFactor(0.5)
-                            Text(t?.artist ?? "")
-                                .font(.system(size: min(art * 0.09, 26), weight: .semibold))
-                                .foregroundStyle(.white.opacity(0.75))
-                                .lineLimit(1)
+                HStack(spacing: 72) {
+                    if showLyrics { Spacer(minLength: 0) }
+                    VStack(spacing: 22) {
+                        ArtworkView(track: t, size: art, radius: 12)
+                            .shadow(color: .black.opacity(0.45), radius: 30, y: 14)
+                        HStack(spacing: 12) {
+                            VStack(alignment: .leading, spacing: 3) {
+                                Text(t?.title ?? "").font(.system(size: 20, weight: .semibold)).lineLimit(1)
+                                Text(t?.artist ?? "").font(.system(size: 17)).foregroundStyle(.white.opacity(0.65)).lineLimit(1)
+                            }
+                            Spacer(minLength: 0)
+                            if let t { LikeButton(track: t, size: 20) }
                         }
-                        Spacer(minLength: 0)
+                        bottomBar.opacity(idle ? 0 : 1).allowsHitTesting(!idle)
                     }
-                    .padding(.bottom, 28)
-                    bottomBar.opacity(idle ? 0 : 1).allowsHitTesting(!idle)
+                    .frame(width: max(art, 360))
+                    if showLyrics {
+                        lyricLines.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+                    }
                 }
-                .padding(.horizontal, 56)
-                .padding(.top, 40)
-                .padding(.bottom, 40)
-                .frame(width: geo.size.width, height: geo.size.height, alignment: .topLeading)
+                .padding(.horizontal, 64)
+                .frame(width: geo.size.width, height: geo.size.height)
+
+                header.opacity(idle ? 0 : 1).allowsHitTesting(!idle)
+                    .padding(.horizontal, 24)
+                    .padding(.top, 24)
             }
             .frame(width: geo.size.width, height: geo.size.height)
             .clipped()
         }
         .foregroundStyle(.white)
+        .environment(\.colorScheme, .dark)
         .background(Color.black)
         .ignoresSafeArea()
         .animation(.easeInOut(duration: 0.4), value: idle)
@@ -279,11 +280,11 @@ struct FullScreenPlayer: View {
                     .resizable()
                     .aspectRatio(contentMode: .fill)
                     .frame(width: size.width, height: size.height)
-                    .blur(radius: 70)
-                    .opacity(0.6)
+                    .blur(radius: 90)
+                    .saturation(1.4)
+                    .opacity(0.85)
             }
-            LinearGradient(colors: [.black.opacity(0.55), .black.opacity(0.25), .black.opacity(0.9)],
-                           startPoint: .top, endPoint: .bottom)
+            Color.black.opacity(0.35)
         }
         .frame(width: size.width, height: size.height)
         .clipped()
@@ -291,7 +292,7 @@ struct FullScreenPlayer: View {
 
     private var header: some View {
         HStack(spacing: 12) {
-            Image(systemName: "waveform.circle.fill").font(.system(size: 30)).foregroundStyle(Brand.accent)
+            IconButton(symbol: "chevron.down", size: 15, help: L("Thoát toàn màn hình (Esc)"), action: close)
             if let ctx = player.contextTitle {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(L("Đang phát từ")).font(.system(size: 11, weight: .bold)).foregroundStyle(.white.opacity(0.7))
@@ -310,8 +311,8 @@ struct FullScreenPlayer: View {
             VStack(alignment: .leading, spacing: 18) {
                 ForEach(max(i - 1, 0)...min(max(i, 0) + 2, lines.count - 1), id: \.self) { k in
                     Text(lines[k].text.isEmpty ? "♪" : lines[k].text)
-                        .font(.system(size: k == i ? 44 : 32, weight: .bold))
-                        .foregroundStyle(.white.opacity(k == i ? 1 : 0.4))
+                        .font(.system(size: 38, weight: .bold))
+                        .foregroundStyle(.white.opacity(k == i ? 1 : 0.32))
                         .lineLimit(2)
                         .onTapGesture { if let s = lyrics.seekTime(for: lines[k]) { player.seek(to: s) } }
                 }
@@ -327,36 +328,31 @@ struct FullScreenPlayer: View {
     private var bottomBar: some View {
         VStack(spacing: 14) {
             HStack(spacing: 10) {
-                Text(formatTime(scrub ?? player.time)).frame(width: 48, alignment: .trailing)
+                Text(formatTime(scrub ?? player.time)).frame(width: 40, alignment: .leading)
                 ScrubBar(value: player.duration > 0 ? (scrub ?? player.time) / player.duration : 0,
                          onChanged: { scrub = $0 * player.duration },
                          onCommit: { player.seek(to: $0 * player.duration); scrub = nil })
-                Text(formatTime(player.duration)).frame(width: 48, alignment: .leading)
+                Text(formatTime(player.duration)).frame(width: 40, alignment: .trailing)
             }
             .font(.system(size: 12)).monospacedDigit().foregroundStyle(.white.opacity(0.7))
 
-            // ⊕ bên trái · điều khiển ở giữa · lời bài hát, âm lượng, thoát bên phải.
-            ZStack {
-                HStack(spacing: 6) {
-                    if let t = player.current { LikeButton(track: t, size: 22) }
-                    Spacer()
-                    IconButton(symbol: "music.mic", active: showLyrics, size: 17, help: L("Lời bài hát")) { showLyrics.toggle() }
-                    IconButton(symbol: volumeSymbol, size: 17, help: player.volume == 0 ? L("Bật tiếng") : L("Tắt tiếng")) {
-                        if player.volume > 0 { lastVolume = player.volume; player.volume = 0 } else { player.volume = max(lastVolume, 0.2) }
-                    }
-                    ScrubBar(value: Double(player.volume), onChanged: { player.volume = Float($0) }, onCommit: { player.volume = Float($0) })
-                        .frame(width: 110)
-                    IconButton(symbol: "arrow.down.right.and.arrow.up.left", size: 17, help: L("Thoát toàn màn hình (Esc)"), action: close)
-                        .padding(.leading, 6)
+            HStack(spacing: 18) {
+                IconButton(symbol: "shuffle", active: player.shuffle, size: 16, help: L("Phát ngẫu nhiên")) { player.shuffle.toggle() }
+                Spacer(minLength: 0)
+                IconButton(symbol: "backward.fill", size: 24, help: L("Bài trước")) { player.previous() }
+                CenterPlayButton(size: 52)
+                IconButton(symbol: "forward.fill", size: 24, help: L("Bài tiếp")) { player.next() }
+                Spacer(minLength: 0)
+                IconButton(symbol: player.repeatMode == .one ? "repeat.1" : "repeat", active: player.repeatMode != .off,
+                           size: 16, help: L("Lặp lại")) { player.cycleRepeat() }
+            }
+
+            HStack(spacing: 8) {
+                IconButton(symbol: volumeSymbol, size: 14, help: player.volume == 0 ? L("Bật tiếng") : L("Tắt tiếng")) {
+                    if player.volume > 0 { lastVolume = player.volume; player.volume = 0 } else { player.volume = max(lastVolume, 0.2) }
                 }
-                HStack(spacing: 30) {
-                    IconButton(symbol: "shuffle", active: player.shuffle, size: 20, help: L("Phát ngẫu nhiên")) { player.shuffle.toggle() }
-                    IconButton(symbol: "backward.end.fill", size: 24, help: L("Bài trước")) { player.previous() }
-                    CenterPlayButton(size: 60)
-                    IconButton(symbol: "forward.end.fill", size: 24, help: L("Bài tiếp")) { player.next() }
-                    IconButton(symbol: player.repeatMode == .one ? "repeat.1" : "repeat", active: player.repeatMode != .off,
-                               size: 20, help: L("Lặp lại")) { player.cycleRepeat() }
-                }
+                ScrubBar(value: Double(player.volume), onChanged: { player.volume = Float($0) }, onCommit: { player.volume = Float($0) })
+                IconButton(symbol: showLyrics ? "quote.bubble.fill" : "quote.bubble", active: showLyrics, size: 16, help: L("Lời bài hát")) { showLyrics.toggle() }
             }
         }
     }

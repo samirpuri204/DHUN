@@ -22,7 +22,6 @@
 "Bài đã thích, playlist, nghệ sĩ, nhạc đã tải và lịch sử nghe trên máy sẽ được sao lưu rồi xoá; Muzify chỉ giữ dữ liệu từ tài khoản YouTube." = "Liked songs, playlists, artists, downloads and listening history on this device will be backed up and removed; Muzify will keep only the data from your YouTube account.";
 "Bạn" = "You";
 "Bạn muốn nghe gì?" = "What do you want to listen to?";
-"Bạn muốn phát nội dung gì?" = "What do you want to play?";
 "Bảng xếp hạng Apple Music" = "Apple Music chart";
 "Bảng xếp hạng Deezer" = "Deezer chart";
 "Bật YouTube Music trong Cài đặt để xem gợi ý và bảng xếp hạng." = "Turn on YouTube Music in Settings to see recommendations and charts.";
@@ -44,7 +43,6 @@
 "Chưa đăng nhập" = "Not signed in";
 "Chưa đồng bộ" = "Not synced yet";
 "Chỉ nhạc trên máy" = "Local music only";
-"Chữ cái" = "Alphabetical";
 "Cookie không có thông tin đăng nhập (SAPISID). Kiểm tra lại." = "This cookie has no sign-in data (SAPISID). Please check it.";
 "Cài trình phát online (1 lần)" = "Install the online player (one time)";
 "Cài đặt" = "Settings";
@@ -154,7 +152,6 @@
 "Ngày thêm" = "Date added";
 "Ngôn ngữ" = "Language";
 "Ngủ ngon" = "Sleep";
-"Nhạc" = "Music";
 "Nhạc Trịnh" = "Trinh Cong Son";
 "Nhạc Việt" = "Vietnamese Music";
 "Nhạc phim" = "Soundtracks";
@@ -254,7 +251,6 @@
 "Tăng âm lượng" = "Volume Up";
 "Tạm dừng" = "Pause";
 "Tạm dừng (Space)" = "Pause (Space)";
-"Tạo" = "Create";
 "Tạo playlist" = "Create playlist";
 "Tạo playlist hoặc thêm nhạc" = "Create a playlist or add music";
 "Tạo playlist mới" = "Create a new playlist";

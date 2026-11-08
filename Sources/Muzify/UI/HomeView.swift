@@ -8,36 +8,13 @@ struct HomeView: View {
     @ObservedObject private var lib = MusicLibrary.shared
     @ObservedObject private var settings = MusicSettings.shared
     @ObservedObject private var remote = RemoteArt.shared
-    @State private var hoverTint: Color?
-    @State private var tab: Tab = .all
     @State private var width: CGFloat = 1000
-
-    enum Tab: CaseIterable {
-        case all, music, artists
-        var title: String {
-            switch self {
-            case .all: L("Tất cả")
-            case .music: L("Nhạc")
-            case .artists: L("Nghệ sĩ")
-            }
-        }
-    }
-
-    private var shelves: [HomeShelf] {
-        switch tab {
-        case .all: home.shelves
-        case .music: home.shelves.filter { !($0.items.first?.round ?? false) }
-        case .artists: home.shelves.filter { $0.items.first?.round ?? false }
-        }
-    }
 
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 32) {
+            VStack(alignment: .leading, spacing: 28) {
                 HStack(spacing: 8) {
-                    ForEach(Tab.allCases, id: \.self) { t in
-                        Chip(title: t.title, selected: tab == t) { withAnimation(Brand.quick) { tab = t } }
-                    }
+                    Text(L("Trang chủ")).font(.system(size: 34, weight: .bold))
                     Spacer()
                     if home.loading { ProgressView().controlSize(.small) }
                     Button { home.load(force: true) } label: { Image(systemName: "arrow.clockwise") }
@@ -48,33 +25,24 @@ struct HomeView: View {
 
                 if settings.provider != .off { AccountPrompt() }
 
-                if tab != .artists { quickGrid }
+                quickGrid
 
                 if settings.provider == .off {
                     Text(L("Bật YouTube Music trong Cài đặt để xem gợi ý và bảng xếp hạng."))
                         .foregroundStyle(MZ.subtext)
                 } else {
                     if let e = home.error, home.shelves.isEmpty { Text(e).foregroundStyle(MZ.subtext) }
-                    ForEach(shelves) { ShelfView(shelf: $0) }
+                    ForEach(home.shelves) { ShelfView(shelf: $0) }
                     if home.loading && home.shelves.isEmpty { placeholder }
                 }
             }
-            .padding(.horizontal, 24)
-            .padding(.top, 16)
+            .padding(.horizontal, 40)
+            .padding(.top, 36)
             .padding(.bottom, 48)
             .background(WidthReader(width: $width))
         }
-        .background(alignment: .top) {
-            LinearGradient(colors: [(hoverTint ?? defaultTint).opacity(0.45), MZ.panel], startPoint: .top, endPoint: .bottom)
-                .frame(height: 340)
-                .animation(.easeInOut(duration: 0.6), value: hoverTint)
-        }
         .background(MZ.panel)
         .onAppear { if settings.provider != .off { home.load() } }
-    }
-
-    private var defaultTint: Color {
-        ArtColor.color(for: player.history.first) ?? MZ.hex(0x404040)
     }
 
     /// 8 ô truy cập nhanh đầu trang (Bài hát đã thích, playlist, nghe gần đây).
@@ -83,14 +51,12 @@ struct HomeView: View {
         let recent = Array(player.history.prefix(7 - lists.count))
         return LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: width > 820 ? 4 : 2), spacing: 8) {
             QuickTile(title: L("Bài hát đã thích"), playing: player.isPlaying && player.contextKey == "liked",
-                      onHover: { hoverTint = $0 ? Brand.liked : nil },
                       onOpen: { Router.shared.go(.liked) },
                       onPlay: { player.play(lib.liked, context: ("liked", L("Bài hát đã thích"))) }) {
                 LikedCover(size: 56)
             }
             ForEach(lists) { p in
                 QuickTile(title: p.name, playing: player.isPlaying && player.contextKey == "playlist:\(p.id)",
-                          onHover: { hoverTint = $0 ? ArtColor.color(for: lib.tracks(in: p).first) : nil },
                           onOpen: { Router.shared.go(.playlist(p.id)) },
                           onPlay: { player.play(lib.tracks(in: p), context: ("playlist:\(p.id)", p.name)) }) {
                     PlaylistCover(playlist: p, size: 56)
@@ -98,7 +64,6 @@ struct HomeView: View {
             }
             ForEach(recent) { t in
                 QuickTile(title: t.title, playing: player.isCurrent(t) && player.isPlaying,
-                          onHover: { hoverTint = $0 ? ArtColor.color(for: t) : nil },
                           onOpen: { Router.shared.go(.remote(.mix(t))) },
                           onPlay: { player.isCurrent(t) ? player.toggle() : player.play([t]) }) {
                     ArtworkView(track: t, size: 56, radius: 0)
@@ -137,7 +102,7 @@ struct ToolBanner: View {
                 ProgressView().controlSize(.small)
             } else {
                 Button(action: lib.installTool) {
-                    Text(L("Cài đặt")).font(.system(size: 14, weight: .bold)).foregroundStyle(.black)
+                    Text(L("Cài đặt")).font(.system(size: 14, weight: .bold)).foregroundStyle(.white)
                         .padding(.horizontal, 18).padding(.vertical, 8).background(Brand.accent, in: Capsule())
                 }
                 .buttonStyle(PressScaleStyle())
@@ -151,7 +116,6 @@ struct ToolBanner: View {
 private struct QuickTile<Cover: View>: View {
     let title: String
     let playing: Bool
-    let onHover: (Bool) -> Void
     let onOpen: () -> Void
     let onPlay: () -> Void
     @ViewBuilder let cover: Cover
@@ -160,7 +124,7 @@ private struct QuickTile<Cover: View>: View {
     var body: some View {
         HStack(spacing: 12) {
             cover.frame(width: 56, height: 56).clipped()
-            Text(title).font(.system(size: 14, weight: .bold)).lineLimit(2)
+            Text(title).font(.system(size: 13, weight: .medium)).lineLimit(2)
             Spacer(minLength: 4)
             if hovering || playing {
                 PlayButton(isPlaying: playing, size: 32, action: onPlay)
@@ -169,14 +133,10 @@ private struct QuickTile<Cover: View>: View {
             }
         }
         .frame(height: 56)
-        .background(hovering ? Color.white.opacity(0.17) : Color.white.opacity(0.08),
-                    in: RoundedRectangle(cornerRadius: 4, style: .continuous))
-        .clipShape(RoundedRectangle(cornerRadius: 4, style: .continuous))
+        .background(hovering ? MZ.elevatedHover : MZ.card, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+        .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
         .contentShape(Rectangle())
-        .onHover { h in
-            withAnimation(Brand.quick) { hovering = h }
-            onHover(h)
-        }
+        .onHover { h in withAnimation(Brand.quick) { hovering = h } }
         .onTapGesture(perform: onOpen)
     }
 }
@@ -193,7 +153,7 @@ private struct ShelfView: View {
             HStack(alignment: .lastTextBaseline) {
                 VStack(alignment: .leading, spacing: 2) {
                     if let s = shelf.subtitle { Text(s).font(.system(size: 13)).foregroundStyle(MZ.subtext) }
-                    Text(shelf.title).font(.system(size: 24, weight: .bold))
+                    Text(shelf.title).font(.system(size: 20, weight: .bold))
                 }
                 Spacer()
                 if shelf.style == .cards && shelf.items.count > 5 {
@@ -235,7 +195,7 @@ struct ShowAllButton: View {
         Button(action: action) {
             Text(expanded ? L("Ẩn bớt") : L("Hiện tất cả"))
                 .font(.system(size: 13, weight: .bold))
-                .foregroundStyle(MZ.subtext)
+                .foregroundStyle(Brand.accent)
                 .underline(hovering)
         }
         .buttonStyle(.plain)
