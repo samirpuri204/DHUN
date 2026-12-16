@@ -1,4 +1,4 @@
-// Icon Muzify: hình tròn xanh phẳng, 5 cột sóng âm màu đen ghép thành chữ "M".
+// Icon DHUN: hình tròn xanh phẳng, 5 cột sóng âm màu đen ghép thành chữ "M".
 // Dùng: swift Scripts/make_icon.swift Resources/AppIcon.icns [preview.png]
 //       swift Scripts/make_icon.swift --ios Resources/iOS/Icons   (PNG vuông kín nền cho iPhone/iPad)
 import AppKit
@@ -7,7 +7,7 @@ let iOS = CommandLine.arguments.dropFirst().first == "--ios"
 let args = Array(CommandLine.arguments.dropFirst(iOS ? 2 : 1))
 let out = args.first ?? "Resources/AppIcon.icns"
 let previewPath = args.count > 1 ? args[1] : nil
-let iconset = URL(fileURLWithPath: NSTemporaryDirectory()).appendingPathComponent("Muzify.iconset")
+let iconset = URL(fileURLWithPath: NSTemporaryDirectory()).appendingPathComponent("DHUN.iconset")
 try? FileManager.default.removeItem(at: iconset)
 try! FileManager.default.createDirectory(at: iconset, withIntermediateDirectories: true)
 

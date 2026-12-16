@@ -1,3 +1,27 @@
+# Bản dựng (tạo lại bằng Scripts/build_mac.sh, Scripts/build_ios.sh)
 build/
 .build/
+DerivedData/
+*.ipa
+*.app/
+*.dSYM/
+*.xcarchive
+
+# Nhạc đi kèm: giữ seed.json (danh sách), không đưa tệp nhạc lên GitHub
+Resources/Songs/*.mp3
+Resources/Songs/*.m4a
+Resources/Songs/*.wav
+Resources/Songs/*.flac
+Resources/Songs/*.aac
+
+# Ảnh chụp màn hình dùng khi kiểm tra
+shots/
+
+# Rác của công cụ
+__pycache__/
+*.pyc
 .DS_Store
+*.log
+
+# Ảnh bìa nhạc
+Resources/Songs/Artwork/

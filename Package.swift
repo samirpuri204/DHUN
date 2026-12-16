@@ -2,9 +2,9 @@
 import PackageDescription
 
 let package = Package(
-    name: "Muzify",
+    name: "DHUN",
     platforms: [.macOS(.v14)],
     targets: [
-        .executableTarget(name: "Muzify", path: "Sources/Muzify")
+        .executableTarget(name: "DHUN", path: "Sources/DHUN")
     ]
 )

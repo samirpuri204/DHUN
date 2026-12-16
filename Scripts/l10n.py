@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Công cụ song ngữ Muzify (vi → en).
+"""Công cụ song ngữ DHUN (vi → en).
 
   python3 Scripts/l10n.py wrap     bọc mọi chuỗi tiếng Việt chưa bọc bằng L("…")
   python3 Scripts/l10n.py keys     in danh sách khoá (chuỗi gốc tiếng Việt)

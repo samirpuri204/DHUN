@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/images/icon.png" width="128" alt="Muzify">
+  <img src="docs/images/icon.png" width="128" alt="DHUN">
 </p>
 
-<h1 align="center">Muzify</h1>
+<h1 align="center">DHUN</h1>
 
 <p align="center">
   A free music player for <b>macOS</b>, <b>iPhone</b> and <b>iPad</b> with an Apple Music–style interface.<br>
@@ -19,7 +19,7 @@
 
 <p align="center"><a href="README.vi.md">Tiếng Việt</a></p>
 
-![Muzify on macOS](docs/images/macos-home.png)
+![DHUN on macOS](docs/images/macos-home.png)
 
 ## Platforms
 
@@ -32,17 +32,17 @@
 The iOS app is fully standalone — it does not need the Mac app.
 
 <p align="center">
-  <img src="docs/images/iphone-home.png" height="420" alt="Muzify on iPhone">
+  <img src="docs/images/iphone-home.png" height="420" alt="DHUN on iPhone">
   &nbsp;
-  <img src="docs/images/ipad-home.png" height="420" alt="Muzify on iPad">
+  <img src="docs/images/ipad-home.png" height="420" alt="DHUN on iPad">
 </p>
 
 ## Download
 
-Get the latest build from [**Releases**](https://github.com/not2pixel/Muzify/releases/latest):
+Get the latest build from [**Releases**](https://github.com/not2pixel/DHUN/releases/latest):
 
-- **macOS** — `Muzify.zip`: unzip and drag `Muzify.app` to Applications. The app is not notarized, so the first time **right-click → Open**.
-- **iPhone / iPad** — `Muzify.ipa` (unsigned): install with [AltStore](https://altstore.io) or [Sideloadly](https://sideloadly.io); on Apple Silicon Macs you can also run it with [PlayCover](https://playcover.io).
+- **macOS** — `DHUN.zip`: unzip and drag `DHUN.app` to Applications. The app is not notarized, so the first time **right-click → Open**.
+- **iPhone / iPad** — `DHUN.ipa` (unsigned): install with [AltStore](https://altstore.io) or [Sideloadly](https://sideloadly.io); on Apple Silicon Macs you can also run it with [PlayCover](https://playcover.io).
 
 Every push to `main` is built by GitHub Actions (macOS app, iOS app, and a smoke test on iPhone and iPad simulators).
 
@@ -71,12 +71,12 @@ Only the Command Line Tools are needed:
 
 ```bash
 xcode-select --install        # if you don't have them yet
-git clone https://github.com/not2pixel/Muzify.git
-cd Muzify
+git clone https://github.com/not2pixel/DHUN.git
+cd DHUN
 ./build.sh --install          # universal build, installs to /Applications
 ```
 
-`./build.sh` alone produces `build/Muzify.app` and `build/Muzify.zip`. `swift run` starts a development build.
+`./build.sh` alone produces `build/DHUN.app` and `build/DHUN.zip`. `swift run` starts a development build.
 
 ### iPhone / iPad
 
@@ -91,8 +91,8 @@ xcodebuild -downloadPlatform iOS
 Then:
 
 ```bash
-Scripts/build_ios.sh          # build/Muzify.ipa (unsigned)
-Scripts/build_ios.sh --sim    # build/Muzify-sim.app for the Simulator
+Scripts/build_ios.sh          # build/DHUN.ipa (unsigned)
+Scripts/build_ios.sh --sim    # build/DHUN-sim.app for the Simulator
 Scripts/build_ios.sh --check  # type-check the iOS code on a Mac without Xcode
 ```
 
@@ -100,16 +100,16 @@ The `.ipa` is unsigned: install it with **PlayCover** (Apple Silicon Macs), **Al
 
 ## How playback works
 
-Muzify reads catalog data (search, home, charts, playlists, lyrics) from YouTube Music's web API and plays audio from YouTube's direct streams, resolved natively in Swift (`Sources/Muzify/Core/YouTubeStream.swift`). On macOS, the open-source [yt-dlp](https://github.com/yt-dlp/yt-dlp) can be installed from Settings as an optional fallback and for downloading links from other websites. ffmpeg (`brew install ffmpeg`) is optional.
+DHUN reads catalog data (search, home, charts, playlists, lyrics) from YouTube Music's web API and plays audio from YouTube's direct streams, resolved natively in Swift (`Sources/DHUN/Core/YouTubeStream.swift`). On macOS, the open-source [yt-dlp](https://github.com/yt-dlp/yt-dlp) can be installed from Settings as an optional fallback and for downloading links from other websites. ffmpeg (`brew install ffmpeg`) is optional.
 
 ## Project layout
 
 ```
-Sources/Muzify/          macOS app (Swift Package)
+Sources/DHUN/          macOS app (Swift Package)
   Core/                  shared with iOS: library, player, catalogs, lyrics, EQ, YouTube streams…
   UI/                    macOS interface (Theme, AppState and Tracks are shared with iOS)
   App/                   macOS entry point, menus, shortcuts
-Sources/MuzifyMobile/    iPhone / iPad interface
+Sources/DHUNMobile/    iPhone / iPad interface
 Resources/               Info.plist, icons, translations (en.lproj, vi.lproj), iOS/
 Scripts/                 build_ios.sh, l10n.py, en_strings.py, make_icon.swift
 docs/                    architecture notes, screenshots
@@ -119,14 +119,14 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for details.
 
 ## Data & privacy
 
-- Everything stays on your device: `~/Library/Application Support/Muzify/` on macOS, the app container on iOS (also visible in the Files app). No account, no Muzify server, no analytics.
+- Everything stays on your device: `~/Library/Application Support/DHUN/` on macOS, the app container on iOS (also visible in the Files app). No account, no DHUN server, no analytics.
 - Settings live in `UserDefaults` (`com.products.muzify` / `com.products.muzify.ios`).
-- Playback log for troubleshooting: `~/Library/Logs/Muzify.log`.
+- Playback log for troubleshooting: `~/Library/Logs/DHUN.log`.
 - Network access only for what you use: YouTube Music / YouTube, SoundCloud, lyrics (LRCLIB), charts (Apple Music RSS, Deezer), artist info (Deezer, Wikipedia), SponsorBlock, Discord (local IPC).
 
 ## Contributing
 
-Muzify is bilingual. UI text is written in Vietnamese inside `L("…")` and the English goes into `Scripts/en_strings.py`; docs come in pairs (`NAME.md` English + `NAME.vi.md` Vietnamese). Before sending a change:
+DHUN is bilingual. UI text is written in Vietnamese inside `L("…")` and the English goes into `Scripts/en_strings.py`; docs come in pairs (`NAME.md` English + `NAME.vi.md` Vietnamese). Before sending a change:
 
 ```bash
 python3 Scripts/l10n.py check     # 0 missing translations
@@ -138,9 +138,9 @@ Agents and contributors: the full rules are in [CLAUDE.md](CLAUDE.md) (mirrored 
 
 ## Notes
 
-Muzify uses unofficial web interfaces of YouTube Music, YouTube and SoundCloud; these services may change at any time. Only download content you have the right to use. Lyrics by [LRCLIB](https://lrclib.net) and YouTube Music; skip segments by [SponsorBlock](https://sponsor.ajay.app).
+DHUN uses unofficial web interfaces of YouTube Music, YouTube and SoundCloud; these services may change at any time. Only download content you have the right to use. Lyrics by [LRCLIB](https://lrclib.net) and YouTube Music; skip segments by [SponsorBlock](https://sponsor.ajay.app).
 
-Muzify is a personal project and is not affiliated with Spotify, Apple, Google, SoundCloud, Deezer or Discord.
+DHUN is a personal project and is not affiliated with Spotify, Apple, Google, SoundCloud, Deezer or Discord.
 
 ## License
 

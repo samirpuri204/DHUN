@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Build Muzify.app (universal: Apple Silicon + Intel) và đóng gói build/Muzify.zip
+# Build DHUN.app (universal: Apple Silicon + Intel) và đóng gói build/DHUN.zip
 # Dùng: ./build.sh            → build
 #       ./build.sh --install  → build rồi cài vào /Applications
 set -e
@@ -13,26 +13,26 @@ echo "→ Build Intel (x86_64)…"
 swift build -c release --triple x86_64-apple-macosx14.0
 [ -f Resources/AppIcon.icns ] || swift Scripts/make_icon.swift Resources/AppIcon.icns
 
-APP=build/Muzify.app
-rm -rf "$APP" build/Muzify.zip
+APP=build/DHUN.app
+rm -rf "$APP" build/DHUN.zip
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 lipo -create \
-  "$(swift build -c release --triple arm64-apple-macosx14.0 --show-bin-path)/Muzify" \
-  "$(swift build -c release --triple x86_64-apple-macosx14.0 --show-bin-path)/Muzify" \
-  -output "$APP/Contents/MacOS/Muzify"
+  "$(swift build -c release --triple arm64-apple-macosx14.0 --show-bin-path)/DHUN" \
+  "$(swift build -c release --triple x86_64-apple-macosx14.0 --show-bin-path)/DHUN" \
+  -output "$APP/Contents/MacOS/DHUN"
 cp Resources/Info.plist "$APP/Contents/"
 cp Resources/AppIcon.icns "$APP/Contents/Resources/"
 cp -R Resources/vi.lproj Resources/en.lproj "$APP/Contents/Resources/"
-strip -x "$APP/Contents/MacOS/Muzify"
+strip -x "$APP/Contents/MacOS/DHUN"
 xattr -cr "$APP"
 codesign --force --sign - "$APP"
-ditto -c -k --keepParent "$APP" build/Muzify.zip
-echo "✓ $APP ($(du -sh "$APP" | cut -f1)) · $(lipo -archs "$APP/Contents/MacOS/Muzify")"
-echo "✓ build/Muzify.zip ($(du -h build/Muzify.zip | cut -f1))"
+ditto -c -k --keepParent "$APP" build/DHUN.zip
+echo "✓ $APP ($(du -sh "$APP" | cut -f1)) · $(lipo -archs "$APP/Contents/MacOS/DHUN")"
+echo "✓ build/DHUN.zip ($(du -h build/DHUN.zip | cut -f1))"
 
 if [ "$1" = "--install" ]; then
-  pkill -x Muzify 2>/dev/null && sleep 1 || true
-  rm -rf /Applications/Muzify.app
+  pkill -x DHUN 2>/dev/null && sleep 1 || true
+  rm -rf /Applications/DHUN.app
   cp -R "$APP" /Applications/
   echo "✓ Đã cài vào /Applications"
   rm -rf "$APP"   # không để bản trùng trong build/ (Spotlight/Launchpad sẽ hiện 2 app)

@@ -4,21 +4,21 @@
 <dict>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>vi</string>
+	<key>CFBundleDisplayName</key>
+	<string>DHUN</string>
+	<key>CFBundleExecutable</key>
+	<string>DHUN</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>np.samirpuri.dhun</string>
 	<key>CFBundleLocalizations</key>
 	<array>
 		<string>vi</string>
 		<string>en</string>
 	</array>
-	<key>CFBundleDisplayName</key>
-	<string>Muzify</string>
-	<key>CFBundleExecutable</key>
-	<string>Muzify</string>
-	<key>CFBundleIconFile</key>
-	<string>AppIcon</string>
-	<key>CFBundleIdentifier</key>
-	<string>com.products.muzify</string>
 	<key>CFBundleName</key>
-	<string>Muzify</string>
+	<string>DHUN</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -31,6 +31,8 @@
 	<string>14.0</string>
 	<key>NSHighResolutionCapable</key>
 	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 Samir Puri · samirpuri.com.np</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
 </dict>

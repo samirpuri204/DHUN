@@ -1,0 +1,3620 @@
+[
+ {
+  "title": "Parelima",
+  "artist": "1974 A.D",
+  "duration": 235.15,
+  "file": "1974 A.D - Parelima.mp3"
+ },
+ {
+  "title": "Your Eyes",
+  "artist": "A MINXR",
+  "duration": 155.95,
+  "file": "A MINXR - Your Eyes.mp3"
+ },
+ {
+  "title": "Tum Tak (From \"Raanjhanaa\")",
+  "artist": "A.R. Rahman",
+  "duration": 303.6,
+  "file": "A.R. Rahman - Tum Tak (From \"Raanjhanaa\").mp3"
+ },
+ {
+  "title": "Thinking of You",
+  "artist": "AP Dhillon",
+  "duration": 180.26,
+  "file": "AP Dhillon - Thinking of You.mp3"
+ },
+ {
+  "title": "KALYANI (with Shreya Ghoshal) - Remix",
+  "artist": "ARJN",
+  "duration": 269.52,
+  "file": "ARJN - KALYANI (with Shreya Ghoshal) - Remix.mp3"
+ },
+ {
+  "title": "Adhuro Prem",
+  "artist": "AXIX",
+  "duration": 255.36,
+  "file": "AXIX - Adhuro Prem.mp3"
+ },
+ {
+  "title": "Muskan",
+  "artist": "AXIX",
+  "duration": 250.34,
+  "file": "AXIX - Muskan.mp3"
+ },
+ {
+  "title": "Pirim Nalaune",
+  "artist": "Aashish Sachin",
+  "duration": 373.87,
+  "file": "Aashish Sachin - Pirim Nalaune.mp3"
+ },
+ {
+  "title": "Choli Ke Saman",
+  "artist": "Aashish Yadav",
+  "duration": 203.69,
+  "file": "Aashish Yadav - Choli Ke Saman.mp3"
+ },
+ {
+  "title": "Fursat",
+  "artist": "Aastha Gill",
+  "duration": 154.87,
+  "file": "Aastha Gill - Fursat.mp3"
+ },
+ {
+  "title": "Priyasi",
+  "artist": "Aayush Koju",
+  "duration": 250.08,
+  "file": "Aayush Koju - Priyasi.mp3"
+ },
+ {
+  "title": "Paaro",
+  "artist": "Aditya Rikhari",
+  "duration": 217.9,
+  "file": "Aditya Rikhari - Paaro.mp3"
+ },
+ {
+  "title": "Paro",
+  "artist": "Aditya Rikhari",
+  "duration": 217.9,
+  "file": "Aditya Rikhari - Paro.mp3"
+ },
+ {
+  "title": "Bigha Ke Bigha Tahra Name Ka Dehab",
+  "artist": "Aditya Samrat",
+  "duration": 152.14,
+  "file": "Aditya Samrat - Bigha Ke Bigha Tahra Name Ka Dehab.mp3"
+ },
+ {
+  "title": "Hindda Hinddai",
+  "artist": "Adrian Pradhan",
+  "duration": 346.68,
+  "file": "Adrian Pradhan - Hindda Hinddai.mp3"
+ },
+ {
+  "title": "Nasamjha",
+  "artist": "Adrian Pradhan",
+  "duration": 299.98,
+  "file": "Adrian Pradhan - Nasamjha.mp3"
+ },
+ {
+  "title": "Ji Ji Re Ji - From \"Eetha\"",
+  "artist": "Ajay-Atul",
+  "duration": 243.62,
+  "file": "Ajay-Atul - Ji Ji Re Ji - From \"Eetha\".mp3"
+ },
+ {
+  "title": "Mirch Masala - From \"Eetha\"",
+  "artist": "Ajay-Atul",
+  "duration": 368.14,
+  "file": "Ajay-Atul - Mirch Masala - From \"Eetha\".mp3"
+ },
+ {
+  "title": "Sindoor Se - From \"Eetha\"",
+  "artist": "Ajay-Atul",
+  "duration": 345.72,
+  "file": "Ajay-Atul - Sindoor Se - From \"Eetha\".mp3"
+ },
+ {
+  "title": "Timi Bhayera",
+  "artist": "Akash Khadka",
+  "duration": 269.47,
+  "file": "Akash Khadka - Timi Bhayera.mp3"
+ },
+ {
+  "title": "Channa Ve - From \"Bhoot - Part One: The Haunted Ship\"",
+  "artist": "Akhil Sachdeva",
+  "duration": 179.09,
+  "file": "Akhil Sachdeva - Channa Ve - From \"Bhoot - Part One: The Haunted Ship\".mp3"
+ },
+ {
+  "title": "Timi Bhane",
+  "artist": "Albatross",
+  "duration": 303.26,
+  "file": "Albatross - Timi Bhane.mp3"
+ },
+ {
+  "title": "Kaile Vetne Khai 2 (Nyasro)",
+  "artist": "Almoda Rana Uprety",
+  "duration": 359.3,
+  "file": "Almoda Rana Uprety - Kaile Vetne Khai 2 (Nyasro).mp3"
+ },
+ {
+  "title": "Kaile Vetne Khai",
+  "artist": "Almoda Rana Uprety",
+  "duration": 157.27,
+  "file": "Almoda Rana Uprety - Kaile Vetne Khai.mp3"
+ },
+ {
+  "title": "Aaj Se Teri",
+  "artist": "Amit Trivedi",
+  "duration": 320.28,
+  "file": "Amit Trivedi - Aaj Se Teri.mp3"
+ },
+ {
+  "title": "Jaan 'Nisaar",
+  "artist": "Amit Trivedi",
+  "duration": 248.4,
+  "file": "Amit Trivedi - Jaan 'Nisaar.mp3"
+ },
+ {
+  "title": "Qaafirana",
+  "artist": "Amit Trivedi",
+  "duration": 375.1,
+  "file": "Amit Trivedi - Qaafirana.mp3"
+ },
+ {
+  "title": "Janam Janam Jiula Sangai",
+  "artist": "Ananda Karki",
+  "duration": 310.44,
+  "file": "Ananda Karki - Janam Janam Jiula Sangai.mp3"
+ },
+ {
+  "title": "Afulai",
+  "artist": "Angu Bhutia",
+  "duration": 198.72,
+  "file": "Angu Bhutia - Afulai.mp3"
+ },
+ {
+  "title": "Maili",
+  "artist": "Ankita Pun",
+  "duration": 339.6,
+  "file": "Ankita Pun - Maili.mp3"
+ },
+ {
+  "title": "Rangdar Se Sikh Rangdari",
+  "artist": "Ankita Singh",
+  "duration": 208.51,
+  "file": "Ankita Singh - Rangdar Se Sikh Rangdari.mp3"
+ },
+ {
+  "title": "Sadiya Kariya",
+  "artist": "Ankush Raja",
+  "duration": 183.86,
+  "file": "Ankush Raja - Sadiya Kariya.mp3"
+ },
+ {
+  "title": "Santosh Pagal",
+  "artist": "Ankush Raja",
+  "duration": 210.79,
+  "file": "Ankush Raja - Santosh Pagal.mp3"
+ },
+ {
+  "title": "Senura Lagave Aaja",
+  "artist": "Ankush Raja",
+  "duration": 216.53,
+  "file": "Ankush Raja - Senura Lagave Aaja.mp3"
+ },
+ {
+  "title": "AUTAI PIRATI",
+  "artist": "Anmol Gurung",
+  "duration": 323.38,
+  "file": "Anmol Gurung - AUTAI PIRATI.mp3"
+ },
+ {
+  "title": "Hajaraw Rahara",
+  "artist": "Anmol Gurung",
+  "duration": 294.26,
+  "file": "Anmol Gurung - Hajaraw Rahara.mp3"
+ },
+ {
+  "title": "Sanjha Parey Pachi (From \"Appa\")",
+  "artist": "Anmol Gurung",
+  "duration": 282.29,
+  "file": "Anmol Gurung - Sanjha Parey Pachi (From \"Appa\").mp3"
+ },
+ {
+  "title": "Timro Muskan Ley",
+  "artist": "Anmol Gurung",
+  "duration": 275.11,
+  "file": "Anmol Gurung - Timro Muskan Ley.mp3"
+ },
+ {
+  "title": "Din",
+  "artist": "Anuprastha",
+  "duration": 291.58,
+  "file": "Anuprastha - Din.mp3"
+ },
+ {
+  "title": "KASARI",
+  "artist": "Anurag Khadka",
+  "duration": 230.47,
+  "file": "Anurag Khadka - KASARI.mp3"
+ },
+ {
+  "title": "Zaroor",
+  "artist": "Aparshakti Khurana",
+  "duration": 166.78,
+  "file": "Aparshakti Khurana - Zaroor.mp3"
+ },
+ {
+  "title": "Drishya",
+  "artist": "Apurva Tamang",
+  "duration": 233.11,
+  "file": "Apurva Tamang - Drishya.mp3"
+ },
+ {
+  "title": "Jaha Bhaye Ni",
+  "artist": "Apurva Tamang",
+  "duration": 180.22,
+  "file": "Apurva Tamang - Jaha Bhaye Ni.mp3"
+ },
+ {
+  "title": "K Garu?",
+  "artist": "Apurva Tamang",
+  "duration": 187.58,
+  "file": "Apurva Tamang - K Garu?.mp3"
+ },
+ {
+  "title": "Sano",
+  "artist": "Apurva Tamang",
+  "duration": 152.35,
+  "file": "Apurva Tamang - Sano.mp3"
+ },
+ {
+  "title": "Sunideu",
+  "artist": "Apurva Tamang",
+  "duration": 159.24,
+  "file": "Apurva Tamang - Sunideu.mp3"
+ },
+ {
+  "title": "Timrai Tira",
+  "artist": "Apurva Tamang",
+  "duration": 125.06,
+  "file": "Apurva Tamang - Timrai Tira.mp3"
+ },
+ {
+  "title": "Pal Pal Dil Ke Paas - Title Track - From \"Pal Pal Dil Ke Paas\"",
+  "artist": "Arijit Singh",
+  "duration": 182.5,
+  "file": "Arijit Singh - Pal Pal Dil Ke Paas - Title Track - From \"Pal Pal Dil Ke Paas\".mp3"
+ },
+ {
+  "title": "Naach Re Patarki 2.0",
+  "artist": "Arvind Akela Kallu Ji",
+  "duration": 202.25,
+  "file": "Arvind Akela Kallu Ji - Naach Re Patarki 2.0.mp3"
+ },
+ {
+  "title": "Palangiya Hilavewala Chahi",
+  "artist": "Arvind Akela Kallu Ji",
+  "duration": 182.23,
+  "file": "Arvind Akela Kallu Ji - Palangiya Hilavewala Chahi.mp3"
+ },
+ {
+  "title": "Raja Ji Ke Tural",
+  "artist": "Arvind Akela Kallu Ji",
+  "duration": 206.76,
+  "file": "Arvind Akela Kallu Ji - Raja Ji Ke Tural.mp3"
+ },
+ {
+  "title": "Round Round",
+  "artist": "Arvind Akela Kallu Ji",
+  "duration": 384.6,
+  "file": "Arvind Akela Kallu Ji - Round Round.mp3"
+ },
+ {
+  "title": "Man Bina Ko Dhan Thulo Ki",
+  "artist": "Ashok Darji",
+  "duration": 316.27,
+  "file": "Ashok Darji - Man Bina Ko Dhan Thulo Ki.mp3"
+ },
+ {
+  "title": "Kurirahe Ma",
+  "artist": "Ashutosh KC",
+  "duration": 291.22,
+  "file": "Ashutosh KC - Kurirahe Ma.mp3"
+ },
+ {
+  "title": "Sannani",
+  "artist": "Ashutosh KC",
+  "duration": 254.71,
+  "file": "Ashutosh KC - Sannani.mp3"
+ },
+ {
+  "title": "O Meri Laila",
+  "artist": "Atif Aslam",
+  "duration": 282.53,
+  "file": "Atif Aslam - O Meri Laila.mp3"
+ },
+ {
+  "title": "Aakhako Bato",
+  "artist": "B-8eight",
+  "duration": 201.77,
+  "file": "B-8eight - Aakhako Bato.mp3"
+ },
+ {
+  "title": "K Yo Maya Ho",
+  "artist": "B-8eight",
+  "duration": 243.29,
+  "file": "B-8eight - K Yo Maya Ho.mp3"
+ },
+ {
+  "title": "Banger",
+  "artist": "Badshah",
+  "duration": 172.92,
+  "file": "Badshah - Banger.mp3"
+ },
+ {
+  "title": "Mahiya",
+  "artist": "Badshah",
+  "duration": 154.58,
+  "file": "Badshah - Mahiya.mp3"
+ },
+ {
+  "title": "Saino साइनो (Official Audio)",
+  "artist": "Bakemono Gurung",
+  "duration": 228.94,
+  "file": "Bakemono Gurung - Saino साइनो (Official Audio).mp3"
+ },
+ {
+  "title": "Barsaat",
+  "artist": "Banjaare",
+  "duration": 185.38,
+  "file": "Banjaare - Barsaat.mp3"
+ },
+ {
+  "title": "Bimbaakash",
+  "artist": "Bartika Eam Rai",
+  "duration": 270.77,
+  "file": "Bartika Eam Rai - Bimbaakash.mp3"
+ },
+ {
+  "title": "Kaalpanik - Maayajastai",
+  "artist": "Bartika Eam Rai",
+  "duration": 293.45,
+  "file": "Bartika Eam Rai - Kaalpanik - Maayajastai.mp3"
+ },
+ {
+  "title": "Khai",
+  "artist": "Bartika Eam Rai",
+  "duration": 246.86,
+  "file": "Bartika Eam Rai - Khai.mp3"
+ },
+ {
+  "title": "Nidari (Ko Nimti)",
+  "artist": "Bartika Eam Rai",
+  "duration": 249.65,
+  "file": "Bartika Eam Rai - Nidari (Ko Nimti).mp3"
+ },
+ {
+  "title": "Angalo",
+  "artist": "Bibash Jk",
+  "duration": 276.62,
+  "file": "Bibash Jk - Angalo.mp3"
+ },
+ {
+  "title": "Bholi Marey Bhane Ma",
+  "artist": "Bibash Jk",
+  "duration": 275.78,
+  "file": "Bibash Jk - Bholi Marey Bhane Ma.mp3"
+ },
+ {
+  "title": "La Hai",
+  "artist": "Bibash Jk",
+  "duration": 204.34,
+  "file": "Bibash Jk - La Hai.mp3"
+ },
+ {
+  "title": "Lonely",
+  "artist": "Bibash Jk",
+  "duration": 149.52,
+  "file": "Bibash Jk - Lonely.mp3"
+ },
+ {
+  "title": "Parkhai",
+  "artist": "Bibash Jk",
+  "duration": 243.72,
+  "file": "Bibash Jk - Parkhai.mp3"
+ },
+ {
+  "title": "Kewal",
+  "artist": "Bikki Gurung",
+  "duration": 309.96,
+  "file": "Bikki Gurung - Kewal.mp3"
+ },
+ {
+  "title": "Marijau",
+  "artist": "Bikki Gurung",
+  "duration": 293.33,
+  "file": "Bikki Gurung - Marijau.mp3"
+ },
+ {
+  "title": "Marijau2",
+  "artist": "Bikki Gurung",
+  "duration": 331.42,
+  "file": "Bikki Gurung - Marijau2.mp3"
+ },
+ {
+  "title": "Yo Hawalai",
+  "artist": "Bikki Gurung",
+  "duration": 401.83,
+  "file": "Bikki Gurung - Yo Hawalai.mp3"
+ },
+ {
+  "title": "A Hora Maya",
+  "artist": "Bimal Adhikari",
+  "duration": 589.54,
+  "file": "Bimal Adhikari - A Hora Maya.mp3"
+ },
+ {
+  "title": "Aashish",
+  "artist": "Bipul Chettri",
+  "duration": 332.78,
+  "file": "Bipul Chettri - Aashish.mp3"
+ },
+ {
+  "title": "Deorali Darah",
+  "artist": "Bipul Chettri",
+  "duration": 202.46,
+  "file": "Bipul Chettri - Deorali Darah.mp3"
+ },
+ {
+  "title": "Junkeri",
+  "artist": "Bipul Chettri",
+  "duration": 244.13,
+  "file": "Bipul Chettri - Junkeri.mp3"
+ },
+ {
+  "title": "Ram Sailee - Ode To My Father",
+  "artist": "Bipul Chettri",
+  "duration": 199.44,
+  "file": "Bipul Chettri - Ram Sailee - Ode To My Father.mp3"
+ },
+ {
+  "title": "Aaja Hamro Bhet Bhako Dina",
+  "artist": "Biraj Gautam",
+  "duration": 242.26,
+  "file": "Biraj Gautam - Aaja Hamro Bhet Bhako Dina.mp3"
+ },
+ {
+  "title": "Zara Zara",
+  "artist": "Bombay Jayashri",
+  "duration": 298.34,
+  "file": "Bombay Jayashri - Zara Zara.mp3"
+ },
+ {
+  "title": "Hasirakhana",
+  "artist": "Brijesh Shrestha",
+  "duration": 189.26,
+  "file": "Brijesh Shrestha - Hasirakhana.mp3"
+ },
+ {
+  "title": "Oh Maicha",
+  "artist": "Brijesh Shrestha",
+  "duration": 201.05,
+  "file": "Brijesh Shrestha - Oh Maicha.mp3"
+ },
+ {
+  "title": "Rang",
+  "artist": "Brijesh Shrestha",
+  "duration": 225.72,
+  "file": "Brijesh Shrestha - Rang.mp3"
+ },
+ {
+  "title": "Apne Lover Ko Dhokha Do",
+  "artist": "Chand Jee",
+  "duration": 197.4,
+  "file": "Chand Jee - Apne Lover Ko Dhokha Do.mp3"
+ },
+ {
+  "title": "Kala Cobra",
+  "artist": "Chandan Chanchal",
+  "duration": 181.73,
+  "file": "Chandan Chanchal - Kala Cobra.mp3"
+ },
+ {
+  "title": "Matan Khake Batan Khole",
+  "artist": "Chandan Chanchal",
+  "duration": 164.62,
+  "file": "Chandan Chanchal - Matan Khake Batan Khole.mp3"
+ },
+ {
+  "title": "Raja Maharaja Bila Gaile",
+  "artist": "Chandan Chanchal",
+  "duration": 1120.92,
+  "file": "Chandan Chanchal - Raja Maharaja Bila Gaile.mp3"
+ },
+ {
+  "title": "Daiba Hey",
+  "artist": "Creative Brothers",
+  "duration": 242.14,
+  "file": "Creative Brothers - Daiba Hey.mp3"
+ },
+ {
+  "title": "K Huncha Bhanera",
+  "artist": "DJ Bishow",
+  "duration": 262.78,
+  "file": "DJ Bishow - K Huncha Bhanera.mp3"
+ },
+ {
+  "title": "Barsaat Lagdi Ae",
+  "artist": "Darshan Raval",
+  "duration": 279.43,
+  "file": "Darshan Raval - Barsaat Lagdi Ae.mp3"
+ },
+ {
+  "title": "Nai Nabhannu La",
+  "artist": "Deepak Limbu",
+  "duration": 313.8,
+  "file": "Deepak Limbu - Nai Nabhannu La.mp3"
+ },
+ {
+  "title": "Simpal Simpal",
+  "artist": "Deepak Limbu",
+  "duration": 259.75,
+  "file": "Deepak Limbu - Simpal Simpal.mp3"
+ },
+ {
+  "title": "Do Numbari - From “Mirzapur The Movie”",
+  "artist": "Dhanda Nyoliwala",
+  "duration": 166.9,
+  "file": "Dhanda Nyoliwala - Do Numbari - From “Mirzapur The Movie”.mp3"
+ },
+ {
+  "title": "Full Set",
+  "artist": "Dhanda Nyoliwala",
+  "duration": 233.3,
+  "file": "Dhanda Nyoliwala - Full Set.mp3"
+ },
+ {
+  "title": "Kalo Keshma Reli Mai",
+  "artist": "Dinesh Dhakal",
+  "duration": 310.68,
+  "file": "Dinesh Dhakal - Kalo Keshma Reli Mai.mp3"
+ },
+ {
+  "title": "Sun Saathiya",
+  "artist": "Divya Kumar",
+  "duration": 220.8,
+  "file": "Divya Kumar - Sun Saathiya.mp3"
+ },
+ {
+  "title": "Kati Baschau Maiti Kai..",
+  "artist": "Diwas Gurung",
+  "duration": 224.14,
+  "file": "Diwas Gurung - Kati Baschau Maiti Kai...mp3"
+ },
+ {
+  "title": "Lekali",
+  "artist": "Diwas Gurung",
+  "duration": 218.04,
+  "file": "Diwas Gurung - Lekali.mp3"
+ },
+ {
+  "title": "Timi Ra Ma",
+  "artist": "Dixita Karki",
+  "duration": 270.6,
+  "file": "Dixita Karki - Timi Ra Ma.mp3"
+ },
+ {
+  "title": "Aankha Maa Aaune Sapani",
+  "artist": "Ekdev Limbu",
+  "duration": 246.1,
+  "file": "Ekdev Limbu - Aankha Maa Aaune Sapani.mp3"
+ },
+ {
+  "title": "Ehsaas",
+  "artist": "Faheem Abdullah",
+  "duration": 229.13,
+  "file": "Faheem Abdullah - Ehsaas.mp3"
+ },
+ {
+  "title": "Ek Muskaan (Ankit Dhakal)",
+  "artist": "GXSOUL",
+  "duration": 261.38,
+  "file": "GXSOUL - Ek Muskaan (Ankit Dhakal).mp3"
+ },
+ {
+  "title": "Satayera",
+  "artist": "GXSOUL",
+  "duration": 248.98,
+  "file": "GXSOUL - Satayera.mp3"
+ },
+ {
+  "title": "Banideu",
+  "artist": "Garage Music",
+  "duration": 133.68,
+  "file": "Garage Music - Banideu.mp3"
+ },
+ {
+  "title": "Kuri Basechu (Retake Sessions)",
+  "artist": "Garage Music",
+  "duration": 241.68,
+  "file": "Garage Music - Kuri Basechu (Retake Sessions).mp3"
+ },
+ {
+  "title": "Piya Kala Sadi",
+  "artist": "Goldi Yadav",
+  "duration": 187.78,
+  "file": "Goldi Yadav - Piya Kala Sadi.mp3"
+ },
+ {
+  "title": "Alfaaz",
+  "artist": "Hamza Malik",
+  "duration": 185.5,
+  "file": "Hamza Malik - Alfaaz.mp3"
+ },
+ {
+  "title": "Ratiyaan",
+  "artist": "Hansika Pareek",
+  "duration": 174.31,
+  "file": "Hansika Pareek - Ratiyaan.mp3"
+ },
+ {
+  "title": "Dubo Phulyo",
+  "artist": "Hemanta Rana",
+  "duration": 251.83,
+  "file": "Hemanta Rana - Dubo Phulyo.mp3"
+ },
+ {
+  "title": "Saawan Aaya Hai - From \"Yeh Prem Mol Liya\"",
+  "artist": "Himesh Reshammiya",
+  "duration": 203.93,
+  "file": "Himesh Reshammiya - Saawan Aaya Hai - From \"Yeh Prem Mol Liya\".mp3"
+ },
+ {
+  "title": "Voicenote",
+  "artist": "Hrjs",
+  "duration": 190.03,
+  "file": "Hrjs - Voicenote.mp3"
+ },
+ {
+  "title": "Bala Joban",
+  "artist": "Indira",
+  "duration": 172.68,
+  "file": "Indira - Bala Joban.mp3"
+ },
+ {
+  "title": "Dhunge Dharama",
+  "artist": "Indira",
+  "duration": 294.84,
+  "file": "Indira - Dhunge Dharama.mp3"
+ },
+ {
+  "title": "Gairi Khet Ko Sirai Hanyo",
+  "artist": "Indira",
+  "duration": 120.53,
+  "file": "Indira - Gairi Khet Ko Sirai Hanyo.mp3"
+ },
+ {
+  "title": "Ishara le Bolaunu Pardaina",
+  "artist": "Indira",
+  "duration": 242.42,
+  "file": "Indira - Ishara le Bolaunu Pardaina.mp3"
+ },
+ {
+  "title": "Jindagani Darpan Chhaya",
+  "artist": "Indira",
+  "duration": 239.83,
+  "file": "Indira - Jindagani Darpan Chhaya.mp3"
+ },
+ {
+  "title": "Kanchi Hey Kanchi",
+  "artist": "Indira",
+  "duration": 308.11,
+  "file": "Indira - Kanchi Hey Kanchi.mp3"
+ },
+ {
+  "title": "Khola Pari Nirmaya",
+  "artist": "Indira",
+  "duration": 320.38,
+  "file": "Indira - Khola Pari Nirmaya.mp3"
+ },
+ {
+  "title": "Ko Hola Tyo",
+  "artist": "Indira",
+  "duration": 229.92,
+  "file": "Indira - Ko Hola Tyo.mp3"
+ },
+ {
+  "title": "Lali Joban Jancha Ki Hajura",
+  "artist": "Indira",
+  "duration": 288.84,
+  "file": "Indira - Lali Joban Jancha Ki Hajura.mp3"
+ },
+ {
+  "title": "Lamjunge Dadaima Hawa Sarara",
+  "artist": "Indira",
+  "duration": 318.14,
+  "file": "Indira - Lamjunge Dadaima Hawa Sarara.mp3"
+ },
+ {
+  "title": "Makhamali Pachheuri Ley Sanu",
+  "artist": "Indira",
+  "duration": 182.76,
+  "file": "Indira - Makhamali Pachheuri Ley Sanu.mp3"
+ },
+ {
+  "title": "Mero Manaiko Phool Tipi",
+  "artist": "Indira",
+  "duration": 129.98,
+  "file": "Indira - Mero Manaiko Phool Tipi.mp3"
+ },
+ {
+  "title": "Muglan Hera Jadai Chu",
+  "artist": "Indira",
+  "duration": 222.19,
+  "file": "Indira - Muglan Hera Jadai Chu.mp3"
+ },
+ {
+  "title": "Pirati Ko Taal Ma",
+  "artist": "Indira",
+  "duration": 211.97,
+  "file": "Indira - Pirati Ko Taal Ma.mp3"
+ },
+ {
+  "title": "Rani Ghatai Ma",
+  "artist": "Indira",
+  "duration": 214.61,
+  "file": "Indira - Rani Ghatai Ma.mp3"
+ },
+ {
+  "title": "Resham Firiri",
+  "artist": "Indira",
+  "duration": 225.0,
+  "file": "Indira - Resham Firiri.mp3"
+ },
+ {
+  "title": "Sora Barse Umerai Ma",
+  "artist": "Indira",
+  "duration": 225.19,
+  "file": "Indira - Sora Barse Umerai Ma.mp3"
+ },
+ {
+  "title": "Timle Ta Hoina",
+  "artist": "Indira",
+  "duration": 261.43,
+  "file": "Indira - Timle Ta Hoina.mp3"
+ },
+ {
+  "title": "Ukalima Pachi Pachi",
+  "artist": "Indira",
+  "duration": 232.9,
+  "file": "Indira - Ukalima Pachi Pachi.mp3"
+ },
+ {
+  "title": "Ke Bhanne Hamro Samay",
+  "artist": "Indrajeet Mijar",
+  "duration": 254.38,
+  "file": "Indrajeet Mijar - Ke Bhanne Hamro Samay.mp3"
+ },
+ {
+  "title": "Udaayo Mann (From \"Behuli From Meghauli\")",
+  "artist": "Indrakala Rai",
+  "duration": 283.3,
+  "file": "Indrakala Rai - Udaayo Mann (From \"Behuli From Meghauli\").mp3"
+ },
+ {
+  "title": "Hothon Se Chhu Lo Tum - From \"Prem Geet\"",
+  "artist": "Jagjit Singh",
+  "duration": 202.18,
+  "file": "Jagjit Singh - Hothon Se Chhu Lo Tum - From \"Prem Geet\".mp3"
+ },
+ {
+  "title": "LAAVAN",
+  "artist": "Jasmine Sandlas",
+  "duration": 186.96,
+  "file": "Jasmine Sandlas - LAAVAN.mp3"
+ },
+ {
+  "title": "Dil Diyan Gallan (From \"Sanjog\")",
+  "artist": "Jassie Gill",
+  "duration": 169.63,
+  "file": "Jassie Gill - Dil Diyan Gallan (From \"Sanjog\").mp3"
+ },
+ {
+  "title": "Dor",
+  "artist": "Jayant Joshi",
+  "duration": 191.14,
+  "file": "Jayant Joshi - Dor.mp3"
+ },
+ {
+  "title": "Farkanna Hola (Fast track)",
+  "artist": "John Rai",
+  "duration": 165.84,
+  "file": "John Rai - Farkanna Hola (Fast track).mp3"
+ },
+ {
+  "title": "Farkanna Hola",
+  "artist": "John Rai",
+  "duration": 224.06,
+  "file": "John Rai - Farkanna Hola.mp3"
+ },
+ {
+  "title": "Hawa Jastai (Raw)",
+  "artist": "John Rai",
+  "duration": 95.76,
+  "file": "John Rai - Hawa Jastai (Raw).mp3"
+ },
+ {
+  "title": "Hawa Jastai",
+  "artist": "John Rai",
+  "duration": 409.58,
+  "file": "John Rai - Hawa Jastai.mp3"
+ },
+ {
+  "title": "K Garu",
+  "artist": "John Rai",
+  "duration": 390.43,
+  "file": "John Rai - K Garu.mp3"
+ },
+ {
+  "title": "Ko Cha Ra (Official Audio)",
+  "artist": "John Rai",
+  "duration": 284.45,
+  "file": "John Rai - Ko Cha Ra (Official Audio).mp3"
+ },
+ {
+  "title": "Mutu Dekhin - Raw",
+  "artist": "John Rai",
+  "duration": 241.44,
+  "file": "John Rai - Mutu Dekhin - Raw.mp3"
+ },
+ {
+  "title": "Nihita",
+  "artist": "John Rai",
+  "duration": 186.74,
+  "file": "John Rai - Nihita.mp3"
+ },
+ {
+  "title": "Sadhana",
+  "artist": "John Rai",
+  "duration": 120.96,
+  "file": "John Rai - Sadhana.mp3"
+ },
+ {
+  "title": "Vanana Matra",
+  "artist": "John Rai",
+  "duration": 169.92,
+  "file": "John Rai - Vanana Matra.mp3"
+ },
+ {
+  "title": "Banda Bamb",
+  "artist": "Jordan Sandhu",
+  "duration": 183.26,
+  "file": "Jordan Sandhu - Banda Bamb.mp3"
+ },
+ {
+  "title": "Basanta",
+  "artist": "Jptrockerz",
+  "duration": 169.34,
+  "file": "Jptrockerz - Basanta.mp3"
+ },
+ {
+  "title": "Laila Majnu",
+  "artist": "Junaid Ahmed",
+  "duration": 298.68,
+  "file": "Junaid Ahmed - Laila Majnu.mp3"
+ },
+ {
+  "title": "IYKYK",
+  "artist": "Jxggi",
+  "duration": 155.45,
+  "file": "Jxggi - IYKYK.mp3"
+ },
+ {
+  "title": "Chhadke Salam (From \"Behuli From Meghauli\")",
+  "artist": "Kali Prasad Baskota",
+  "duration": 307.03,
+  "file": "Kali Prasad Baskota - Chhadke Salam (From \"Behuli From Meghauli\").mp3"
+ },
+ {
+  "title": "Insta Ko Photo",
+  "artist": "Kali Prasad Baskota",
+  "duration": 308.88,
+  "file": "Kali Prasad Baskota - Insta Ko Photo.mp3"
+ },
+ {
+  "title": "Maya Pirati (From\"Kabaddi Kabaddi Kabaddi\")",
+  "artist": "Kali Prasad Baskota",
+  "duration": 178.37,
+  "file": "Kali Prasad Baskota - Maya Pirati (From\"Kabaddi Kabaddi Kabaddi\").mp3"
+ },
+ {
+  "title": "Maya Raicha Ra",
+  "artist": "Kali Prasad Baskota",
+  "duration": 200.16,
+  "file": "Kali Prasad Baskota - Maya Raicha Ra.mp3"
+ },
+ {
+  "title": "Nira (Kripa Unplugged)",
+  "artist": "Kali Prasad Baskota",
+  "duration": 244.68,
+  "file": "Kali Prasad Baskota - Nira (Kripa Unplugged).mp3"
+ },
+ {
+  "title": "Sali Mann Paryo",
+  "artist": "Kali Prasad Baskota",
+  "duration": 277.66,
+  "file": "Kali Prasad Baskota - Sali Mann Paryo.mp3"
+ },
+ {
+  "title": "Saiya Se Jarurat",
+  "artist": "Kalpana Patowary",
+  "duration": 181.63,
+  "file": "Kalpana Patowary - Saiya Se Jarurat.mp3"
+ },
+ {
+  "title": "Aatma Ma",
+  "artist": "Kamal Khatri",
+  "duration": 278.66,
+  "file": "Kamal Khatri - Aatma Ma.mp3"
+ },
+ {
+  "title": "Ashke",
+  "artist": "Karan Aujla",
+  "duration": 218.04,
+  "file": "Karan Aujla - Ashke.mp3"
+ },
+ {
+  "title": "Jamna Ekanta Ma",
+  "artist": "Karan Bhatta",
+  "duration": 191.06,
+  "file": "Karan Bhatta - Jamna Ekanta Ma.mp3"
+ },
+ {
+  "title": "Ma Tira Farki Herana",
+  "artist": "Karan Bhatta",
+  "duration": 186.53,
+  "file": "Karan Bhatta - Ma Tira Farki Herana.mp3"
+ },
+ {
+  "title": "Shirshak",
+  "artist": "Karan Bhatta",
+  "duration": 177.05,
+  "file": "Karan Bhatta - Shirshak.mp3"
+ },
+ {
+  "title": "Kalo Chasma Lau Bhanchha",
+  "artist": "Karsang Lama",
+  "duration": 1042.49,
+  "file": "Karsang Lama - Kalo Chasma Lau Bhanchha.mp3"
+ },
+ {
+  "title": "Doko Bunne (From \"Kumari\") (Original Soundtrack)",
+  "artist": "Kehar Sing Limbu",
+  "duration": 243.55,
+  "file": "Kehar Sing Limbu - Doko Bunne (From \"Kumari\") (Original Soundtrack).mp3"
+ },
+ {
+  "title": "Sarara Sarara",
+  "artist": "Kehar Sing Limbu",
+  "duration": 265.39,
+  "file": "Kehar Sing Limbu - Sarara Sarara.mp3"
+ },
+ {
+  "title": "Ma Sanga Hidideu",
+  "artist": "Kelsang Shrestha",
+  "duration": 251.66,
+  "file": "Kelsang Shrestha - Ma Sanga Hidideu.mp3"
+ },
+ {
+  "title": "Khusi Ka Phool Batulera",
+  "artist": "Kendra Motion Pictures",
+  "duration": 314.26,
+  "file": "Kendra Motion Pictures - Khusi Ka Phool Batulera.mp3"
+ },
+ {
+  "title": "Rukum Maikot",
+  "artist": "Kendra Motion Pictures",
+  "duration": 302.45,
+  "file": "Kendra Motion Pictures - Rukum Maikot.mp3"
+ },
+ {
+  "title": "Old Money",
+  "artist": "Khasa Aala Chahar",
+  "duration": 197.04,
+  "file": "Khasa Aala Chahar - Old Money.mp3"
+ },
+ {
+  "title": "6 Goli Marab Nathuniya Pa",
+  "artist": "Khesari Lal Yadav",
+  "duration": 208.92,
+  "file": "Khesari Lal Yadav - 6 Goli Marab Nathuniya Pa.mp3"
+ },
+ {
+  "title": "Chubh Chubh Gade",
+  "artist": "Khesari Lal Yadav",
+  "duration": 188.88,
+  "file": "Khesari Lal Yadav - Chubh Chubh Gade.mp3"
+ },
+ {
+  "title": "Dar Lage Satla Pa (From \"Duns\")",
+  "artist": "Khesari Lal Yadav",
+  "duration": 205.58,
+  "file": "Khesari Lal Yadav - Dar Lage Satla Pa (From \"Duns\").mp3"
+ },
+ {
+  "title": "Darad Ho Jaala",
+  "artist": "Khesari Lal Yadav",
+  "duration": 237.05,
+  "file": "Khesari Lal Yadav - Darad Ho Jaala.mp3"
+ },
+ {
+  "title": "Daradiya Ae Balam",
+  "artist": "Khesari Lal Yadav",
+  "duration": 209.45,
+  "file": "Khesari Lal Yadav - Daradiya Ae Balam.mp3"
+ },
+ {
+  "title": "Handsome Hero",
+  "artist": "Khesari Lal Yadav",
+  "duration": 231.7,
+  "file": "Khesari Lal Yadav - Handsome Hero.mp3"
+ },
+ {
+  "title": "Kamar Damage",
+  "artist": "Khesari Lal Yadav",
+  "duration": 215.02,
+  "file": "Khesari Lal Yadav - Kamar Damage.mp3"
+ },
+ {
+  "title": "Kamar Me Dagi",
+  "artist": "Khesari Lal Yadav",
+  "duration": 199.85,
+  "file": "Khesari Lal Yadav - Kamar Me Dagi.mp3"
+ },
+ {
+  "title": "Laika Niyan Raja Karas",
+  "artist": "Khesari Lal Yadav",
+  "duration": 190.78,
+  "file": "Khesari Lal Yadav - Laika Niyan Raja Karas.mp3"
+ },
+ {
+  "title": "Nathuniya 2",
+  "artist": "Khesari Lal Yadav",
+  "duration": 237.84,
+  "file": "Khesari Lal Yadav - Nathuniya 2.mp3"
+ },
+ {
+  "title": "Palang Sagwan Ke - From \"Doli Saja Ke Rakhna\"",
+  "artist": "Khesari Lal Yadav",
+  "duration": 239.95,
+  "file": "Khesari Lal Yadav - Palang Sagwan Ke - From \"Doli Saja Ke Rakhna\".mp3"
+ },
+ {
+  "title": "Payal",
+  "artist": "Khesari Lal Yadav",
+  "duration": 197.69,
+  "file": "Khesari Lal Yadav - Payal.mp3"
+ },
+ {
+  "title": "Rangbaaz",
+  "artist": "Khesari Lal Yadav",
+  "duration": 223.44,
+  "file": "Khesari Lal Yadav - Rangbaaz.mp3"
+ },
+ {
+  "title": "Suit Lalka",
+  "artist": "Khesari Lal Yadav",
+  "duration": 206.04,
+  "file": "Khesari Lal Yadav - Suit Lalka.mp3"
+ },
+ {
+  "title": "Hamar Vala Have",
+  "artist": "Khushi Kakkar",
+  "duration": 178.73,
+  "file": "Khushi Kakkar - Hamar Vala Have.mp3"
+ },
+ {
+  "title": "Pal Pal Dil Ke Paas - From \"Blackmail\"",
+  "artist": "Kishore Kumar",
+  "duration": 314.74,
+  "file": "Kishore Kumar - Pal Pal Dil Ke Paas - From \"Blackmail\".mp3"
+ },
+ {
+  "title": "A Mai Re",
+  "artist": "Kuma Sagar",
+  "duration": 302.78,
+  "file": "Kuma Sagar - A Mai Re.mp3"
+ },
+ {
+  "title": "Chahare Sari - Daaya Taya (Bhagwan Sari)",
+  "artist": "Kuma Sagar",
+  "duration": 369.24,
+  "file": "Kuma Sagar - Chahare Sari - Daaya Taya (Bhagwan Sari).mp3"
+ },
+ {
+  "title": "Chameli Phoola",
+  "artist": "Kuma Sagar",
+  "duration": 297.84,
+  "file": "Kuma Sagar - Chameli Phoola.mp3"
+ },
+ {
+  "title": "Furfuri",
+  "artist": "Kuma Sagar",
+  "duration": 253.18,
+  "file": "Kuma Sagar - Furfuri.mp3"
+ },
+ {
+  "title": "Oh Champa - Tarani Janani",
+  "artist": "Kuma Sagar",
+  "duration": 252.22,
+  "file": "Kuma Sagar - Oh Champa - Tarani Janani.mp3"
+ },
+ {
+  "title": "Bhanchhan Kohi Jindagani",
+  "artist": "Kunti Moktan",
+  "duration": 337.08,
+  "file": "Kunti Moktan - Bhanchhan Kohi Jindagani.mp3"
+ },
+ {
+  "title": "Aakashaima Chil ho ki Besara",
+  "artist": "Laxmi",
+  "duration": 196.92,
+  "file": "Laxmi - Aakashaima Chil ho ki Besara.mp3"
+ },
+ {
+  "title": "Bagaichama Najau Timi",
+  "artist": "Laxmi",
+  "duration": 189.98,
+  "file": "Laxmi - Bagaichama Najau Timi.mp3"
+ },
+ {
+  "title": "Bandipur Jaula Sangai Basaula",
+  "artist": "Laxmi",
+  "duration": 226.32,
+  "file": "Laxmi - Bandipur Jaula Sangai Basaula.mp3"
+ },
+ {
+  "title": "Basa Sundari",
+  "artist": "Laxmi",
+  "duration": 333.74,
+  "file": "Laxmi - Basa Sundari.mp3"
+ },
+ {
+  "title": "Beni Ko Bazar",
+  "artist": "Laxmi",
+  "duration": 539.59,
+  "file": "Laxmi - Beni Ko Bazar.mp3"
+ },
+ {
+  "title": "Bhuli Gaye Samjhana Lai",
+  "artist": "Laxmi",
+  "duration": 180.17,
+  "file": "Laxmi - Bhuli Gaye Samjhana Lai.mp3"
+ },
+ {
+  "title": "Chari Udyo Badal Chunalai",
+  "artist": "Laxmi",
+  "duration": 270.6,
+  "file": "Laxmi - Chari Udyo Badal Chunalai.mp3"
+ },
+ {
+  "title": "Deurali Ko Barpipal Ma",
+  "artist": "Laxmi",
+  "duration": 131.38,
+  "file": "Laxmi - Deurali Ko Barpipal Ma.mp3"
+ },
+ {
+  "title": "Deuralima Bataas Chalyo",
+  "artist": "Laxmi",
+  "duration": 261.12,
+  "file": "Laxmi - Deuralima Bataas Chalyo.mp3"
+ },
+ {
+  "title": "Eh Kancha Malai Sunko Tara",
+  "artist": "Laxmi",
+  "duration": 251.4,
+  "file": "Laxmi - Eh Kancha Malai Sunko Tara.mp3"
+ },
+ {
+  "title": "Eh Kancha Thattai Ma",
+  "artist": "Laxmi",
+  "duration": 203.76,
+  "file": "Laxmi - Eh Kancha Thattai Ma.mp3"
+ },
+ {
+  "title": "Feri Bhet Nahola",
+  "artist": "Laxmi",
+  "duration": 77.14,
+  "file": "Laxmi - Feri Bhet Nahola.mp3"
+ },
+ {
+  "title": "Gajalu Ti Thula Thula Aankha",
+  "artist": "Laxmi",
+  "duration": 294.31,
+  "file": "Laxmi - Gajalu Ti Thula Thula Aankha.mp3"
+ },
+ {
+  "title": "Gothalo Jada",
+  "artist": "Laxmi",
+  "duration": 224.9,
+  "file": "Laxmi - Gothalo Jada.mp3"
+ },
+ {
+  "title": "Hajaraw Rahara",
+  "artist": "Laxmi",
+  "duration": 261.86,
+  "file": "Laxmi - Hajaraw Rahara.mp3"
+ },
+ {
+  "title": "Jhamke Guleli",
+  "artist": "Laxmi",
+  "duration": 322.63,
+  "file": "Laxmi - Jhamke Guleli.mp3"
+ },
+ {
+  "title": "Khotang Jilla Diktel Bajara",
+  "artist": "Laxmi",
+  "duration": 216.38,
+  "file": "Laxmi - Khotang Jilla Diktel Bajara.mp3"
+ },
+ {
+  "title": "Mohani Lagla Hai",
+  "artist": "Laxmi",
+  "duration": 361.68,
+  "file": "Laxmi - Mohani Lagla Hai.mp3"
+ },
+ {
+  "title": "Musu Musu Hasideu",
+  "artist": "Laxmi",
+  "duration": 249.86,
+  "file": "Laxmi - Musu Musu Hasideu.mp3"
+ },
+ {
+  "title": "Paan Ko Paat",
+  "artist": "Laxmi",
+  "duration": 158.76,
+  "file": "Laxmi - Paan Ko Paat.mp3"
+ },
+ {
+  "title": "Rato Rani",
+  "artist": "Laxmi",
+  "duration": 38.45,
+  "file": "Laxmi - Rato Rani.mp3"
+ },
+ {
+  "title": "Tansen Ghamailo",
+  "artist": "Laxmi",
+  "duration": 241.94,
+  "file": "Laxmi - Tansen Ghamailo.mp3"
+ },
+ {
+  "title": "Timro Nai Maya",
+  "artist": "Laxmi",
+  "duration": 520.32,
+  "file": "Laxmi - Timro Nai Maya.mp3"
+ },
+ {
+  "title": "Tungna Ko Dhunma",
+  "artist": "Laxmi",
+  "duration": 256.15,
+  "file": "Laxmi - Tungna Ko Dhunma.mp3"
+ },
+ {
+  "title": "Farki Aauna",
+  "artist": "Lisson Khadka",
+  "duration": 252.29,
+  "file": "Lisson Khadka - Farki Aauna.mp3"
+ },
+ {
+  "title": "Purnimako Chandra",
+  "artist": "Lokesh Gurung",
+  "duration": 270.94,
+  "file": "Lokesh Gurung - Purnimako Chandra.mp3"
+ },
+ {
+  "title": "10:00 PM",
+  "artist": "Lov X",
+  "duration": 34.42,
+  "file": "Lov X - 10:00 PM.mp3"
+ },
+ {
+  "title": "Aakha Nasalu",
+  "artist": "Lov X",
+  "duration": 90.48,
+  "file": "Lov X - Aakha Nasalu.mp3"
+ },
+ {
+  "title": "Aau Na - Reprise",
+  "artist": "Lov X",
+  "duration": 154.46,
+  "file": "Lov X - Aau Na - Reprise.mp3"
+ },
+ {
+  "title": "Aau Na",
+  "artist": "Lov X",
+  "duration": 105.24,
+  "file": "Lov X - Aau Na.mp3"
+ },
+ {
+  "title": "BAIMANI",
+  "artist": "Lov X",
+  "duration": 169.49,
+  "file": "Lov X - BAIMANI.mp3"
+ },
+ {
+  "title": "Badlirahaney Maya",
+  "artist": "Lov X",
+  "duration": 153.48,
+  "file": "Lov X - Badlirahaney Maya.mp3"
+ },
+ {
+  "title": "Behos",
+  "artist": "Lov X",
+  "duration": 192.02,
+  "file": "Lov X - Behos.mp3"
+ },
+ {
+  "title": "Bhayo Doom",
+  "artist": "Lov X",
+  "duration": 109.82,
+  "file": "Lov X - Bhayo Doom.mp3"
+ },
+ {
+  "title": "Bujhnai Gaaro",
+  "artist": "Lov X",
+  "duration": 178.34,
+  "file": "Lov X - Bujhnai Gaaro.mp3"
+ },
+ {
+  "title": "Chadera",
+  "artist": "Lov X",
+  "duration": 150.74,
+  "file": "Lov X - Chadera.mp3"
+ },
+ {
+  "title": "Chainau Ra Khas Timi",
+  "artist": "Lov X",
+  "duration": 189.1,
+  "file": "Lov X - Chainau Ra Khas Timi.mp3"
+ },
+ {
+  "title": "Dejavu",
+  "artist": "Lov X",
+  "duration": 225.96,
+  "file": "Lov X - Dejavu.mp3"
+ },
+ {
+  "title": "Duvida",
+  "artist": "Lov X",
+  "duration": 144.96,
+  "file": "Lov X - Duvida.mp3"
+ },
+ {
+  "title": "Fula Le Dhakaula Timilai",
+  "artist": "Lov X",
+  "duration": 160.08,
+  "file": "Lov X - Fula Le Dhakaula Timilai.mp3"
+ },
+ {
+  "title": "Fula",
+  "artist": "Lov X",
+  "duration": 142.1,
+  "file": "Lov X - Fula.mp3"
+ },
+ {
+  "title": "GALTI",
+  "artist": "Lov X",
+  "duration": 159.86,
+  "file": "Lov X - GALTI.mp3"
+ },
+ {
+  "title": "JHUT",
+  "artist": "Lov X",
+  "duration": 182.93,
+  "file": "Lov X - JHUT.mp3"
+ },
+ {
+  "title": "Jau Bhaney Kaha Jau",
+  "artist": "Lov X",
+  "duration": 159.22,
+  "file": "Lov X - Jau Bhaney Kaha Jau.mp3"
+ },
+ {
+  "title": "Jau Na",
+  "artist": "Lov X",
+  "duration": 159.22,
+  "file": "Lov X - Jau Na.mp3"
+ },
+ {
+  "title": "Jhariracha Pani",
+  "artist": "Lov X",
+  "duration": 110.23,
+  "file": "Lov X - Jhariracha Pani.mp3"
+ },
+ {
+  "title": "K Bhayo Kunni",
+  "artist": "Lov X",
+  "duration": 163.82,
+  "file": "Lov X - K Bhayo Kunni.mp3"
+ },
+ {
+  "title": "Lafango",
+  "artist": "Lov X",
+  "duration": 154.03,
+  "file": "Lov X - Lafango.mp3"
+ },
+ {
+  "title": "Mana Ko Ekanta",
+  "artist": "Lov X",
+  "duration": 179.4,
+  "file": "Lov X - Mana Ko Ekanta.mp3"
+ },
+ {
+  "title": "Maya Ko Sairana",
+  "artist": "Lov X",
+  "duration": 140.02,
+  "file": "Lov X - Maya Ko Sairana.mp3"
+ },
+ {
+  "title": "Maya Psyco",
+  "artist": "Lov X",
+  "duration": 156.26,
+  "file": "Lov X - Maya Psyco.mp3"
+ },
+ {
+  "title": "Nani",
+  "artist": "Lov X",
+  "duration": 172.85,
+  "file": "Lov X - Nani.mp3"
+ },
+ {
+  "title": "Radha Rukmini",
+  "artist": "Lov X",
+  "duration": 189.94,
+  "file": "Lov X - Radha Rukmini.mp3"
+ },
+ {
+  "title": "Rani",
+  "artist": "Lov X",
+  "duration": 165.74,
+  "file": "Lov X - Rani.mp3"
+ },
+ {
+  "title": "Sabai Thacha",
+  "artist": "Lov X",
+  "duration": 152.83,
+  "file": "Lov X - Sabai Thacha.mp3"
+ },
+ {
+  "title": "Sakdina Bhulna",
+  "artist": "Lov X",
+  "duration": 145.34,
+  "file": "Lov X - Sakdina Bhulna.mp3"
+ },
+ {
+  "title": "Sapana",
+  "artist": "Lov X",
+  "duration": 159.89,
+  "file": "Lov X - Sapana.mp3"
+ },
+ {
+  "title": "Satarangi",
+  "artist": "Lov X",
+  "duration": 153.29,
+  "file": "Lov X - Satarangi.mp3"
+ },
+ {
+  "title": "Tanirahey Sutta",
+  "artist": "Lov X",
+  "duration": 109.03,
+  "file": "Lov X - Tanirahey Sutta.mp3"
+ },
+ {
+  "title": "ThakiSakyo Mastiska",
+  "artist": "Lov X",
+  "duration": 119.76,
+  "file": "Lov X - ThakiSakyo Mastiska.mp3"
+ },
+ {
+  "title": "Timilai K Bhanu",
+  "artist": "Lov X",
+  "duration": 127.87,
+  "file": "Lov X - Timilai K Bhanu.mp3"
+ },
+ {
+  "title": "Timilai Samjhera",
+  "artist": "Lov X",
+  "duration": 122.14,
+  "file": "Lov X - Timilai Samjhera.mp3"
+ },
+ {
+  "title": "Udi Jau",
+  "artist": "Lov X",
+  "duration": 182.38,
+  "file": "Lov X - Udi Jau.mp3"
+ },
+ {
+  "title": "Yatra Kunai Thau",
+  "artist": "Lov X",
+  "duration": 159.0,
+  "file": "Lov X - Yatra Kunai Thau.mp3"
+ },
+ {
+  "title": "Andaaz e Karam",
+  "artist": "Madhur Sharma",
+  "duration": 440.09,
+  "file": "Madhur Sharma - Andaaz e Karam.mp3"
+ },
+ {
+  "title": "Maya Birani",
+  "artist": "Mahesh Kafle",
+  "duration": 365.33,
+  "file": "Mahesh Kafle - Maya Birani.mp3"
+ },
+ {
+  "title": "Taato Goli",
+  "artist": "Mahesh Kafle",
+  "duration": 377.35,
+  "file": "Mahesh Kafle - Taato Goli.mp3"
+ },
+ {
+  "title": "Sadhai Sadhai",
+  "artist": "Mantra",
+  "duration": 398.76,
+  "file": "Mantra - Sadhai Sadhai.mp3"
+ },
+ {
+  "title": "Ekantama",
+  "artist": "Mantra Band",
+  "duration": 351.55,
+  "file": "Mantra Band - Ekantama.mp3"
+ },
+ {
+  "title": "Sadhai Sadhai",
+  "artist": "Mantra Band",
+  "duration": 398.76,
+  "file": "Mantra Band - Sadhai Sadhai.mp3"
+ },
+ {
+  "title": "Hami Sangai Ta Chau Ni",
+  "artist": "Mc Flo",
+  "duration": 255.89,
+  "file": "Mc Flo - Hami Sangai Ta Chau Ni.mp3"
+ },
+ {
+  "title": "Ek Kaan Dui Kaan Maidan",
+  "artist": "Melina Rai",
+  "duration": 369.24,
+  "file": "Melina Rai - Ek Kaan Dui Kaan Maidan.mp3"
+ },
+ {
+  "title": "Nakhra",
+  "artist": "Mintuaa",
+  "duration": 209.04,
+  "file": "Mintuaa - Nakhra.mp3"
+ },
+ {
+  "title": "Jaan Ban Gaye - From \"Khuda Haafiz\"",
+  "artist": "Mithoon",
+  "duration": 223.7,
+  "file": "Mithoon - Jaan Ban Gaye - From \"Khuda Haafiz\".mp3"
+ },
+ {
+  "title": "Tera Mera Rishta - New Version (From \"Awarapan 2\")",
+  "artist": "Mithoon",
+  "duration": 192.67,
+  "file": "Mithoon - Tera Mera Rishta - New Version (From \"Awarapan 2\").mp3"
+ },
+ {
+  "title": "Ajambari",
+  "artist": "Monkey Temple Nepal",
+  "duration": 255.05,
+  "file": "Monkey Temple Nepal - Ajambari.mp3"
+ },
+ {
+  "title": "Samaya",
+  "artist": "Monkey Temple Nepal",
+  "duration": 333.91,
+  "file": "Monkey Temple Nepal - Samaya.mp3"
+ },
+ {
+  "title": "Sangai Bachauna",
+  "artist": "Monkey Temple Nepal",
+  "duration": 304.44,
+  "file": "Monkey Temple Nepal - Sangai Bachauna.mp3"
+ },
+ {
+  "title": "Timro Lagi",
+  "artist": "Monkey Temple Nepal",
+  "duration": 259.68,
+  "file": "Monkey Temple Nepal - Timro Lagi.mp3"
+ },
+ {
+  "title": "Maya Ko Sambandha",
+  "artist": "Mr.Hyozu",
+  "duration": 337.75,
+  "file": "Mr.Hyozu - Maya Ko Sambandha.mp3"
+ },
+ {
+  "title": "Maski Maski",
+  "artist": "Mt.8848",
+  "duration": 260.69,
+  "file": "Mt.8848 - Maski Maski.mp3"
+ },
+ {
+  "title": "Raat Bityo",
+  "artist": "Nabin K Bhattarai",
+  "duration": 158.88,
+  "file": "Nabin K Bhattarai - Raat Bityo.mp3"
+ },
+ {
+  "title": "Antim Maya",
+  "artist": "Naren Limbu",
+  "duration": 271.78,
+  "file": "Naren Limbu - Antim Maya.mp3"
+ },
+ {
+  "title": "Suna",
+  "artist": "Naren Limbu",
+  "duration": 216.77,
+  "file": "Naren Limbu - Suna.mp3"
+ },
+ {
+  "title": "Vanna Aaudaina",
+  "artist": "Naren Limbu",
+  "duration": 216.07,
+  "file": "Naren Limbu - Vanna Aaudaina.mp3"
+ },
+ {
+  "title": "Delhi NCR",
+  "artist": "Neelkamal Singh",
+  "duration": 187.92,
+  "file": "Neelkamal Singh - Delhi NCR.mp3"
+ },
+ {
+  "title": "Dhara Kamar Raja Ji",
+  "artist": "Neelkamal Singh",
+  "duration": 227.78,
+  "file": "Neelkamal Singh - Dhara Kamar Raja Ji.mp3"
+ },
+ {
+  "title": "Film Ke Heroine",
+  "artist": "Neelkamal Singh",
+  "duration": 234.24,
+  "file": "Neelkamal Singh - Film Ke Heroine.mp3"
+ },
+ {
+  "title": "Gajab Chehra Sajal Baate",
+  "artist": "Neelkamal Singh",
+  "duration": 244.3,
+  "file": "Neelkamal Singh - Gajab Chehra Sajal Baate.mp3"
+ },
+ {
+  "title": "Jiyara Ke Jari Raha",
+  "artist": "Neelkamal Singh",
+  "duration": 203.11,
+  "file": "Neelkamal Singh - Jiyara Ke Jari Raha.mp3"
+ },
+ {
+  "title": "Kamar Kare Lach Lach Lach",
+  "artist": "Neelkamal Singh",
+  "duration": 255.6,
+  "file": "Neelkamal Singh - Kamar Kare Lach Lach Lach.mp3"
+ },
+ {
+  "title": "Khul Ja Sim Sim",
+  "artist": "Neelkamal Singh",
+  "duration": 181.85,
+  "file": "Neelkamal Singh - Khul Ja Sim Sim.mp3"
+ },
+ {
+  "title": "Laike Me Dhaike",
+  "artist": "Neelkamal Singh",
+  "duration": 264.62,
+  "file": "Neelkamal Singh - Laike Me Dhaike.mp3"
+ },
+ {
+  "title": "Licensee",
+  "artist": "Neelkamal Singh",
+  "duration": 232.73,
+  "file": "Neelkamal Singh - Licensee.mp3"
+ },
+ {
+  "title": "Maroon Color Sadiya - From \"Fasal\"",
+  "artist": "Neelkamal Singh",
+  "duration": 168.0,
+  "file": "Neelkamal Singh - Maroon Color Sadiya - From \"Fasal\".mp3"
+ },
+ {
+  "title": "Sadiya Sarkawa Raja Ji",
+  "artist": "Neelkamal Singh",
+  "duration": 181.8,
+  "file": "Neelkamal Singh - Sadiya Sarkawa Raja Ji.mp3"
+ },
+ {
+  "title": "Flirty Maya",
+  "artist": "Neetesh Jung Kunwar",
+  "duration": 314.16,
+  "file": "Neetesh Jung Kunwar - Flirty Maya.mp3"
+ },
+ {
+  "title": "Hamro Nepalma",
+  "artist": "Neetesh Jung Kunwar",
+  "duration": 286.56,
+  "file": "Neetesh Jung Kunwar - Hamro Nepalma.mp3"
+ },
+ {
+  "title": "Hearty Maya",
+  "artist": "Neetesh Jung Kunwar",
+  "duration": 260.02,
+  "file": "Neetesh Jung Kunwar - Hearty Maya.mp3"
+ },
+ {
+  "title": "Hitaiko Maya",
+  "artist": "Neetesh Jung Kunwar",
+  "duration": 253.97,
+  "file": "Neetesh Jung Kunwar - Hitaiko Maya.mp3"
+ },
+ {
+  "title": "Kholai Khola",
+  "artist": "Neetesh Jung Kunwar",
+  "duration": 305.02,
+  "file": "Neetesh Jung Kunwar - Kholai Khola.mp3"
+ },
+ {
+  "title": "Pidit - Love Story Part 2",
+  "artist": "Neetesh Jung Kunwar",
+  "duration": 180.5,
+  "file": "Neetesh Jung Kunwar - Pidit - Love Story Part 2.mp3"
+ },
+ {
+  "title": "Aaija Nidari",
+  "artist": "Nepathya",
+  "duration": 299.33,
+  "file": "Nepathya - Aaija Nidari.mp3"
+ },
+ {
+  "title": "Aaina Jhyal",
+  "artist": "Nepathya",
+  "duration": 262.06,
+  "file": "Nepathya - Aaina Jhyal.mp3"
+ },
+ {
+  "title": "Aama",
+  "artist": "Nepathya",
+  "duration": 329.9,
+  "file": "Nepathya - Aama.mp3"
+ },
+ {
+  "title": "Aglene Sur",
+  "artist": "Nepathya",
+  "duration": 265.63,
+  "file": "Nepathya - Aglene Sur.mp3"
+ },
+ {
+  "title": "Bhatbhate",
+  "artist": "Nepathya",
+  "duration": 438.14,
+  "file": "Nepathya - Bhatbhate.mp3"
+ },
+ {
+  "title": "Bhedako Oon Jasto",
+  "artist": "Nepathya",
+  "duration": 254.45,
+  "file": "Nepathya - Bhedako Oon Jasto.mp3"
+ },
+ {
+  "title": "Bidai",
+  "artist": "Nepathya",
+  "duration": 221.71,
+  "file": "Nepathya - Bidai.mp3"
+ },
+ {
+  "title": "Chhoto Geet",
+  "artist": "Nepathya",
+  "duration": 111.7,
+  "file": "Nepathya - Chhoto Geet.mp3"
+ },
+ {
+  "title": "Gaun Gaun Bata Utha",
+  "artist": "Nepathya",
+  "duration": 284.88,
+  "file": "Nepathya - Gaun Gaun Bata Utha.mp3"
+ },
+ {
+  "title": "Ghar Ko Kura",
+  "artist": "Nepathya",
+  "duration": 391.51,
+  "file": "Nepathya - Ghar Ko Kura.mp3"
+ },
+ {
+  "title": "Ghatana",
+  "artist": "Nepathya",
+  "duration": 1471.44,
+  "file": "Nepathya - Ghatana.mp3"
+ },
+ {
+  "title": "Hami Nepali",
+  "artist": "Nepathya",
+  "duration": 258.02,
+  "file": "Nepathya - Hami Nepali.mp3"
+ },
+ {
+  "title": "Himal Chuchure - Remastered",
+  "artist": "Nepathya",
+  "duration": 254.09,
+  "file": "Nepathya - Himal Chuchure - Remastered.mp3"
+ },
+ {
+  "title": "Ho Ho Baba Ho Ho",
+  "artist": "Nepathya",
+  "duration": 316.78,
+  "file": "Nepathya - Ho Ho Baba Ho Ho.mp3"
+ },
+ {
+  "title": "Jogale Huncha Bhet",
+  "artist": "Nepathya",
+  "duration": 218.93,
+  "file": "Nepathya - Jogale Huncha Bhet.mp3"
+ },
+ {
+  "title": "Juna Jhai",
+  "artist": "Nepathya",
+  "duration": 282.7,
+  "file": "Nepathya - Juna Jhai.mp3"
+ },
+ {
+  "title": "Juna Jhain",
+  "artist": "Nepathya",
+  "duration": 282.7,
+  "file": "Nepathya - Juna Jhain.mp3"
+ },
+ {
+  "title": "Karnalika Chhaila",
+  "artist": "Nepathya",
+  "duration": 377.47,
+  "file": "Nepathya - Karnalika Chhaila.mp3"
+ },
+ {
+  "title": "Kasaile Sodhe",
+  "artist": "Nepathya",
+  "duration": 313.66,
+  "file": "Nepathya - Kasaile Sodhe.mp3"
+ },
+ {
+  "title": "Kata Lagya",
+  "artist": "Nepathya",
+  "duration": 267.02,
+  "file": "Nepathya - Kata Lagya.mp3"
+ },
+ {
+  "title": "Koshi Ko Pani",
+  "artist": "Nepathya",
+  "duration": 432.53,
+  "file": "Nepathya - Koshi Ko Pani.mp3"
+ },
+ {
+  "title": "Kuroop Anuhar",
+  "artist": "Nepathya",
+  "duration": 387.86,
+  "file": "Nepathya - Kuroop Anuhar.mp3"
+ },
+ {
+  "title": "Lampate Surati - Live Nepal Tour 2018",
+  "artist": "Nepathya",
+  "duration": 391.44,
+  "file": "Nepathya - Lampate Surati - Live Nepal Tour 2018.mp3"
+ },
+ {
+  "title": "Maryo Piratile",
+  "artist": "Nepathya",
+  "duration": 387.91,
+  "file": "Nepathya - Maryo Piratile.mp3"
+ },
+ {
+  "title": "Mero Desh",
+  "artist": "Nepathya",
+  "duration": 314.86,
+  "file": "Nepathya - Mero Desh.mp3"
+ },
+ {
+  "title": "Mero Hajur",
+  "artist": "Nepathya",
+  "duration": 281.78,
+  "file": "Nepathya - Mero Hajur.mp3"
+ },
+ {
+  "title": "Naina Taala",
+  "artist": "Nepathya",
+  "duration": 282.7,
+  "file": "Nepathya - Naina Taala.mp3"
+ },
+ {
+  "title": "Nasai Chyaba",
+  "artist": "Nepathya",
+  "duration": 305.81,
+  "file": "Nepathya - Nasai Chyaba.mp3"
+ },
+ {
+  "title": "Pachaasai Barshama",
+  "artist": "Nepathya",
+  "duration": 320.93,
+  "file": "Nepathya - Pachaasai Barshama.mp3"
+ },
+ {
+  "title": "Palla Ghar Ka",
+  "artist": "Nepathya",
+  "duration": 164.86,
+  "file": "Nepathya - Palla Ghar Ka.mp3"
+ },
+ {
+  "title": "Rama Rama",
+  "artist": "Nepathya",
+  "duration": 260.16,
+  "file": "Nepathya - Rama Rama.mp3"
+ },
+ {
+  "title": "Rangeen Chara",
+  "artist": "Nepathya",
+  "duration": 286.97,
+  "file": "Nepathya - Rangeen Chara.mp3"
+ },
+ {
+  "title": "Rangin Chara",
+  "artist": "Nepathya",
+  "duration": 286.97,
+  "file": "Nepathya - Rangin Chara.mp3"
+ },
+ {
+  "title": "Rato Ra Chandra Surya",
+  "artist": "Nepathya",
+  "duration": 226.27,
+  "file": "Nepathya - Rato Ra Chandra Surya.mp3"
+ },
+ {
+  "title": "Sa Karnali",
+  "artist": "Nepathya",
+  "duration": 225.77,
+  "file": "Nepathya - Sa Karnali.mp3"
+ },
+ {
+  "title": "Sainli Morilai",
+  "artist": "Nepathya",
+  "duration": 285.72,
+  "file": "Nepathya - Sainli Morilai.mp3"
+ },
+ {
+  "title": "Salaijyo",
+  "artist": "Nepathya",
+  "duration": 278.78,
+  "file": "Nepathya - Salaijyo.mp3"
+ },
+ {
+  "title": "Samjhi Rakha",
+  "artist": "Nepathya",
+  "duration": 367.03,
+  "file": "Nepathya - Samjhi Rakha.mp3"
+ },
+ {
+  "title": "Samsajaima",
+  "artist": "Nepathya",
+  "duration": 233.47,
+  "file": "Nepathya - Samsajaima.mp3"
+ },
+ {
+  "title": "Sano Kura",
+  "artist": "Nepathya",
+  "duration": 296.14,
+  "file": "Nepathya - Sano Kura.mp3"
+ },
+ {
+  "title": "Simanama",
+  "artist": "Nepathya",
+  "duration": 253.25,
+  "file": "Nepathya - Simanama.mp3"
+ },
+ {
+  "title": "Siran Ma Photo Cha",
+  "artist": "Nepathya",
+  "duration": 231.48,
+  "file": "Nepathya - Siran Ma Photo Cha.mp3"
+ },
+ {
+  "title": "Sirfula Siraima",
+  "artist": "Nepathya",
+  "duration": 316.94,
+  "file": "Nepathya - Sirfula Siraima.mp3"
+ },
+ {
+  "title": "Sirma Ribbon",
+  "artist": "Nepathya",
+  "duration": 360.65,
+  "file": "Nepathya - Sirma Ribbon.mp3"
+ },
+ {
+  "title": "Sundar Shanta Nepal",
+  "artist": "Nepathya",
+  "duration": 303.43,
+  "file": "Nepathya - Sundar Shanta Nepal.mp3"
+ },
+ {
+  "title": "Taal Ko Pani",
+  "artist": "Nepathya",
+  "duration": 214.94,
+  "file": "Nepathya - Taal Ko Pani.mp3"
+ },
+ {
+  "title": "Ukali Orali",
+  "artist": "Nepathya",
+  "duration": 238.15,
+  "file": "Nepathya - Ukali Orali.mp3"
+ },
+ {
+  "title": "Yani Maya",
+  "artist": "Nepathya",
+  "duration": 319.85,
+  "file": "Nepathya - Yani Maya.mp3"
+ },
+ {
+  "title": "Yesto Thaun Ma",
+  "artist": "Nepathya",
+  "duration": 236.26,
+  "file": "Nepathya - Yesto Thaun Ma.mp3"
+ },
+ {
+  "title": "Indreni",
+  "artist": "Nickofficial",
+  "duration": 214.37,
+  "file": "Nickofficial - Indreni.mp3"
+ },
+ {
+  "title": "UP Wali Laiki",
+  "artist": "Nishant Mukta",
+  "duration": 154.56,
+  "file": "Nishant Mukta - UP Wali Laiki.mp3"
+ },
+ {
+  "title": "Aarzu",
+  "artist": "Noor",
+  "duration": 226.42,
+  "file": "Noor - Aarzu.mp3"
+ },
+ {
+  "title": "Aparichit Bhawana",
+  "artist": "Oasis Thapa",
+  "duration": 215.26,
+  "file": "Oasis Thapa - Aparichit Bhawana.mp3"
+ },
+ {
+  "title": "Bhikhaari",
+  "artist": "Oasis Thapa",
+  "duration": 212.93,
+  "file": "Oasis Thapa - Bhikhaari.mp3"
+ },
+ {
+  "title": "Fakaula Timilai",
+  "artist": "Oasis Thapa",
+  "duration": 155.95,
+  "file": "Oasis Thapa - Fakaula Timilai.mp3"
+ },
+ {
+  "title": "Jani Na Jani",
+  "artist": "Oasis Thapa",
+  "duration": 243.1,
+  "file": "Oasis Thapa - Jani Na Jani.mp3"
+ },
+ {
+  "title": "Juni Vari Lai",
+  "artist": "Oasis Thapa",
+  "duration": 233.3,
+  "file": "Oasis Thapa - Juni Vari Lai.mp3"
+ },
+ {
+  "title": "Angalney Chu",
+  "artist": "Oshin Karki",
+  "duration": 175.73,
+  "file": "Oshin Karki - Angalney Chu.mp3"
+ },
+ {
+  "title": "Gauthali",
+  "artist": "Pahenlo Batti Muni",
+  "duration": 377.47,
+  "file": "Pahenlo Batti Muni - Gauthali.mp3"
+ },
+ {
+  "title": "Hero Sang Heroin",
+  "artist": "Pankaj Matalbi Yadav",
+  "duration": 254.26,
+  "file": "Pankaj Matalbi Yadav - Hero Sang Heroin.mp3"
+ },
+ {
+  "title": "Dooron Dooron",
+  "artist": "Paresh Pahuja",
+  "duration": 245.95,
+  "file": "Paresh Pahuja - Dooron Dooron.mp3"
+ },
+ {
+  "title": "Timi Ra Ma",
+  "artist": "Pariwartan",
+  "duration": 414.31,
+  "file": "Pariwartan - Timi Ra Ma.mp3"
+ },
+ {
+  "title": "Aaho Raja",
+  "artist": "Pawan Singh",
+  "duration": 179.69,
+  "file": "Pawan Singh - Aaho Raja.mp3"
+ },
+ {
+  "title": "Aara Ke Babuaan",
+  "artist": "Pawan Singh",
+  "duration": 197.98,
+  "file": "Pawan Singh - Aara Ke Babuaan.mp3"
+ },
+ {
+  "title": "Bani Laika",
+  "artist": "Pawan Singh",
+  "duration": 184.87,
+  "file": "Pawan Singh - Bani Laika.mp3"
+ },
+ {
+  "title": "Bedroom Me Raja",
+  "artist": "Pawan Singh",
+  "duration": 209.81,
+  "file": "Pawan Singh - Bedroom Me Raja.mp3"
+ },
+ {
+  "title": "Bihari Ke Dum",
+  "artist": "Pawan Singh",
+  "duration": 199.32,
+  "file": "Pawan Singh - Bihari Ke Dum.mp3"
+ },
+ {
+  "title": "Devra Nihare",
+  "artist": "Pawan Singh",
+  "duration": 160.97,
+  "file": "Pawan Singh - Devra Nihare.mp3"
+ },
+ {
+  "title": "Dhamaka",
+  "artist": "Pawan Singh",
+  "duration": 213.79,
+  "file": "Pawan Singh - Dhamaka.mp3"
+ },
+ {
+  "title": "Ek Pis Maal",
+  "artist": "Pawan Singh",
+  "duration": 207.91,
+  "file": "Pawan Singh - Ek Pis Maal.mp3"
+ },
+ {
+  "title": "Karab Na Gulami",
+  "artist": "Pawan Singh",
+  "duration": 166.99,
+  "file": "Pawan Singh - Karab Na Gulami.mp3"
+ },
+ {
+  "title": "Lahanga Se Mahanga",
+  "artist": "Pawan Singh",
+  "duration": 193.58,
+  "file": "Pawan Singh - Lahanga Se Mahanga.mp3"
+ },
+ {
+  "title": "Odhaniya Ae Gori",
+  "artist": "Pawan Singh",
+  "duration": 196.99,
+  "file": "Pawan Singh - Odhaniya Ae Gori.mp3"
+ },
+ {
+  "title": "Pape Padi",
+  "artist": "Pawan Singh",
+  "duration": 175.32,
+  "file": "Pawan Singh - Pape Padi.mp3"
+ },
+ {
+  "title": "Raja Ji",
+  "artist": "Pawan Singh",
+  "duration": 190.61,
+  "file": "Pawan Singh - Raja Ji.mp3"
+ },
+ {
+  "title": "Raja Rangbaaz",
+  "artist": "Pawan Singh",
+  "duration": 219.5,
+  "file": "Pawan Singh - Raja Rangbaaz.mp3"
+ },
+ {
+  "title": "Rajaji Ke Dilwa",
+  "artist": "Pawan Singh",
+  "duration": 190.61,
+  "file": "Pawan Singh - Rajaji Ke Dilwa.mp3"
+ },
+ {
+  "title": "Sadiya Ae Jaan",
+  "artist": "Pawan Singh",
+  "duration": 218.57,
+  "file": "Pawan Singh - Sadiya Ae Jaan.mp3"
+ },
+ {
+  "title": "Sadiya",
+  "artist": "Pawan Singh",
+  "duration": 184.34,
+  "file": "Pawan Singh - Sadiya.mp3"
+ },
+ {
+  "title": "Saiya Sewa Kare",
+  "artist": "Pawan Singh",
+  "duration": 180.96,
+  "file": "Pawan Singh - Saiya Sewa Kare.mp3"
+ },
+ {
+  "title": "Samiyana",
+  "artist": "Pawan Singh",
+  "duration": 183.65,
+  "file": "Pawan Singh - Samiyana.mp3"
+ },
+ {
+  "title": "Shahariya",
+  "artist": "Pawan Singh",
+  "duration": 217.18,
+  "file": "Pawan Singh - Shahariya.mp3"
+ },
+ {
+  "title": "Sorry Sorry - From \"Bhojpuriya Raja\"",
+  "artist": "Pawan Singh",
+  "duration": 134.18,
+  "file": "Pawan Singh - Sorry Sorry - From \"Bhojpuriya Raja\".mp3"
+ },
+ {
+  "title": "Touch Buddy (From \"Dacoit (Hindi)\")",
+  "artist": "Pawan Singh",
+  "duration": 201.55,
+  "file": "Pawan Singh - Touch Buddy (From \"Dacoit (Hindi)\").mp3"
+ },
+ {
+  "title": "Aau Timi",
+  "artist": "Prabesh Kumar Shrestha",
+  "duration": 240.02,
+  "file": "Prabesh Kumar Shrestha - Aau Timi.mp3"
+ },
+ {
+  "title": "Adhuro",
+  "artist": "Prabesh Kumar Shrestha",
+  "duration": 204.72,
+  "file": "Prabesh Kumar Shrestha - Adhuro.mp3"
+ },
+ {
+  "title": "Darauchha Mann",
+  "artist": "Prabesh Kumar Shrestha",
+  "duration": 256.42,
+  "file": "Prabesh Kumar Shrestha - Darauchha Mann.mp3"
+ },
+ {
+  "title": "Yaad",
+  "artist": "Prabesh Kumar Shrestha",
+  "duration": 115.37,
+  "file": "Prabesh Kumar Shrestha - Yaad.mp3"
+ },
+ {
+  "title": "Tere Naal",
+  "artist": "Pragati Nagpal",
+  "duration": 144.41,
+  "file": "Pragati Nagpal - Tere Naal.mp3"
+ },
+ {
+  "title": "Yo Sahar",
+  "artist": "Prajina",
+  "duration": 170.93,
+  "file": "Prajina - Yo Sahar.mp3"
+ },
+ {
+  "title": "Galbandi",
+  "artist": "Prakash Saput",
+  "duration": 934.13,
+  "file": "Prakash Saput - Galbandi.mp3"
+ },
+ {
+  "title": "Lagi Lagi",
+  "artist": "Pramod Kharel",
+  "duration": 194.04,
+  "file": "Pramod Kharel - Lagi Lagi.mp3"
+ },
+ {
+  "title": "Yo Kura Gopya",
+  "artist": "Pramod Kharel",
+  "duration": 319.25,
+  "file": "Pramod Kharel - Yo Kura Gopya.mp3"
+ },
+ {
+  "title": "Pagle Bana Delu",
+  "artist": "Pramod Premi",
+  "duration": 215.76,
+  "file": "Pramod Premi - Pagle Bana Delu.mp3"
+ },
+ {
+  "title": "Tohre Mein Rani Hamar Praan Ba",
+  "artist": "Pramod Premi",
+  "duration": 195.48,
+  "file": "Pramod Premi - Tohre Mein Rani Hamar Praan Ba.mp3"
+ },
+ {
+  "title": "Aadhi Raat Me",
+  "artist": "Pramod Premi Yadav",
+  "duration": 203.57,
+  "file": "Pramod Premi Yadav - Aadhi Raat Me.mp3"
+ },
+ {
+  "title": "Brand",
+  "artist": "Pramod Premi Yadav",
+  "duration": 216.1,
+  "file": "Pramod Premi Yadav - Brand.mp3"
+ },
+ {
+  "title": "Dil Lagaib Devarwa Se",
+  "artist": "Pramod Premi Yadav",
+  "duration": 217.85,
+  "file": "Pramod Premi Yadav - Dil Lagaib Devarwa Se.mp3"
+ },
+ {
+  "title": "Naihar Ke Darjiya",
+  "artist": "Pramod Premi Yadav",
+  "duration": 246.17,
+  "file": "Pramod Premi Yadav - Naihar Ke Darjiya.mp3"
+ },
+ {
+  "title": "Rangdari Ka Hola",
+  "artist": "Pramod Premi Yadav",
+  "duration": 166.42,
+  "file": "Pramod Premi Yadav - Rangdari Ka Hola.mp3"
+ },
+ {
+  "title": "ANTARIKSHYA KO SAWAARI",
+  "artist": "Prashant ezekiel rai",
+  "duration": 244.58,
+  "file": "Prashant ezekiel rai - ANTARIKSHYA KO SAWAARI.mp3"
+ },
+ {
+  "title": "Huri chalyo",
+  "artist": "Prashant ezekiel rai",
+  "duration": 202.82,
+  "file": "Prashant ezekiel rai - Huri chalyo.mp3"
+ },
+ {
+  "title": "Taado",
+  "artist": "Prashant ezekiel rai",
+  "duration": 234.48,
+  "file": "Prashant ezekiel rai - Taado.mp3"
+ },
+ {
+  "title": "Kalank - Title Track",
+  "artist": "Pritam",
+  "duration": 313.32,
+  "file": "Pritam - Kalank - Title Track.mp3"
+ },
+ {
+  "title": "Teri Ore",
+  "artist": "Pritam",
+  "duration": 337.2,
+  "file": "Pritam - Teri Ore.mp3"
+ },
+ {
+  "title": "Piya Ji Ke Muski - From \"Doli Saja Ke Rakhna\"",
+  "artist": "Priyanka Singh",
+  "duration": 262.92,
+  "file": "Priyanka Singh - Piya Ji Ke Muski - From \"Doli Saja Ke Rakhna\".mp3"
+ },
+ {
+  "title": "BIRAM",
+  "artist": "Purna Rai",
+  "duration": 342.79,
+  "file": "Purna Rai - BIRAM.mp3"
+ },
+ {
+  "title": "Dhurwa Tara",
+  "artist": "Purna Rai",
+  "duration": 388.92,
+  "file": "Purna Rai - Dhurwa Tara.mp3"
+ },
+ {
+  "title": "Kalo-Seto",
+  "artist": "Purna Rai",
+  "duration": 273.14,
+  "file": "Purna Rai - Kalo-Seto.mp3"
+ },
+ {
+  "title": "Manaka kura",
+  "artist": "Purna Rai",
+  "duration": 172.06,
+  "file": "Purna Rai - Manaka kura.mp3"
+ },
+ {
+  "title": "Mann cha?",
+  "artist": "Purna Rai",
+  "duration": 180.17,
+  "file": "Purna Rai - Mann cha?.mp3"
+ },
+ {
+  "title": "Sparsha Sangeet (Raw)",
+  "artist": "Purna Rai",
+  "duration": 245.28,
+  "file": "Purna Rai - Sparsha Sangeet (Raw).mp3"
+ },
+ {
+  "title": "Sparsha Sangeet",
+  "artist": "Purna Rai",
+  "duration": 463.18,
+  "file": "Purna Rai - Sparsha Sangeet.mp3"
+ },
+ {
+  "title": "Heroine",
+  "artist": "R Jay Kang",
+  "duration": 217.97,
+  "file": "R Jay Kang - Heroine.mp3"
+ },
+ {
+  "title": "Aagya - Official",
+  "artist": "Rachana Dahal",
+  "duration": 315.24,
+  "file": "Rachana Dahal - Aagya - Official.mp3"
+ },
+ {
+  "title": "Zaroori Tha",
+  "artist": "Rahat Fateh Ali Khan",
+  "duration": 316.32,
+  "file": "Rahat Fateh Ali Khan - Zaroori Tha.mp3"
+ },
+ {
+  "title": "Gojima Daam Chhaina",
+  "artist": "Rajanraj Siwakoti",
+  "duration": 286.01,
+  "file": "Rajanraj Siwakoti - Gojima Daam Chhaina.mp3"
+ },
+ {
+  "title": "Rangdaro Ke Bhatar",
+  "artist": "Rakesh Mishra",
+  "duration": 209.69,
+  "file": "Rakesh Mishra - Rangdaro Ke Bhatar.mp3"
+ },
+ {
+  "title": "Ye Raja Jai Na Bahriya",
+  "artist": "Rakesh Mishra",
+  "duration": 348.86,
+  "file": "Rakesh Mishra - Ye Raja Jai Na Bahriya.mp3"
+ },
+ {
+  "title": "Driver Ma Mailo",
+  "artist": "Ram Chandra Kafle",
+  "duration": 262.22,
+  "file": "Ram Chandra Kafle - Driver Ma Mailo.mp3"
+ },
+ {
+  "title": "Himchulima Gham Lagyo",
+  "artist": "Ram Chandra Kafle",
+  "duration": 347.42,
+  "file": "Ram Chandra Kafle - Himchulima Gham Lagyo.mp3"
+ },
+ {
+  "title": "Jharnako Chiso Pani",
+  "artist": "Ram Chandra Kafle",
+  "duration": 368.28,
+  "file": "Ram Chandra Kafle - Jharnako Chiso Pani.mp3"
+ },
+ {
+  "title": "Lathi Charge Nagara Mero Mayama",
+  "artist": "Ram Chandra Kafle",
+  "duration": 381.05,
+  "file": "Ram Chandra Kafle - Lathi Charge Nagara Mero Mayama.mp3"
+ },
+ {
+  "title": "Ohi Re Jagahiya",
+  "artist": "Ram Swaroop Faizabadi",
+  "duration": 243.58,
+  "file": "Ram Swaroop Faizabadi - Ohi Re Jagahiya.mp3"
+ },
+ {
+  "title": "Ringkibung Ko rago lai",
+  "artist": "Ramesh Prasain",
+  "duration": 651.62,
+  "file": "Ramesh Prasain - Ringkibung Ko rago lai.mp3"
+ },
+ {
+  "title": "Choli Ke Chij Ge Rani",
+  "artist": "Raushan Rohi",
+  "duration": 202.9,
+  "file": "Raushan Rohi - Choli Ke Chij Ge Rani.mp3"
+ },
+ {
+  "title": "Nach Nagin Jaisan",
+  "artist": "Raushan Rohi",
+  "duration": 164.95,
+  "file": "Raushan Rohi - Nach Nagin Jaisan.mp3"
+ },
+ {
+  "title": "Pistaul",
+  "artist": "Ritik Singh",
+  "duration": 168.29,
+  "file": "Ritik Singh - Pistaul.mp3"
+ },
+ {
+  "title": "Dilruba Dilnasheen",
+  "artist": "Rito Riba",
+  "duration": 168.67,
+  "file": "Rito Riba - Dilruba Dilnasheen.mp3"
+ },
+ {
+  "title": "Dhun",
+  "artist": "Rockheads",
+  "duration": 358.63,
+  "file": "Rockheads - Dhun.mp3"
+ },
+ {
+  "title": "Hajar Janma",
+  "artist": "Rockheads",
+  "duration": 342.89,
+  "file": "Rockheads - Hajar Janma.mp3"
+ },
+ {
+  "title": "Ranga",
+  "artist": "Rockheads",
+  "duration": 245.69,
+  "file": "Rockheads - Ranga.mp3"
+ },
+ {
+  "title": "Bistarai",
+  "artist": "Rohit John Chettri",
+  "duration": 234.34,
+  "file": "Rohit John Chettri - Bistarai.mp3"
+ },
+ {
+  "title": "Kalkate Kaiyo",
+  "artist": "Roj Moktan",
+  "duration": 253.87,
+  "file": "Roj Moktan - Kalkate Kaiyo.mp3"
+ },
+ {
+  "title": "Dina Timilai (Mystic East)",
+  "artist": "Roshan Limbu",
+  "duration": 111.55,
+  "file": "Roshan Limbu - Dina Timilai (Mystic East).mp3"
+ },
+ {
+  "title": "Mero Manaiko Phool Tipi",
+  "artist": "Roshan Limbu",
+  "duration": 125.02,
+  "file": "Roshan Limbu - Mero Manaiko Phool Tipi.mp3"
+ },
+ {
+  "title": "Samarpan",
+  "artist": "Sabin Rai & The Pharaoh",
+  "duration": 250.8,
+  "file": "Sabin Rai & The Pharaoh - Samarpan.mp3"
+ },
+ {
+  "title": "Samjhanchu",
+  "artist": "Sabin Rai & The Pharaoh",
+  "duration": 280.63,
+  "file": "Sabin Rai & The Pharaoh - Samjhanchu.mp3"
+ },
+ {
+  "title": "Sundarta - remake",
+  "artist": "Sabin Rai & The Pharaoh",
+  "duration": 244.87,
+  "file": "Sabin Rai & The Pharaoh - Sundarta - remake.mp3"
+ },
+ {
+  "title": "Timi Nai Hau - live",
+  "artist": "Sabin Rai & The Pharaoh",
+  "duration": 222.79,
+  "file": "Sabin Rai & The Pharaoh - Timi Nai Hau - live.mp3"
+ },
+ {
+  "title": "Jaba Timi Aayeu",
+  "artist": "Sabin Rai",
+  "duration": 242.69,
+  "file": "Sabin Rai - Jaba Timi Aayeu.mp3"
+ },
+ {
+  "title": "Jau Ki Basu",
+  "artist": "Sabin Rai",
+  "duration": 335.38,
+  "file": "Sabin Rai - Jau Ki Basu.mp3"
+ },
+ {
+  "title": "Malai Angali Deu",
+  "artist": "Sabin Rai",
+  "duration": 221.45,
+  "file": "Sabin Rai - Malai Angali Deu.mp3"
+ },
+ {
+  "title": "Daddy Cool - KING Version (From \"KING\")",
+  "artist": "Sachin-Jigar",
+  "duration": 105.0,
+  "file": "Sachin-Jigar - Daddy Cool - KING Version (From \"KING\").mp3"
+ },
+ {
+  "title": "Anountho Mutu",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 255.02,
+  "file": "Sajjan Raj Vaidya - Anountho Mutu.mp3"
+ },
+ {
+  "title": "Dhairya",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 394.03,
+  "file": "Sajjan Raj Vaidya - Dhairya.mp3"
+ },
+ {
+  "title": "Ek Sarvanaam",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 254.04,
+  "file": "Sajjan Raj Vaidya - Ek Sarvanaam.mp3"
+ },
+ {
+  "title": "Hataarindai, Bataasindai",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 341.09,
+  "file": "Sajjan Raj Vaidya - Hataarindai, Bataasindai.mp3"
+ },
+ {
+  "title": "Hawaijahaj",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 335.06,
+  "file": "Sajjan Raj Vaidya - Hawaijahaj.mp3"
+ },
+ {
+  "title": "Hyatteri",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 308.59,
+  "file": "Sajjan Raj Vaidya - Hyatteri.mp3"
+ },
+ {
+  "title": "Katha: Episode III - Marijau",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 338.5,
+  "file": "Sajjan Raj Vaidya - Katha: Episode III - Marijau.mp3"
+ },
+ {
+  "title": "Kuraakaani",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 262.51,
+  "file": "Sajjan Raj Vaidya - Kuraakaani.mp3"
+ },
+ {
+  "title": "Lukaamaari",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 378.46,
+  "file": "Sajjan Raj Vaidya - Lukaamaari.mp3"
+ },
+ {
+  "title": "Mayaloo",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 252.29,
+  "file": "Sajjan Raj Vaidya - Mayaloo.mp3"
+ },
+ {
+  "title": "Mooskaan",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 315.86,
+  "file": "Sajjan Raj Vaidya - Mooskaan.mp3"
+ },
+ {
+  "title": "Naganya Maya",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 320.18,
+  "file": "Sajjan Raj Vaidya - Naganya Maya.mp3"
+ },
+ {
+  "title": "Pahaar",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 257.04,
+  "file": "Sajjan Raj Vaidya - Pahaar.mp3"
+ },
+ {
+  "title": "Parkhaai",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 263.3,
+  "file": "Sajjan Raj Vaidya - Parkhaai.mp3"
+ },
+ {
+  "title": "Phutki Jaaney Jovan",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 239.42,
+  "file": "Sajjan Raj Vaidya - Phutki Jaaney Jovan.mp3"
+ },
+ {
+  "title": "Sasto Mutu",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 302.57,
+  "file": "Sajjan Raj Vaidya - Sasto Mutu.mp3"
+ },
+ {
+  "title": "Ujeli",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 296.59,
+  "file": "Sajjan Raj Vaidya - Ujeli.mp3"
+ },
+ {
+  "title": "Ultaa Paailaa",
+  "artist": "Sajjan Raj Vaidya",
+  "duration": 192.02,
+  "file": "Sajjan Raj Vaidya - Ultaa Paailaa.mp3"
+ },
+ {
+  "title": "Chitta Bujhaunu",
+  "artist": "Salil Maharjan",
+  "duration": 206.83,
+  "file": "Salil Maharjan - Chitta Bujhaunu.mp3"
+ },
+ {
+  "title": "Timi ra ma",
+  "artist": "Salin Magar",
+  "duration": 310.13,
+  "file": "Salin Magar - Timi ra ma.mp3"
+ },
+ {
+  "title": "Balamuwa Ke Ballam",
+  "artist": "Samar Singh",
+  "duration": 216.72,
+  "file": "Samar Singh - Balamuwa Ke Ballam.mp3"
+ },
+ {
+  "title": "Boond Boond Ke Tarasata",
+  "artist": "Samar Singh",
+  "duration": 213.77,
+  "file": "Samar Singh - Boond Boond Ke Tarasata.mp3"
+ },
+ {
+  "title": "Chudihar Piyawa",
+  "artist": "Samar Singh",
+  "duration": 221.64,
+  "file": "Samar Singh - Chudihar Piyawa.mp3"
+ },
+ {
+  "title": "Haranawe Dhai Dhai Dabata",
+  "artist": "Samar Singh",
+  "duration": 197.14,
+  "file": "Samar Singh - Haranawe Dhai Dhai Dabata.mp3"
+ },
+ {
+  "title": "Laiki Patak Ke Chadh Jaai",
+  "artist": "Samar Singh",
+  "duration": 187.73,
+  "file": "Samar Singh - Laiki Patak Ke Chadh Jaai.mp3"
+ },
+ {
+  "title": "Wada Kara Banaras Ghumaiba",
+  "artist": "Samar Singh",
+  "duration": 164.69,
+  "file": "Samar Singh - Wada Kara Banaras Ghumaiba.mp3"
+ },
+ {
+  "title": "Balapan KO Umera",
+  "artist": "Samikshya Adhikari",
+  "duration": 213.22,
+  "file": "Samikshya Adhikari - Balapan KO Umera.mp3"
+ },
+ {
+  "title": "Pitch Road",
+  "artist": "Samir Acharya",
+  "duration": 295.97,
+  "file": "Samir Acharya - Pitch Road.mp3"
+ },
+ {
+  "title": "Andhakar Ko Ujyalo",
+  "artist": "Samir Shrestha",
+  "duration": 282.79,
+  "file": "Samir Shrestha - Andhakar Ko Ujyalo.mp3"
+ },
+ {
+  "title": "Bujhideu",
+  "artist": "Samir Shrestha",
+  "duration": 169.3,
+  "file": "Samir Shrestha - Bujhideu.mp3"
+ },
+ {
+  "title": "Chaar Dewar",
+  "artist": "Samir Shrestha",
+  "duration": 182.16,
+  "file": "Samir Shrestha - Chaar Dewar.mp3"
+ },
+ {
+  "title": "Hera Na",
+  "artist": "Samir Shrestha",
+  "duration": 219.79,
+  "file": "Samir Shrestha - Hera Na.mp3"
+ },
+ {
+  "title": "Mero Mana Ma",
+  "artist": "Samir Shrestha",
+  "duration": 266.3,
+  "file": "Samir Shrestha - Mero Mana Ma.mp3"
+ },
+ {
+  "title": "Thamana Haat",
+  "artist": "Samir Shrestha",
+  "duration": 201.12,
+  "file": "Samir Shrestha - Thamana Haat.mp3"
+ },
+ {
+  "title": "Timiley",
+  "artist": "Samir Shrestha",
+  "duration": 278.59,
+  "file": "Samir Shrestha - Timiley.mp3"
+ },
+ {
+  "title": "Prayas",
+  "artist": "Samriddhi Rai",
+  "duration": 260.11,
+  "file": "Samriddhi Rai - Prayas.mp3"
+ },
+ {
+  "title": "Gulabi Aankhen",
+  "artist": "Sanam",
+  "duration": 224.76,
+  "file": "Sanam - Gulabi Aankhen.mp3"
+ },
+ {
+  "title": "Chhamak Chhamak",
+  "artist": "Santosh Sunar",
+  "duration": 181.42,
+  "file": "Santosh Sunar - Chhamak Chhamak.mp3"
+ },
+ {
+  "title": "Chaap Tilak - From \"Dark 7 White\"",
+  "artist": "Sargam Jassu",
+  "duration": 172.94,
+  "file": "Sargam Jassu - Chaap Tilak - From \"Dark 7 White\".mp3"
+ },
+ {
+  "title": "Guzarish",
+  "artist": "Satinder Sartaaj",
+  "duration": 262.01,
+  "file": "Satinder Sartaaj - Guzarish.mp3"
+ },
+ {
+  "title": "Chalechha Batas",
+  "artist": "Shambhu Rai",
+  "duration": 283.94,
+  "file": "Shambhu Rai - Chalechha Batas.mp3"
+ },
+ {
+  "title": "Gairi Khet Ko",
+  "artist": "Shambhujeet Baskota",
+  "duration": 312.94,
+  "file": "Shambhujeet Baskota - Gairi Khet Ko.mp3"
+ },
+ {
+  "title": "Hajur Ba Le",
+  "artist": "Shambhujeet Baskota",
+  "duration": 349.22,
+  "file": "Shambhujeet Baskota - Hajur Ba Le.mp3"
+ },
+ {
+  "title": "O Rangrez",
+  "artist": "Shankar-Ehsaan-Loy",
+  "duration": 385.46,
+  "file": "Shankar-Ehsaan-Loy - O Rangrez.mp3"
+ },
+ {
+  "title": "Dhurandhar - Title Track",
+  "artist": "Shashwat Sachdev",
+  "duration": 159.12,
+  "file": "Shashwat Sachdev - Dhurandhar - Title Track.mp3"
+ },
+ {
+  "title": "Gehra Hua",
+  "artist": "Shashwat Sachdev",
+  "duration": 260.4,
+  "file": "Shashwat Sachdev - Gehra Hua.mp3"
+ },
+ {
+  "title": "Jaiye Sajana",
+  "artist": "Shashwat Sachdev",
+  "duration": 180.12,
+  "file": "Shashwat Sachdev - Jaiye Sajana.mp3"
+ },
+ {
+  "title": "Vailiyaan de Sardaar - From \"Avengers: Doomsday”-Hindi Single Version",
+  "artist": "Shashwat Sachdev",
+  "duration": 137.21,
+  "file": "Shashwat Sachdev - Vailiyaan de Sardaar - From \"Avengers: Doomsday”-Hindi Single Version.mp3"
+ },
+ {
+  "title": "Mana Ka Kura",
+  "artist": "Shashwot Khadka",
+  "duration": 274.08,
+  "file": "Shashwot Khadka - Mana Ka Kura.mp3"
+ },
+ {
+  "title": "Majboor",
+  "artist": "Sheheryar Rehan",
+  "duration": 159.0,
+  "file": "Sheheryar Rehan - Majboor.mp3"
+ },
+ {
+  "title": "Barbadi Hoi",
+  "artist": "Shilpi Raj",
+  "duration": 178.63,
+  "file": "Shilpi Raj - Barbadi Hoi.mp3"
+ },
+ {
+  "title": "Chhokari Patawatar",
+  "artist": "Shilpi Raj",
+  "duration": 181.39,
+  "file": "Shilpi Raj - Chhokari Patawatar.mp3"
+ },
+ {
+  "title": "Kabootar Baaz",
+  "artist": "Shilpi Raj",
+  "duration": 210.02,
+  "file": "Shilpi Raj - Kabootar Baaz.mp3"
+ },
+ {
+  "title": "Nadi Biche Naiya Dole",
+  "artist": "Shilpi Raj",
+  "duration": 236.5,
+  "file": "Shilpi Raj - Nadi Biche Naiya Dole.mp3"
+ },
+ {
+  "title": "Tharmamiter",
+  "artist": "Shilpi Raj",
+  "duration": 199.85,
+  "file": "Shilpi Raj - Tharmamiter.mp3"
+ },
+ {
+  "title": "Pilayo Sathile",
+  "artist": "Shiva Pariyar",
+  "duration": 318.07,
+  "file": "Shiva Pariyar - Pilayo Sathile.mp3"
+ },
+ {
+  "title": "Chulhi Me Jhok Di",
+  "artist": "Shivani Singh",
+  "duration": 184.54,
+  "file": "Shivani Singh - Chulhi Me Jhok Di.mp3"
+ },
+ {
+  "title": "Marad Ha Matha Ke Darad",
+  "artist": "Shivani Singh",
+  "duration": 184.61,
+  "file": "Shivani Singh - Marad Ha Matha Ke Darad.mp3"
+ },
+ {
+  "title": "Sent Gamkauwa",
+  "artist": "Shivani Singh",
+  "duration": 161.09,
+  "file": "Shivani Singh - Sent Gamkauwa.mp3"
+ },
+ {
+  "title": "Taja Hawa",
+  "artist": "Shivani Singh",
+  "duration": 170.54,
+  "file": "Shivani Singh - Taja Hawa.mp3"
+ },
+ {
+  "title": "Harayeko Maya",
+  "artist": "ShreeGo",
+  "duration": 194.33,
+  "file": "ShreeGo - Harayeko Maya.mp3"
+ },
+ {
+  "title": "Khoj",
+  "artist": "ShreeGo",
+  "duration": 263.21,
+  "file": "ShreeGo - Khoj.mp3"
+ },
+ {
+  "title": "Maya Marideu",
+  "artist": "ShreeGo",
+  "duration": 241.92,
+  "file": "ShreeGo - Maya Marideu.mp3"
+ },
+ {
+  "title": "Never Left",
+  "artist": "Shubh",
+  "duration": 205.63,
+  "file": "Shubh - Never Left.mp3"
+ },
+ {
+  "title": "Ma Haraye",
+  "artist": "Subodh KC",
+  "duration": 376.51,
+  "file": "Subodh KC - Ma Haraye.mp3"
+ },
+ {
+  "title": "Pheri Tyo Din",
+  "artist": "Sugam Pokharel",
+  "duration": 221.76,
+  "file": "Sugam Pokharel - Pheri Tyo Din.mp3"
+ },
+ {
+  "title": "Runna Bhanthe",
+  "artist": "Sugam Pokharel",
+  "duration": 278.47,
+  "file": "Sugam Pokharel - Runna Bhanthe.mp3"
+ },
+ {
+  "title": "Fulthunge Rani",
+  "artist": "Sujan Chapagain",
+  "duration": 510.22,
+  "file": "Sujan Chapagain - Fulthunge Rani.mp3"
+ },
+ {
+  "title": "Gala Pukka",
+  "artist": "Sujan Chapagain",
+  "duration": 312.02,
+  "file": "Sujan Chapagain - Gala Pukka.mp3"
+ },
+ {
+  "title": "Ghumi Ghumi (A Folk Journey)",
+  "artist": "Sujan Chapagain",
+  "duration": 1048.06,
+  "file": "Sujan Chapagain - Ghumi Ghumi (A Folk Journey).mp3"
+ },
+ {
+  "title": "LAJAYERA",
+  "artist": "Sujan Chapagain",
+  "duration": 304.75,
+  "file": "Sujan Chapagain - LAJAYERA.mp3"
+ },
+ {
+  "title": "Phool Oonko Sweater",
+  "artist": "Sujan Chapagain",
+  "duration": 305.42,
+  "file": "Sujan Chapagain - Phool Oonko Sweater.mp3"
+ },
+ {
+  "title": "Toota Jo Kabhi Tara",
+  "artist": "Sumedha Karmahe",
+  "duration": 190.49,
+  "file": "Sumedha Karmahe - Toota Jo Kabhi Tara.mp3"
+ },
+ {
+  "title": "Tedi Medi",
+  "artist": "Sumit Parta",
+  "duration": 145.68,
+  "file": "Sumit Parta - Tedi Medi.mp3"
+ },
+ {
+  "title": "Lae Dooba",
+  "artist": "Sunidhi Chauhan",
+  "duration": 235.15,
+  "file": "Sunidhi Chauhan - Lae Dooba.mp3"
+ },
+ {
+  "title": "Namwe Brand Hamar",
+  "artist": "Sunny Pandey",
+  "duration": 226.85,
+  "file": "Sunny Pandey - Namwe Brand Hamar.mp3"
+ },
+ {
+  "title": "Maya",
+  "artist": "Suraj Bro",
+  "duration": 254.59,
+  "file": "Suraj Bro - Maya.mp3"
+ },
+ {
+  "title": "Mann Chari",
+  "artist": "Sushant Ghimire",
+  "duration": 308.18,
+  "file": "Sushant Ghimire - Mann Chari.mp3"
+ },
+ {
+  "title": "Aama",
+  "artist": "Sushant KC",
+  "duration": 290.09,
+  "file": "Sushant KC - Aama.mp3"
+ },
+ {
+  "title": "Behos",
+  "artist": "Sushant KC",
+  "duration": 218.66,
+  "file": "Sushant KC - Behos.mp3"
+ },
+ {
+  "title": "Gajalu",
+  "artist": "Sushant KC",
+  "duration": 280.06,
+  "file": "Sushant KC - Gajalu.mp3"
+ },
+ {
+  "title": "Gulabi",
+  "artist": "Sushant KC",
+  "duration": 253.13,
+  "file": "Sushant KC - Gulabi.mp3"
+ },
+ {
+  "title": "Hawa Le",
+  "artist": "Sushant KC",
+  "duration": 210.46,
+  "file": "Sushant KC - Hawa Le.mp3"
+ },
+ {
+  "title": "Maya Ma",
+  "artist": "Sushant KC",
+  "duration": 277.46,
+  "file": "Sushant KC - Maya Ma.mp3"
+ },
+ {
+  "title": "Muskurayera",
+  "artist": "Sushant KC",
+  "duration": 199.49,
+  "file": "Sushant KC - Muskurayera.mp3"
+ },
+ {
+  "title": "Parkha Na",
+  "artist": "Sushant KC",
+  "duration": 242.04,
+  "file": "Sushant KC - Parkha Na.mp3"
+ },
+ {
+  "title": "Risaune Bhaye",
+  "artist": "Sushant KC",
+  "duration": 199.37,
+  "file": "Sushant KC - Risaune Bhaye.mp3"
+ },
+ {
+  "title": "Satayera",
+  "artist": "Sushant KC",
+  "duration": 224.47,
+  "file": "Sushant KC - Satayera.mp3"
+ },
+ {
+  "title": "Sathi",
+  "artist": "Sushant KC",
+  "duration": 221.18,
+  "file": "Sushant KC - Sathi.mp3"
+ },
+ {
+  "title": "Timile",
+  "artist": "Sushant KC",
+  "duration": 221.04,
+  "file": "Sushant KC - Timile.mp3"
+ },
+ {
+  "title": "Aparibhasit",
+  "artist": "Swar",
+  "duration": 286.25,
+  "file": "Swar - Aparibhasit.mp3"
+ },
+ {
+  "title": "Badal Sari",
+  "artist": "Swar",
+  "duration": 375.98,
+  "file": "Swar - Badal Sari.mp3"
+ },
+ {
+  "title": "Ma Mare Pani",
+  "artist": "Swar",
+  "duration": 324.82,
+  "file": "Swar - Ma Mare Pani.mp3"
+ },
+ {
+  "title": "Baacha Bhayo",
+  "artist": "Swoopna Suman",
+  "duration": 280.01,
+  "file": "Swoopna Suman - Baacha Bhayo.mp3"
+ },
+ {
+  "title": "Jyotsna",
+  "artist": "Swoopna Suman",
+  "duration": 275.42,
+  "file": "Swoopna Suman - Jyotsna.mp3"
+ },
+ {
+  "title": "K Saro Ramri Bhako",
+  "artist": "Swoopna Suman",
+  "duration": 232.3,
+  "file": "Swoopna Suman - K Saro Ramri Bhako.mp3"
+ },
+ {
+  "title": "Kasari Bhanu",
+  "artist": "Swoopna Suman",
+  "duration": 343.56,
+  "file": "Swoopna Suman - Kasari Bhanu.mp3"
+ },
+ {
+  "title": "Ma Timro",
+  "artist": "Swoopna Suman",
+  "duration": 298.18,
+  "file": "Swoopna Suman - Ma Timro.mp3"
+ },
+ {
+  "title": "Radha",
+  "artist": "Swoopna Suman",
+  "duration": 373.58,
+  "file": "Swoopna Suman - Radha.mp3"
+ },
+ {
+  "title": "Timro Aankha",
+  "artist": "Swoopna Suman",
+  "duration": 391.37,
+  "file": "Swoopna Suman - Timro Aankha.mp3"
+ },
+ {
+  "title": "Upahaar",
+  "artist": "Swoopna Suman",
+  "duration": 289.37,
+  "file": "Swoopna Suman - Upahaar.mp3"
+ },
+ {
+  "title": "Yaad Ma Rakhnechhu",
+  "artist": "Swoopna Suman",
+  "duration": 314.69,
+  "file": "Swoopna Suman - Yaad Ma Rakhnechhu.mp3"
+ },
+ {
+  "title": "Saiyaara (From \"Saiyaara\")",
+  "artist": "Tanishk Bagchi",
+  "duration": 248.04,
+  "file": "Tanishk Bagchi - Saiyaara (From \"Saiyaara\").mp3"
+ },
+ {
+  "title": "Relli Mai",
+  "artist": "Tanka Budathoki",
+  "duration": 354.24,
+  "file": "Tanka Budathoki - Relli Mai.mp3"
+ },
+ {
+  "title": "Piratiko Mitho Tirshana",
+  "artist": "Tara Prakash Limbu",
+  "duration": 290.09,
+  "file": "Tara Prakash Limbu - Piratiko Mitho Tirshana.mp3"
+ },
+ {
+  "title": "Majaal",
+  "artist": "Tehseen",
+  "duration": 132.55,
+  "file": "Tehseen - Majaal.mp3"
+ },
+ {
+  "title": "Kasari",
+  "artist": "The Dreamcatchers Official",
+  "duration": 246.98,
+  "file": "The Dreamcatchers Official - Kasari.mp3"
+ },
+ {
+  "title": "Khusi",
+  "artist": "The Dreamcatchers Official",
+  "duration": 237.46,
+  "file": "The Dreamcatchers Official - Khusi.mp3"
+ },
+ {
+  "title": "Timrai lagi - acoustic",
+  "artist": "The Dreamcatchers Official",
+  "duration": 161.11,
+  "file": "The Dreamcatchers Official - Timrai lagi - acoustic.mp3"
+ },
+ {
+  "title": "YAAD",
+  "artist": "The Dreamcatchers Official",
+  "duration": 279.41,
+  "file": "The Dreamcatchers Official - YAAD.mp3"
+ },
+ {
+  "title": "Mero Aanshu",
+  "artist": "The Edge Band",
+  "duration": 273.62,
+  "file": "The Edge Band - Mero Aanshu.mp3"
+ },
+ {
+  "title": "Nachahe Ko Hoina",
+  "artist": "The Edge Band",
+  "duration": 391.97,
+  "file": "The Edge Band - Nachahe Ko Hoina.mp3"
+ },
+ {
+  "title": "Samjhine Mutu",
+  "artist": "The Edge Band",
+  "duration": 270.38,
+  "file": "The Edge Band - Samjhine Mutu.mp3"
+ },
+ {
+  "title": "Yo Dil Mero",
+  "artist": "The Edge Band",
+  "duration": 248.06,
+  "file": "The Edge Band - Yo Dil Mero.mp3"
+ },
+ {
+  "title": "Birsiney Hau Ki",
+  "artist": "The Elements",
+  "duration": 325.25,
+  "file": "The Elements - Birsiney Hau Ki.mp3"
+ },
+ {
+  "title": "Putali",
+  "artist": "The Elements",
+  "duration": 270.14,
+  "file": "The Elements - Putali.mp3"
+ },
+ {
+  "title": "Sapana Ko Mayalu",
+  "artist": "The Elements",
+  "duration": 260.16,
+  "file": "The Elements - Sapana Ko Mayalu.mp3"
+ },
+ {
+  "title": "Tesaile Hidey Ma",
+  "artist": "The Elements",
+  "duration": 236.21,
+  "file": "The Elements - Tesaile Hidey Ma.mp3"
+ },
+ {
+  "title": "Thula Thula Sahar",
+  "artist": "The Elements",
+  "duration": 278.52,
+  "file": "The Elements - Thula Thula Sahar.mp3"
+ },
+ {
+  "title": "Makhamali - Official Studio Version",
+  "artist": "The Hulaki",
+  "duration": 325.08,
+  "file": "The Hulaki - Makhamali - Official Studio Version.mp3"
+ },
+ {
+  "title": "Aaudai Jaadai (Timro Nyano)",
+  "artist": "The Uglyz",
+  "duration": 249.24,
+  "file": "The Uglyz - Aaudai Jaadai (Timro Nyano).mp3"
+ },
+ {
+  "title": "One Of The Girls (with JENNIE, Lily Rose Depp)",
+  "artist": "The Weeknd",
+  "duration": 258.43,
+  "file": "The Weeknd - One Of The Girls (with JENNIE, Lily Rose Depp).mp3"
+ },
+ {
+  "title": "Starboy",
+  "artist": "The Weeknd",
+  "duration": 273.31,
+  "file": "The Weeknd - Starboy.mp3"
+ },
+ {
+  "title": "Maya Luki Luki",
+  "artist": "Tika Prasain",
+  "duration": 349.66,
+  "file": "Tika Prasain - Maya Luki Luki.mp3"
+ },
+ {
+  "title": "Gainey Dajai",
+  "artist": "Trishna Gurung",
+  "duration": 277.03,
+  "file": "Trishna Gurung - Gainey Dajai.mp3"
+ },
+ {
+  "title": "Jali Rumal mai",
+  "artist": "Trishna Gurung",
+  "duration": 255.38,
+  "file": "Trishna Gurung - Jali Rumal mai.mp3"
+ },
+ {
+  "title": "Khani Ho Yahmu",
+  "artist": "Trishna Gurung",
+  "duration": 202.51,
+  "file": "Trishna Gurung - Khani Ho Yahmu.mp3"
+ },
+ {
+  "title": "Maya Pirati",
+  "artist": "Trishna Gurung",
+  "duration": 203.14,
+  "file": "Trishna Gurung - Maya Pirati.mp3"
+ },
+ {
+  "title": "Naam K Ho",
+  "artist": "Trishna Gurung",
+  "duration": 258.07,
+  "file": "Trishna Gurung - Naam K Ho.mp3"
+ },
+ {
+  "title": "Rail Lai Ma",
+  "artist": "Trishna Gurung",
+  "duration": 188.95,
+  "file": "Trishna Gurung - Rail Lai Ma.mp3"
+ },
+ {
+  "title": "Bujhne Lai",
+  "artist": "Tunna Bell Thapa",
+  "duration": 203.28,
+  "file": "Tunna Bell Thapa - Bujhne Lai.mp3"
+ },
+ {
+  "title": "Ghaam Chaya",
+  "artist": "Tunna Bell Thapa",
+  "duration": 215.54,
+  "file": "Tunna Bell Thapa - Ghaam Chaya.mp3"
+ },
+ {
+  "title": "King VS Queen",
+  "artist": "Tuntun Yadav",
+  "duration": 218.4,
+  "file": "Tuntun Yadav - King VS Queen.mp3"
+ },
+ {
+  "title": "Baby",
+  "artist": "UJAN SHAKYA",
+  "duration": 261.17,
+  "file": "UJAN SHAKYA - Baby.mp3"
+ },
+ {
+  "title": "Ukali Chadaula",
+  "artist": "Uday Sotang",
+  "duration": 281.71,
+  "file": "Uday Sotang - Ukali Chadaula.mp3"
+ },
+ {
+  "title": "Hamro Geet",
+  "artist": "Uges Limbu",
+  "duration": 313.66,
+  "file": "Uges Limbu - Hamro Geet.mp3"
+ },
+ {
+  "title": "Maaya",
+  "artist": "Varsha Thapa",
+  "duration": 272.18,
+  "file": "Varsha Thapa - Maaya.mp3"
+ },
+ {
+  "title": "Eklai Jiuna Sikey",
+  "artist": "Vek",
+  "duration": 233.21,
+  "file": "Vek - Eklai Jiuna Sikey.mp3"
+ },
+ {
+  "title": "Mayalu",
+  "artist": "Vek",
+  "duration": 249.53,
+  "file": "Vek - Mayalu.mp3"
+ },
+ {
+  "title": "Kamar Dhake",
+  "artist": "Vicky Raja Veera",
+  "duration": 232.08,
+  "file": "Vicky Raja Veera - Kamar Dhake.mp3"
+ },
+ {
+  "title": "Dil Tode Wali Mashin Hau Ka",
+  "artist": "Vijay Chauhan",
+  "duration": 171.46,
+  "file": "Vijay Chauhan - Dil Tode Wali Mashin Hau Ka.mp3"
+ },
+ {
+  "title": "Bin Tere",
+  "artist": "Vishal-Shekhar",
+  "duration": 331.42,
+  "file": "Vishal-Shekhar - Bin Tere.mp3"
+ },
+ {
+  "title": "Jun Na Heri",
+  "artist": "Wangden Sherpa",
+  "duration": 258.67,
+  "file": "Wangden Sherpa - Jun Na Heri.mp3"
+ },
+ {
+  "title": "Tadha Tadha",
+  "artist": "Wangden Sherpa",
+  "duration": 179.93,
+  "file": "Wangden Sherpa - Tadha Tadha.mp3"
+ },
+ {
+  "title": "YEDA YUNG",
+  "artist": "YUNG DSA",
+  "duration": 168.34,
+  "file": "YUNG DSA - YEDA YUNG.mp3"
+ },
+ {
+  "title": "Ae Mutu",
+  "artist": "Yabesh Thapa",
+  "duration": 158.47,
+  "file": "Yabesh Thapa - Ae Mutu.mp3"
+ },
+ {
+  "title": "Alapatra",
+  "artist": "Yabesh Thapa",
+  "duration": 378.65,
+  "file": "Yabesh Thapa - Alapatra.mp3"
+ },
+ {
+  "title": "Changa",
+  "artist": "Yabesh Thapa",
+  "duration": 207.24,
+  "file": "Yabesh Thapa - Changa.mp3"
+ },
+ {
+  "title": "Firfirey",
+  "artist": "Yabesh Thapa",
+  "duration": 359.21,
+  "file": "Yabesh Thapa - Firfirey.mp3"
+ },
+ {
+  "title": "Jhari",
+  "artist": "Yabesh Thapa",
+  "duration": 275.66,
+  "file": "Yabesh Thapa - Jhari.mp3"
+ },
+ {
+  "title": "Kamal Phool",
+  "artist": "Yabesh Thapa",
+  "duration": 190.87,
+  "file": "Yabesh Thapa - Kamal Phool.mp3"
+ },
+ {
+  "title": "Kasari",
+  "artist": "Yabesh Thapa",
+  "duration": 251.78,
+  "file": "Yabesh Thapa - Kasari.mp3"
+ },
+ {
+  "title": "Laakhau Hajarau",
+  "artist": "Yabesh Thapa",
+  "duration": 261.17,
+  "file": "Yabesh Thapa - Laakhau Hajarau.mp3"
+ },
+ {
+  "title": "Mero Priye,",
+  "artist": "Yabesh Thapa",
+  "duration": 112.2,
+  "file": "Yabesh Thapa - Mero Priye,.mp3"
+ },
+ {
+  "title": "Yo Mutu Mero",
+  "artist": "Yabesh Thapa",
+  "duration": 170.3,
+  "file": "Yabesh Thapa - Yo Mutu Mero.mp3"
+ },
+ {
+  "title": "Laijanay Ho Ki",
+  "artist": "Yankee Yolmo",
+  "duration": 196.63,
+  "file": "Yankee Yolmo - Laijanay Ho Ki.mp3"
+ },
+ {
+  "title": "Birano Yo Mandir",
+  "artist": "Yash Kumar",
+  "duration": 318.05,
+  "file": "Yash Kumar - Birano Yo Mandir.mp3"
+ },
+ {
+  "title": "Eenar Banauxu",
+  "artist": "Yash Kumar",
+  "duration": 247.06,
+  "file": "Yash Kumar - Eenar Banauxu.mp3"
+ },
+ {
+  "title": "Timra Aakha",
+  "artist": "Yatrii",
+  "duration": 171.19,
+  "file": "Yatrii - Timra Aakha.mp3"
+ },
+ {
+  "title": "Chillgum",
+  "artist": "Yo Yo Honey Singh",
+  "duration": 184.39,
+  "file": "Yo Yo Honey Singh - Chillgum.mp3"
+ },
+ {
+  "title": "Apthero Awastha",
+  "artist": "bekcha",
+  "duration": 256.99,
+  "file": "bekcha - Apthero Awastha.mp3"
+ },
+ {
+  "title": "Ghaam Joon",
+  "artist": "bekcha",
+  "duration": 283.18,
+  "file": "bekcha - Ghaam Joon.mp3"
+ },
+ {
+  "title": "Nabola Masanga",
+  "artist": "bekcha",
+  "duration": 207.62,
+  "file": "bekcha - Nabola Masanga.mp3"
+ },
+ {
+  "title": "Pinjada",
+  "artist": "satish",
+  "duration": 191.83,
+  "file": "satish - Pinjada.mp3"
+ }
+]
